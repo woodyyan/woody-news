@@ -1,10 +1,565 @@
 {
   "date": "2026-12-07",
   "edition": "morning",
-  "updated_at": "2026-12-07T03:43:00.401493+08:00",
+  "updated_at": "2026-12-07T13:21:13.646908+08:00",
   "article_count": 60,
   "cluster_count": 60,
   "articles": [
+    {
+      "id": "54ea117a",
+      "title": "India’s Stock Margin Loans Hit Record as Retail Confidence Soars",
+      "title_original": "India’s Stock Margin Loans Hit Record as Retail Confidence Soars",
+      "summary": "Leveraged bets on Indian stocks surged to a record in December, signaling growing confidence among retail traders that the nation’s Asia-beating rally has further to run.",
+      "summary_original": "Leveraged bets on Indian stocks surged to a record in December, signaling growing confidence among retail traders that the nation’s Asia-beating rally has further to run.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/india-s-stock-margin-loans-hit-record-as-retail-confidence-soars",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-07T04:58:48+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "82ec5152",
+      "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+      "title_original": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+      "summary": "A spate of attacks on tankers in the Middle East is threatening Persian Gulf oil exports as they’ve occurred in a vital trans-shipment hub and also rattled a part of the supply chain dominated by risk",
+      "summary_original": "A spate of attacks on tankers in the Middle East is threatening Persian Gulf oil exports as they’ve occurred in a vital trans-shipment hub and also rattled a part of the supply chain dominated by risk-averse shippers.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-07T04:57:55+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "f024c43d",
+      "title": "Vietnam Says $919 Million Trump Tower Project Planned in Hanoi",
+      "title_original": "Vietnam Says $919 Million Trump Tower Project Planned in Hanoi",
+      "summary": "Vietnam has unveiled plans for a 23.9 trillion dong ($919 million) Trump Tower-branded project in Hanoi as US President Donald Trump’s family business looks to expand its footprint in the Southeast As",
+      "summary_original": "Vietnam has unveiled plans for a 23.9 trillion dong ($919 million) Trump Tower-branded project in Hanoi as US President Donald Trump’s family business looks to expand its footprint in the Southeast Asian nation.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/vietnam-says-919-million-trump-tower-project-planned-in-hanoi",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-07T04:54:11+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "30aeed00",
+      "title": "China’s Copper Spread Flares Again in Warning of Tight Market",
+      "title_original": "China’s Copper Spread Flares Again in Warning of Tight Market",
+      "summary": "Copper on the Shanghai Futures Exchange is flashing signs of unusual short-term tightness, less than a month after a historic short squeeze prompted a rare intervention by the bourse.",
+      "summary_original": "Copper on the Shanghai Futures Exchange is flashing signs of unusual short-term tightness, less than a month after a historic short squeeze prompted a rare intervention by the bourse.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-07T04:44:31+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "0be19853",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "title_original": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "summary_original": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-07T04:25:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "0be1a234",
+      "title": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
+      "title_original": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
+      "summary": "Wheat fell to its lowest in nearly two weeks as expectations of larger crops in Canada and Argentina weakened the attractiveness of US exports.",
+      "summary_original": "Wheat fell to its lowest in nearly two weeks as expectations of larger crops in Canada and Argentina weakened the attractiveness of US exports.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/wheat-slumps-to-near-two-week-low-on-stronger-supply-outlook",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-07T03:59:35+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "5924d338",
+      "title": "NYSE President on 23-Hour Trading Day",
+      "title_original": "NYSE President on 23-Hour Trading Day",
+      "summary": "Lynn Martin, President of NYSE Group, discusses Wall Street’s new overnight trading session as it launches in Asia on Monday. She speaks with David Ingles and Yvonne Man on \"Bloomberg: The China Show\"",
+      "summary_original": "Lynn Martin, President of NYSE Group, discusses Wall Street’s new overnight trading session as it launches in Asia on Monday. She speaks with David Ingles and Yvonne Man on \"Bloomberg: The China Show\". (Source: Bloomberg)",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/videos/2026-12-07/nyse-president-on-23-hour-trading-day-video",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-07T03:49:43+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "88da5c16",
+      "title": "中国航展飞行表演精彩纷呈 - 新华网",
+      "title_original": null,
+      "summary": "中国航展飞行表演精彩纷呈&nbsp;&nbsp;新华网大国重器集结！珠海航展开幕，十大硬核看点&nbsp;&nbsp;观察者网新华社快讯：第十六届中国国际航空航天博览会在广东珠海开幕&nbsp;&nbsp;新华网数智同频：从数字化看消费品工业，一场与航展的科技对话- 中国日报网&nbsp;&nbsp;China Daily飞越高原与碧海！时代飞鹏携大型无人运输机实战成果亮相珠海航展&nbsp;&n",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VTFNvaUg5eGZobXFleFBfTzg5RXhmNzZxanJWbks0WFg5djZGR013bzZ0cTBlRWlxcWtfdTFWeWhEcjFGVzBTQzNVek5EeE4wVjh5bDMyUERfcE5vWVdIVGVBRlY3V0tXYXJJTFUyeWI2Y1BTTnlOeE01Y05wams?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-07T03:31:13+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "b40f0cf1",
+      "title": "一名华人厨师之死，暴露美国治安顽疾 - 中国网",
+      "title_original": null,
+      "summary": "一名华人厨师之死，暴露美国治安顽疾&nbsp;&nbsp;中国网中国驻纽约总领事馆回应华人厨师遇害案&nbsp;&nbsp;凤凰网特朗普喊话纽约市长：只要打个电话，我会出手&nbsp;&nbsp;观察者网纽约华人厨师遇袭身亡数千民众游行呼吁保障公共安全--国际&nbsp;&nbsp;人民网华人厨师纽约地铁遇袭身亡，马斯克发声、纽约民众集会悼念&nbsp;&nbsp;ThePaper.cn",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IbjA2UFo3TXZ1SjRPWDZ5YXkwc0pBSnpSdV9GaWNVelZFR1hwck8xV09LMlJqTk5wTmpQMkpMcHBXXzVSUURiSE5MVDZkNVZuMUEtWjg0dkZHcWM4ZDNNOWpBRXliTWc5a3l2eEMwUzl3bGhPMnZCVmRR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-07T01:57:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "fd7cc7a6",
+      "title": "违规流转的工业废渣 多地成立调查组彻查 - 中华网",
+      "title_original": null,
+      "summary": "违规流转的工业废渣 多地成立调查组彻查&nbsp;&nbsp;中华网央视曝光：工业废渣违规售卖竟流入住宅小区、掺进路基！&nbsp;&nbsp;凤凰网最新 | 唐山联合调查组通报！&nbsp;&nbsp;ThePaper.cn辽宁阜新、河北唐山、山西闻喜、湖南零陵连夜成立联合调查组&nbsp;&nbsp;腾讯新闻多地深夜宣布：成立联合调查组！&nbsp;&nbsp;每日经济新闻",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55R0NkTHNVeHQ1MXRwSDFocllYR2FuMFcxRHV6djFhc2tLWVRuWXJ6YlN2TGh4UWRYdlRBa25vVlhhVHRFOHBUUW5DMlRpTGV2RDFCQnFLSHl6VXVqMFNvOEg0T1g5MTJRSF9zTXB2azU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-07T01:40:08+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "2b086eb2",
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "title_original": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "summary_original": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-07T01:35:32+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "5982b281",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "title_original": "Eisenkot says he's ready to form Israeli government",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "summary_original": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-07T01:32:32+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "fdd9ecf6",
+      "title": "降雪区南压陕西河南等地有大到暴雪 江南及贵州气温将骤降 - 人民网",
+      "title_original": null,
+      "summary": "降雪区南压陕西河南等地有大到暴雪 江南及贵州气温将骤降&nbsp;&nbsp;人民网降温来袭！设施农业防范指南来了&nbsp;&nbsp;北京市人民政府门户网站寒潮+强对流+暴雪+大雾 中央气象台四预警齐发&nbsp;&nbsp;光明网城事｜寒潮将携剧烈降温来袭，长江流域将体验“从夏到冬”&nbsp;&nbsp;ThePaper.cn从雨到雪再到冻雨：一场降水如何“变脸”&nbsp;&nbsp;中",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPZ0Roa1pxamw2OTZ2YnlEQ0I5ZzhRTkd6V0xicUI4QmFhckw2cTJadHc2SXNneG1TSWlaQzJrLUg4bi1IS2VCTFZsdWpraXM1cTBfRVR2dFlZVV9JQWhXTXcxdW1JWS02bWVqRmN3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-07T01:21:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "c5621cbd",
+      "title": "[中国文化报]中国人民大学图书馆：从陕北窑洞到现代化馆舍 - 人大新闻网",
+      "title_original": null,
+      "summary": "[中国文化报]中国人民大学图书馆：从陕北窑洞到现代化馆舍&nbsp;&nbsp;人大新闻网从长征精神中汲取现代化建设力量（国际论坛）&nbsp;&nbsp;凤凰网雪山草地的新时代回响丨央媒看四川&nbsp;&nbsp;四川新闻纪念红军长征胜利90周年理论研讨会在中南财经政法大学召开&nbsp;&nbsp;文澜新闻网皎平渡的七天七夜丨“史诗长征”·云南篇_时政要闻&nbsp;&nbsp;中国台湾网",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jVXNaZ1R2b0JVR2Fzdk4xODBxT0I1QmtnWjB6eld0bFByUXNiN2c2eXdZOGVsQ2I3eGNpMnAzZ2VCUFhNakR4YUk1U3NRb2NETHllYnZ3QjNROS03?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-07T01:12:31+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "0cd16ce7",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "title_original": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House b",
+      "summary_original": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "category": "tech",
+      "source": "The Verge",
+      "lang": "en",
+      "published_at": "2026-12-07T01:05:21+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "d57f1437",
+      "title": "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",
+      "title_original": "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",
+      "summary": "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/newsletters/ai-infrastructure/permitting-reform-helps-ai-buildout-tech-playing-villain",
+      "category": "ai",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-07T01:01:11+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "2fd36dab",
+      "title": "India Puts Revamped Stock Closing Auction Rules to the Test",
+      "title_original": "India Puts Revamped Stock Closing Auction Rules to the Test",
+      "summary": "India’s revamped rules aimed at curbing abrupt price swings in the final minutes of stock trading take effect Monday, testing traders’ confidence in the modified closing auction system after the initi",
+      "summary_original": "India’s revamped rules aimed at curbing abrupt price swings in the final minutes of stock trading take effect Monday, testing traders’ confidence in the modified closing auction system after the initial rollout in August triggered a backlash.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/india-closing-auction-reset-faces-market-test-after-rocky-start",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-07T01:00:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "2d66ed78",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "title_original": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "summary_original": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-07T00:45:21+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "b77ccc12",
+      "title": "人民领袖｜那年冬天，总书记送了他一件棉大衣 - 人民网",
+      "title_original": null,
+      "summary": "人民领袖｜那年冬天，总书记送了他一件棉大衣&nbsp;&nbsp;人民网",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tamNKTWVDMC1RaXN3VnhhSjd5eTVQWFVweEUtdk92dmo0WXp3b3dYTjdiVUJneEhSaFJkVnJ2N000WVdGR25Uejh5QkRtckc5bTEzTWItb0pOZ3REVE1LOHBJakNUc1lMQ1lSb002RkZudw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-07T00:34:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "538e5164",
+      "title": "以文学之力铸魂 为民族复兴放歌 - 中国共产党新闻网",
+      "title_original": null,
+      "summary": "以文学之力铸魂 为民族复兴放歌&nbsp;&nbsp;中国共产党新闻网1206头条摘要&nbsp;&nbsp;北京市人民政府门户网站习言道｜把人民满意不满意作为检验艺术的最高标准&nbsp;&nbsp;新浪新闻_手机新浪网为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象&nbsp;&nbsp;新华网看图学习丨讴歌时代精神抒发人民心声总书记对文艺工作者提出这些希望- 中国日报网&nbsp",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5odTUwMjJvemRWd21lZ0VINjQ1cmNHanNBcWxFRXBtRnBObkRTU0NjaTNOWnF3SUgzaWlBMWdBQzZxUEoxWjdnLS1ZT1FfRV9uRWtwT0IyNkJPQWFKQl9EUXdoM2NGMFc4SXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-07T00:04:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "382420eb",
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "title_original": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "summary_original": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
+      "image_validated": true,
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "category": "world",
+      "source": "NYTimes World",
+      "lang": "en",
+      "published_at": "2026-12-06T23:34:57+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "eed45351",
+      "title": "北京地铁公交发布出行提示 - 新浪网",
+      "title_original": null,
+      "summary": "北京地铁公交发布出行提示&nbsp;&nbsp;新浪网连夜奋战，全力保障出行！昨夜，北京街头，3.8万人次出动_信息提示_首都之窗&nbsp;&nbsp;北京市人民政府门户网站北京铁警全力应对风雪天气保障旅客出行&nbsp;&nbsp;央视网北京升级发布暴雪黄色预警信号，市民纷纷晒雪景，有司机称两个半小时车程看到30多辆车发生交通事故&nbsp;&nbsp;ThePaper.cn北京迎来降雪天气&",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3QWVqSXV1S193TDRXOWFXbEtmZEo3VWFTT2xqN2xncDEyUTdqRk1UU2FnQW1QMDVnT0Z0QWUtNFZDMGEtQlA3Vzhkdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-06T23:33:31+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "c84ef04a",
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "title_original": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "summary_original": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06INT-ukraine-commander-plgw/06INT-ukraine-commander-plgw-mediumSquareAt3X.jpg",
+      "image_validated": true,
+      "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "category": "world",
+      "source": "NYTimes World",
+      "lang": "en",
+      "published_at": "2026-12-06T23:09:18+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "41e0f474",
+      "title": "Latest Oil Market News and Analysis for Dec. 7",
+      "title_original": "Latest Oil Market News and Analysis for Dec. 7",
+      "summary": "Oil rose after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
+      "summary_original": "Oil rose after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-06T23:03:02+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "2d467e37",
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "title_original": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+      "summary_original": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
+      "image_validated": true,
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "category": "world",
+      "source": "NYTimes World",
+      "lang": "en",
+      "published_at": "2026-12-06T23:01:32+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "1a0d7a47",
+      "title": "Nvidia’s Worsening Weakness",
+      "title_original": "Nvidia’s Worsening Weakness",
+      "summary": "Nvidia’s Worsening Weakness",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/newsletters/the-briefing/nvidias-worsening-weakness",
+      "category": "business",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-06T23:01:14+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ed4b72e5",
+      "title": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
+      "title_original": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
+      "summary": "Wall Street’s new overnight trading session kicked off on Monday in Asia, giving the region’s investors their first opportunity to buy and sell American shares on major US exchanges during regular bus",
+      "summary_original": "Wall Street’s new overnight trading session kicked off on Monday in Asia, giving the region’s investors their first opportunity to buy and sell American shares on major US exchanges during regular business hours.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-06T23:00:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "c6883328",
+      "title": "Stocks Drop as AI Trade Faces Scrutiny, Bonds Fall: Markets Wrap",
+      "title_original": "Stocks Drop as AI Trade Faces Scrutiny, Bonds Fall: Markets Wrap",
+      "summary": "Global equities retreated for a second day as concerns about the artificial intelligence trade intensified amid the deepening scandal at chip bellwether Nvidia Corp. Treasuries edged lower, while Bitc",
+      "summary_original": "Global equities retreated for a second day as concerns about the artificial intelligence trade intensified amid the deepening scandal at chip bellwether Nvidia Corp. Treasuries edged lower, while Bitcoin steadied following its recent plunge.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-06T22:12:43+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "0eefeb44",
+      "title": "GM Has Failed to Persuade Investors It’s a Tech Company. Here’s How to Fix That",
+      "title_original": "GM Has Failed to Persuade Investors It’s a Tech Company. Here’s How to Fix That",
+      "summary": "GM Has Failed to Persuade Investors It’s a Tech Company. Here’s How to Fix That",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/newsletters/the-electric/gm-failed-persuade-investors-tech-company-fix",
+      "category": "business",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-06T22:00:34+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "62de4579",
+      "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+      "title_original": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+      "summary": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work",
+      "category": "ai",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-06T21:52:55+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "f8e458ce",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title_original": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "summary_original": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "f8e458ce",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title_original": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "summary_original": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "c6145372",
+      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+      "title_original": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+      "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+      "summary_original": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-gambia-election-pkmj/06int-gambia-election-pkmj-mediumSquareAt3X.jpg",
+      "image_validated": true,
+      "link": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+      "category": "world",
+      "source": "NYTimes World",
+      "lang": "en",
+      "published_at": "2026-12-06T21:15:58+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "e1b25918",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title_original": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "summary_original": "This was probably inevitable.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-06T21:03:40+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "e1b25918",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title_original": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "summary_original": "This was probably inevitable.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-06T21:03:40+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "44ec6123",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "title_original": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "summary_original": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-06T20:29:22+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "44ec6123",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "title_original": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "summary_original": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-06T20:29:22+00:00",
+      "edition": "morning"
+    },
     {
       "id": "5021cb99",
       "title": "Apple could build an App Store for AI agents",
@@ -48,6 +603,21 @@
       "source": "Google News (中国)",
       "lang": "zh",
       "published_at": "2026-12-06T19:11:16+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "c5138ad4",
+      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+      "title_original": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+      "summary": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+      "category": "ai",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-06T19:00:42+00:00",
       "edition": "morning"
     },
     {
@@ -334,579 +904,971 @@
       "lang": "en",
       "published_at": "2026-12-06T15:41:01+00:00",
       "edition": "morning"
-    },
-    {
-      "id": "e547ed0d",
-      "title": "Advent Calendars Have Become a Holiday Gold Mine",
-      "title_original": "Advent Calendars Have Become a Holiday Gold Mine",
-      "summary": "Bloomberg’s Felix Salmon joins hosts Christina Ruffini and Lisa Mateo on Bloomberg This Weekend to explore how advent calendars evolved from a German religious tradition into a lucrative holiday busin",
-      "summary_original": "Bloomberg’s Felix Salmon joins hosts Christina Ruffini and Lisa Mateo on Bloomberg This Weekend to explore how advent calendars evolved from a German religious tradition into a lucrative holiday business targeting adults as well as children. He explains how luxury brands, beauty products and social media unboxing videos are driving demand, turning the calendars into a powerful marketing tool and a popular way for consumers to discover new products. (Source: Bloomberg)",
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
-      "category": "business",
-      "source": "Bloomberg",
-      "lang": "en",
-      "published_at": "2026-12-06T15:22:50+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "d9af78ad",
-      "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-      "title_original": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-      "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
-      "summary_original": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-06T15:05:08+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "b14a85c8",
-      "title": "多艘海军舰艇在第十六届中国航展向公众开放 - 新华网",
-      "title_original": null,
-      "summary": "多艘海军舰艇在第十六届中国航展向公众开放&nbsp;&nbsp;新华网中国航展现场｜台湾退役少校舰长看到万吨大驱“珠海舰”，激动感叹“与有荣焉”&nbsp;&nbsp;ThePaper.cn中国航展“神秘舰艇”055型万吨驱逐舰公布为珠海舰&nbsp;&nbsp;人民网中国海军055型驱逐舰183舰名称为珠海舰&nbsp;&nbsp;中国青年网海军新闻发言人回应：新型055大驱启用新号段&nbsp",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1ZYRlBMZXJ1M0pOS0NyeVhLakp1ZjRfT0twQzd2SU9DdU9iUUZxcGZlNVFXazBJbUFDNUFlM3psTGpWU0ZsdlY0MzNlVXVLQWNpZGxRYzJjT3p2dFFNRjdCUl9Sb0ZHbUU5VDc3UDdVWnRmMUNVMTdHR0VXMl9kNFVhNDlQZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-06T15:03:27+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "09ac9510",
-      "title": "The Secret to Ferrari’s Future",
-      "title_original": "The Secret to Ferrari’s Future",
-      "summary": "While most carmakers keep warning about their profits, Ferrari is headed the other way. It has delivered record earnings and upgraded its financial targets for the year. Bloomberg Opinion columnist To",
-      "summary_original": "While most carmakers keep warning about their profits, Ferrari is headed the other way. It has delivered record earnings and upgraded its financial targets for the year. Bloomberg Opinion columnist Tommaso Ebhardt shares the secrets to the carmaker’s success. (Source: Bloomberg)",
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.bloomberg.com/news/videos/2026-12-06/opinion-the-secret-to-ferrari-s-future-video",
-      "category": "business",
-      "source": "Bloomberg",
-      "lang": "en",
-      "published_at": "2026-12-06T15:02:20+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "be5c85d7",
-      "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-      "title_original": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-      "summary": "While stock-market volatility has eased after the November upset, some investors are gearing up for a bumpier ride in 2027 and beyond.",
-      "summary_original": "While stock-market volatility has eased after the November upset, some investors are gearing up for a bumpier ride in 2027 and beyond.",
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
-      "category": "business",
-      "source": "Bloomberg",
-      "lang": "en",
-      "published_at": "2026-12-06T15:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "44f63f92",
-      "title": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡 - 中国新闻网",
-      "title_original": null,
-      "summary": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡&nbsp;&nbsp;中国新闻网哈马斯证实军事负责人萨比赫身亡&nbsp;&nbsp;央视网哈马斯军事负责人死于以军空袭，另有多人死伤&nbsp;&nbsp;凤凰网萨比赫被打死&nbsp;&nbsp;ThePaper.cn以色列看守政府总理内塔尼亚胡、国防部长卡茨发表联合声明&nbsp;&nbsp;Sohu",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PX2VwVzlqM0tnaGQ5NEFmMWNxWldMVGFYWlpDa3puOVM0Q0VOVEw2VDJVU0JYTmZhNkppT3Y0NklyaFIzZ3Y1aFpRM1A1ZUVkOVUyNTczUWJHa2w0c3c5dWxEUHgwa1Ns?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-06T14:46:22+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "42d70c05",
-      "title": "谨防冒名诈骗 国家数据集团发布风险提示 - 新华网",
-      "title_original": null,
-      "summary": "谨防冒名诈骗 国家数据集团发布风险提示&nbsp;&nbsp;新华网国家数据集团：网传公司统一承接业务移交的通知及相关文件、印章等均系伪造&nbsp;&nbsp;ThePaper.cn国家数据集团发声明 不法分子假冒名义开发App已举报&nbsp;&nbsp;www.itsdw.cn国家数据集团：网传国家数据集团统一承接业务移交的通知及相关文件、印章等均系伪造&nbsp;&nbsp;富途牛牛国家数",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUU9NS0NoY3VqN3hVM0N6ZC1DcmZJMEV0ZXNFcXFpTEF4cE1UVjFVcWJFYnB6b05EUENZZEFrcUMtamtSQzk3d0VUTnhIektTamJUT1pZZkVmWms3TkRHa2Npd3BEaXFiVlpsa3VDYXBBTklRczFtVms4anM0ZXEzLWtZSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-06T14:39:58+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "ba690c18",
-      "title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
-      "title_original": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
-      "summary": "For decades, finance professors, personal-finance gurus and the likes of Vanguard have preached the same advice to individual investors: put your money in cheap index funds.",
-      "summary_original": "For decades, finance professors, personal-finance gurus and the likes of Vanguard have preached the same advice to individual investors: put your money in cheap index funds.",
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
-      "category": "business",
-      "source": "Bloomberg",
-      "lang": "en",
-      "published_at": "2026-12-06T14:30:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e076da6b",
-      "title": "Northrop Grumman CEO Says US Must Prepare for Multiple Conflicts",
-      "title_original": "Northrop Grumman CEO Says US Must Prepare for Multiple Conflicts",
-      "summary": "Northrop Grumman Chair, CEO and President Kathy Warden tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that the US must ma",
-      "summary_original": "Northrop Grumman Chair, CEO and President Kathy Warden tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that the US must maintain its strategic deterrent while investing in the military capabilities needed to respond to simultaneous conflicts. Speaking with Gura at the Reagan National Defense Forum, Warden also discusses growing demand from NATO allies for local defense production, competition from newer defense compani",
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.bloomberg.com/news/videos/2026-12-06/northrop-ceo-says-us-must-prepare-for-multiple-conflicts-video",
-      "category": "business",
-      "source": "Bloomberg",
-      "lang": "en",
-      "published_at": "2026-12-06T14:29:37+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "0adf335b",
-      "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-      "title_original": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-      "summary": "MetLife Investment Management chief market strategist Drew Matus joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain why he expects the Federal Reserve to raise interes",
-      "summary_original": "MetLife Investment Management chief market strategist Drew Matus joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain why he expects the Federal Reserve to raise interest rates despite weaker November employment data, with at least one additional increase possible in 2027. He also discusses the economic implications of the AI boom, the risks facing consumer spending and the potential effects of expanded stock trading hours. (Source: Bloomberg)",
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
-      "category": "business",
-      "source": "Bloomberg",
-      "lang": "en",
-      "published_at": "2026-12-06T14:23:08+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "ca7dd694",
-      "title": "Navy Chief Says China Is Watching US Iran Operations",
-      "title_original": "Navy Chief Says China Is Watching US Iran Operations",
-      "summary": "Acting US Navy Secretary Hung Cao tells Bloomberg’s David Gura at the Reagan National Defense Forum in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec tha",
-      "summary_original": "Acting US Navy Secretary Hung Cao tells Bloomberg’s David Gura at the Reagan National Defense Forum in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that China is closely watching US military operations around Iran as the Navy works to rebuild its fleet. Cao also defends the military’s use of older Tomahawk missiles, addresses concerns about sailors’ mental health and discusses the challenges of Pentagon funding and his pending confirmation. (Sourc",
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
-      "category": "business",
-      "source": "Bloomberg",
-      "lang": "en",
-      "published_at": "2026-12-06T14:11:56+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "30807988",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "title_original": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "summary_original": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-06T14:08:35+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "7e4cd931",
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-      "title_original": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows",
-      "summary_original": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-06T14:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "bc1bc417",
-      "title": "中国文联团结带领广大文艺工作者——扎根生活沃土 谱写时代华章 - 中国新闻网",
-      "title_original": null,
-      "summary": "中国文联团结带领广大文艺工作者——扎根生活沃土 谱写时代华章&nbsp;&nbsp;中国新闻网1206头条摘要&nbsp;&nbsp;北京市人民政府门户网站为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象&nbsp;&nbsp;ThePaper.cn扎根生活沃土 谱写时代华章&nbsp;&nbsp;人民日报看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望&nbsp;",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HczRNb0diWXZuUmxsQ0NQTGdPVkRmRXdwQUFaOE93NWZ1cm1VNmhhVzlxdVAtYXFPbXlmNXVUcXBLNHJWMTFOYzFHRGptTlRTMk02bnlUNGs3U3NseFd2aW9mSlpwNkhzeGc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-06T13:20:11+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "ce60c867",
-      "title": "There are too many yearly app recaps",
-      "title_original": "There are too many yearly app recaps",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. ",
-      "summary_original": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-06T13:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "3afb9def",
-      "title": "纽约万人集会为遇害华人厨师讨公道，纽约市长、马斯克发声 - 观察者网",
-      "title_original": null,
-      "summary": "纽约万人集会为遇害华人厨师讨公道，纽约市长、马斯克发声&nbsp;&nbsp;观察者网纽约华人厨师遇袭身亡数千民众游行呼吁保障公共安全--国际&nbsp;&nbsp;人民网华人厨师去世，马斯克、纽约市长发声&nbsp;&nbsp;ThePaper.cn他没能回到家中，只留下260 万美元善款和布鲁克林的愤怒|罗德里格斯|吉米·吴|纽约邮报|梁杰财|谋杀罪_新浪新闻&nbsp;&nbsp;新浪网马斯",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxSXZoeGM4dUpsWm5nSGRhVGt1bE9CYW1CNjMxS21PS2NqcVp4QTdLbjFCQmZRblNQQmN3NzRaVjdZMVp4OGZhZUwzWmR4bmFWcjJQNndSWkFUTWhna20wQ1pYUTY1YzU1Vk9XaFhxMDZESXM?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-06T12:57:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "0be7a365",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "title_original": "Hamas military chief killed in overnight Gaza strike",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "summary_original": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-06T12:17:02+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "71184f1e",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "title_original": "Chicago Med star Marlyne Barrett dies aged 48",
-      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-      "summary_original": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-06T12:09:52+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "58666185",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "title_original": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "summary_original": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-06T10:51:18+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "c13c6ce3",
-      "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-      "title_original": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-      "summary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
-      "summary_original": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
-      "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-06T08:05:30+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "75d974c7",
-      "title": "良法善治｜从张居正“法之必行”看总书记用典考量 - 人民网",
-      "title_original": null,
-      "summary": "良法善治｜从张居正“法之必行”看总书记用典考量&nbsp;&nbsp;人民网在Google 新闻上查看更多头条新闻和观点",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wVmN2WTBDTWNuXzBDc1NsVjRkY1ZCU0pNSUpDMlo4dnNtNEltQUlXSjA1SXZJNTZDWjB1OEk2cF9hY2FjQ0xuVi1GUXBWbFJvZm9ETDJTTWtxUjRyMklzc2xZekFMVHBhT19kS0pXRWw2UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-06T07:08:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e9040864",
-      "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
-      "title_original": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
-      "summary": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.",
-      "summary_original": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.",
-      "image": "https://static01.nyt.com/images/2026/08/25/world/00int-india-guns-promo/00int-india-guns-promo-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-06T05:01:11+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "0639c301",
-      "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
-      "title_original": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
-      "summary": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
-      "summary_original": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
-      "image": "https://static01.nyt.com/images/2026/12/04/world/04Int-Stockholm-bar-dispatch-top-art/04Int-Stockholm-bar-dispatch-top-art-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-06T05:01:10+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "4b549afb",
-      "title": "国际志愿者日：同心同行 - 新华网",
-      "title_original": null,
-      "summary": "国际志愿者日：同心同行&nbsp;&nbsp;新华网各地开展志愿服务活动 弘扬志愿精神&nbsp;&nbsp;光明网中国国际志愿者行动发布统一标识和服饰&nbsp;&nbsp;凤凰网山东来罗定赶场文明集市，解锁不一样的国际志愿者日&nbsp;&nbsp;Sohu志愿同心 世界同行——南通市举办2026年“12·5”国际志愿者日主题活动&nbsp;&nbsp;China Daily",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc3FWa1Z1bHRlNlU0aGh0OHc1OE5uVUJzbEJFYmw3c0xjWDd3VU9kaWhmcWlHcUstX3JMbnpVNlY0X3hxbnJaUnVIb180WE1OcDJTUWQtU3B5NEE5bUoteXZ3TWlLc1NhT1NTWndKN3VVS19OcUNOQ1NTbjcxZnhlYVR3?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-06T01:03:34+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "522477aa",
-      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "title_original": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-      "summary_original": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-05T23:31:49+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "bb6b2ee2",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "title_original": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents",
-      "summary_original": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-05T22:46:47+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "bb6b2ee2",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "title_original": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents",
-      "summary_original": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "category": "ai",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published_at": "2026-12-05T22:46:47+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e72d5281",
-      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "title_original": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-      "summary_original": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-05T22:08:11+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "f25d1fcb",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "title_original": "Yo, one of the most pointless apps ever, is back",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then the",
-      "summary_original": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-05T20:55:57+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e1fa4dc8",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "title_original": "Fortnite launches its ‘next era’ with a new way to play",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with",
-      "summary_original": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-05T20:33:04+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "00333832",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "title_original": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "summary_original": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-05T20:22:40+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "00333832",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "title_original": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "summary_original": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-05T20:22:40+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "aa2877ef",
-      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
-      "title_original": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
-      "summary": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
-      "summary_original": null,
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
-      "category": "business",
-      "source": "The Information",
-      "lang": "en",
-      "published_at": "2026-12-05T20:13:34+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e4bb4587",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "title_original": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our",
-      "summary_original": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-05T19:49:32+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e4bb4587",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "title_original": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our",
-      "summary_original": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "category": "ai",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published_at": "2026-12-05T19:49:32+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "1334a543",
-      "title": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
-      "title_original": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
-      "summary": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
-      "summary_original": null,
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography",
-      "category": "ai",
-      "source": "The Information",
-      "lang": "en",
-      "published_at": "2026-12-05T19:28:57+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "3a1adfac",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "title_original": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "summary_original": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-05T18:51:03+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "3a1adfac",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "title_original": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "summary_original": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-05T18:51:03+00:00",
-      "edition": "morning"
     }
   ],
   "clusters": [
+    {
+      "id": "53829d9e",
+      "title": "India’s Stock Margin Loans Hit Record as Retail Confidence Soars",
+      "summary": "Leveraged bets on Indian stocks surged to a record in December, signaling growing confidence among retail traders that the nation’s Asia-beating rally has further to run.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "54ea117a"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "54ea117a",
+          "source": "Bloomberg",
+          "title": "India’s Stock Margin Loans Hit Record as Retail Confidence Soars",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/india-s-stock-margin-loans-hit-record-as-retail-confidence-soars",
+          "published_at": "2026-12-07T04:58:48+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T04:58:48+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "1ec29ce9",
+      "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+      "summary": "A spate of attacks on tankers in the Middle East is threatening Persian Gulf oil exports as they’ve occurred in a vital trans-shipment hub and also rattled a part of the supply chain dominated by risk",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "82ec5152"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "82ec5152",
+          "source": "Bloomberg",
+          "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade",
+          "published_at": "2026-12-07T04:57:55+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T04:57:55+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "d67719ea",
+      "title": "Vietnam Says $919 Million Trump Tower Project Planned in Hanoi",
+      "summary": "Vietnam has unveiled plans for a 23.9 trillion dong ($919 million) Trump Tower-branded project in Hanoi as US President Donald Trump’s family business looks to expand its footprint in the Southeast As",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "f024c43d"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "f024c43d",
+          "source": "Bloomberg",
+          "title": "Vietnam Says $919 Million Trump Tower Project Planned in Hanoi",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/vietnam-says-919-million-trump-tower-project-planned-in-hanoi",
+          "published_at": "2026-12-07T04:54:11+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T04:54:11+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "52911095",
+      "title": "China’s Copper Spread Flares Again in Warning of Tight Market",
+      "summary": "Copper on the Shanghai Futures Exchange is flashing signs of unusual short-term tightness, less than a month after a historic short squeeze prompted a rare intervention by the bourse.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "30aeed00"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "30aeed00",
+          "source": "Bloomberg",
+          "title": "China’s Copper Spread Flares Again in Warning of Tight Market",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
+          "published_at": "2026-12-07T04:44:31+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T04:44:31+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "283a71bf",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+      "article_ids": [
+        "0be19853"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "0be19853",
+          "source": "BBC World",
+          "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+          "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T04:25:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T04:25:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "2aa4c8b9",
+      "title": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
+      "summary": "Wheat fell to its lowest in nearly two weeks as expectations of larger crops in Canada and Argentina weakened the attractiveness of US exports.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "0be1a234"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "0be1a234",
+          "source": "Bloomberg",
+          "title": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/wheat-slumps-to-near-two-week-low-on-stronger-supply-outlook",
+          "published_at": "2026-12-07T03:59:35+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T03:59:35+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "cbf5c9ba",
+      "title": "NYSE President on 23-Hour Trading Day",
+      "summary": "Lynn Martin, President of NYSE Group, discusses Wall Street’s new overnight trading session as it launches in Asia on Monday. She speaks with David Ingles and Yvonne Man on \"Bloomberg: The China Show\"",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "5924d338"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "5924d338",
+          "source": "Bloomberg",
+          "title": "NYSE President on 23-Hour Trading Day",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-07/nyse-president-on-23-hour-trading-day-video",
+          "published_at": "2026-12-07T03:49:43+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T03:49:43+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "3b99e793",
+      "title": "中国航展飞行表演精彩纷呈 - 新华网",
+      "summary": "中国航展飞行表演精彩纷呈&nbsp;&nbsp;新华网大国重器集结！珠海航展开幕，十大硬核看点&nbsp;&nbsp;观察者网新华社快讯：第十六届中国国际航空航天博览会在广东珠海开幕&nbsp;&nbsp;新华网数智同频：从数字化看消费品工业，一场与航展的科技对话- 中国日报网&nbsp;&nbsp;China Daily飞越高原与碧海！时代飞鹏携大型无人运输机实战成果亮相珠海航展&nbsp;&n",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "88da5c16"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "88da5c16",
+          "source": "Google News (中国)",
+          "title": "中国航展飞行表演精彩纷呈 - 新华网",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VTFNvaUg5eGZobXFleFBfTzg5RXhmNzZxanJWbks0WFg5djZGR013bzZ0cTBlRWlxcWtfdTFWeWhEcjFGVzBTQzNVek5EeE4wVjh5bDMyUERfcE5vWVdIVGVBRlY3V0tXYXJJTFUyeWI2Y1BTTnlOeE01Y05wams?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-07T03:31:13+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T03:31:13+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "423f363b",
+      "title": "一名华人厨师之死，暴露美国治安顽疾 - 中国网",
+      "summary": "一名华人厨师之死，暴露美国治安顽疾&nbsp;&nbsp;中国网中国驻纽约总领事馆回应华人厨师遇害案&nbsp;&nbsp;凤凰网特朗普喊话纽约市长：只要打个电话，我会出手&nbsp;&nbsp;观察者网纽约华人厨师遇袭身亡数千民众游行呼吁保障公共安全--国际&nbsp;&nbsp;人民网华人厨师纽约地铁遇袭身亡，马斯克发声、纽约民众集会悼念&nbsp;&nbsp;ThePaper.cn",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "b40f0cf1"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "b40f0cf1",
+          "source": "Google News (中国)",
+          "title": "一名华人厨师之死，暴露美国治安顽疾 - 中国网",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IbjA2UFo3TXZ1SjRPWDZ5YXkwc0pBSnpSdV9GaWNVelZFR1hwck8xV09LMlJqTk5wTmpQMkpMcHBXXzVSUURiSE5MVDZkNVZuMUEtWjg0dkZHcWM4ZDNNOWpBRXliTWc5a3l2eEMwUzl3bGhPMnZCVmRR?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-07T01:57:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T01:57:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "552f26a3",
+      "title": "违规流转的工业废渣 多地成立调查组彻查 - 中华网",
+      "summary": "违规流转的工业废渣 多地成立调查组彻查&nbsp;&nbsp;中华网央视曝光：工业废渣违规售卖竟流入住宅小区、掺进路基！&nbsp;&nbsp;凤凰网最新 | 唐山联合调查组通报！&nbsp;&nbsp;ThePaper.cn辽宁阜新、河北唐山、山西闻喜、湖南零陵连夜成立联合调查组&nbsp;&nbsp;腾讯新闻多地深夜宣布：成立联合调查组！&nbsp;&nbsp;每日经济新闻",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "fd7cc7a6"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "fd7cc7a6",
+          "source": "Google News (中国)",
+          "title": "违规流转的工业废渣 多地成立调查组彻查 - 中华网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55R0NkTHNVeHQ1MXRwSDFocllYR2FuMFcxRHV6djFhc2tLWVRuWXJ6YlN2TGh4UWRYdlRBa25vVlhhVHRFOHBUUW5DMlRpTGV2RDFCQnFLSHl6VXVqMFNvOEg0T1g5MTJRSF9zTXB2azU?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-07T01:40:08+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T01:40:08+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "c53f3b72",
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+      "article_ids": [
+        "2b086eb2"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "2b086eb2",
+          "source": "BBC World",
+          "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+          "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T01:35:32+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T01:35:32+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "20e906f2",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+      "article_ids": [
+        "5982b281"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "5982b281",
+          "source": "BBC World",
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T01:32:32+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T01:32:32+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "435efabc",
+      "title": "降雪区南压陕西河南等地有大到暴雪 江南及贵州气温将骤降 - 人民网",
+      "summary": "降雪区南压陕西河南等地有大到暴雪 江南及贵州气温将骤降&nbsp;&nbsp;人民网降温来袭！设施农业防范指南来了&nbsp;&nbsp;北京市人民政府门户网站寒潮+强对流+暴雪+大雾 中央气象台四预警齐发&nbsp;&nbsp;光明网城事｜寒潮将携剧烈降温来袭，长江流域将体验“从夏到冬”&nbsp;&nbsp;ThePaper.cn从雨到雪再到冻雨：一场降水如何“变脸”&nbsp;&nbsp;中",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "fdd9ecf6"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "fdd9ecf6",
+          "source": "Google News (中国)",
+          "title": "降雪区南压陕西河南等地有大到暴雪 江南及贵州气温将骤降 - 人民网",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPZ0Roa1pxamw2OTZ2YnlEQ0I5ZzhRTkd6V0xicUI4QmFhckw2cTJadHc2SXNneG1TSWlaQzJrLUg4bi1IS2VCTFZsdWpraXM1cTBfRVR2dFlZVV9JQWhXTXcxdW1JWS02bWVqRmN3?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-07T01:21:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T01:21:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "e407f0a3",
+      "title": "[中国文化报]中国人民大学图书馆：从陕北窑洞到现代化馆舍 - 人大新闻网",
+      "summary": "[中国文化报]中国人民大学图书馆：从陕北窑洞到现代化馆舍&nbsp;&nbsp;人大新闻网从长征精神中汲取现代化建设力量（国际论坛）&nbsp;&nbsp;凤凰网雪山草地的新时代回响丨央媒看四川&nbsp;&nbsp;四川新闻纪念红军长征胜利90周年理论研讨会在中南财经政法大学召开&nbsp;&nbsp;文澜新闻网皎平渡的七天七夜丨“史诗长征”·云南篇_时政要闻&nbsp;&nbsp;中国台湾网",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "c5621cbd"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "c5621cbd",
+          "source": "Google News (中国)",
+          "title": "[中国文化报]中国人民大学图书馆：从陕北窑洞到现代化馆舍 - 人大新闻网",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jVXNaZ1R2b0JVR2Fzdk4xODBxT0I1QmtnWjB6eld0bFByUXNiN2c2eXdZOGVsQ2I3eGNpMnAzZ2VCUFhNakR4YUk1U3NRb2NETHllYnZ3QjNROS03?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-07T01:12:31+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T01:12:31+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "ef978f72",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House b",
+      "category": "tech",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "0cd16ce7"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge"
+      ],
+      "articles": [
+        {
+          "id": "0cd16ce7",
+          "source": "The Verge",
+          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+          "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+          "published_at": "2026-12-07T01:05:21+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T01:05:21+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "dc331b86",
+      "title": "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",
+      "summary": "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",
+      "category": "ai",
+      "image": null,
+      "article_ids": [
+        "d57f1437"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "d57f1437",
+          "source": "The Information",
+          "title": "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",
+          "link": "https://www.theinformation.com/newsletters/ai-infrastructure/permitting-reform-helps-ai-buildout-tech-playing-villain",
+          "published_at": "2026-12-07T01:01:11+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T01:01:11+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "503d77da",
+      "title": "India Puts Revamped Stock Closing Auction Rules to the Test",
+      "summary": "India’s revamped rules aimed at curbing abrupt price swings in the final minutes of stock trading take effect Monday, testing traders’ confidence in the modified closing auction system after the initi",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "2fd36dab"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "2fd36dab",
+          "source": "Bloomberg",
+          "title": "India Puts Revamped Stock Closing Auction Rules to the Test",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-07/india-closing-auction-reset-faces-market-test-after-rocky-start",
+          "published_at": "2026-12-07T01:00:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T01:00:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "7eae2991",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+      "article_ids": [
+        "2d66ed78"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "2d66ed78",
+          "source": "BBC World",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-07T00:45:21+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T00:45:21+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "ffc735e8",
+      "title": "人民领袖｜那年冬天，总书记送了他一件棉大衣 - 人民网",
+      "summary": "人民领袖｜那年冬天，总书记送了他一件棉大衣&nbsp;&nbsp;人民网",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "b77ccc12"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "b77ccc12",
+          "source": "Google News (中国)",
+          "title": "人民领袖｜那年冬天，总书记送了他一件棉大衣 - 人民网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tamNKTWVDMC1RaXN3VnhhSjd5eTVQWFVweEUtdk92dmo0WXp3b3dYTjdiVUJneEhSaFJkVnJ2N000WVdGR25Uejh5QkRtckc5bTEzTWItb0pOZ3REVE1LOHBJakNUc1lMQ1lSb002RkZudw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-07T00:34:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T00:34:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "3b41eb7f",
+      "title": "以文学之力铸魂 为民族复兴放歌 - 中国共产党新闻网",
+      "summary": "以文学之力铸魂 为民族复兴放歌&nbsp;&nbsp;中国共产党新闻网1206头条摘要&nbsp;&nbsp;北京市人民政府门户网站习言道｜把人民满意不满意作为检验艺术的最高标准&nbsp;&nbsp;新浪新闻_手机新浪网为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象&nbsp;&nbsp;新华网看图学习丨讴歌时代精神抒发人民心声总书记对文艺工作者提出这些希望- 中国日报网&nbsp",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "538e5164"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "538e5164",
+          "source": "Google News (中国)",
+          "title": "以文学之力铸魂 为民族复兴放歌 - 中国共产党新闻网",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5odTUwMjJvemRWd21lZ0VINjQ1cmNHanNBcWxFRXBtRnBObkRTU0NjaTNOWnF3SUgzaWlBMWdBQzZxUEoxWjdnLS1ZT1FfRV9uRWtwT0IyNkJPQWFKQl9EUXdoM2NGMFc4SXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-07T00:04:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-07T00:04:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "00eb8830",
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "category": "world",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
+      "article_ids": [
+        "382420eb"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "NYTimes World"
+      ],
+      "articles": [
+        {
+          "id": "382420eb",
+          "source": "NYTimes World",
+          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+          "published_at": "2026-12-06T23:34:57+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T23:34:57+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "4b1fe0da",
+      "title": "北京地铁公交发布出行提示 - 新浪网",
+      "summary": "北京地铁公交发布出行提示&nbsp;&nbsp;新浪网连夜奋战，全力保障出行！昨夜，北京街头，3.8万人次出动_信息提示_首都之窗&nbsp;&nbsp;北京市人民政府门户网站北京铁警全力应对风雪天气保障旅客出行&nbsp;&nbsp;央视网北京升级发布暴雪黄色预警信号，市民纷纷晒雪景，有司机称两个半小时车程看到30多辆车发生交通事故&nbsp;&nbsp;ThePaper.cn北京迎来降雪天气&",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "eed45351"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "eed45351",
+          "source": "Google News (中国)",
+          "title": "北京地铁公交发布出行提示 - 新浪网",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3QWVqSXV1S193TDRXOWFXbEtmZEo3VWFTT2xqN2xncDEyUTdqRk1UU2FnQW1QMDVnT0Z0QWUtNFZDMGEtQlA3Vzhkdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-06T23:33:31+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T23:33:31+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "56085934",
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "category": "world",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06INT-ukraine-commander-plgw/06INT-ukraine-commander-plgw-mediumSquareAt3X.jpg",
+      "article_ids": [
+        "c84ef04a"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "NYTimes World"
+      ],
+      "articles": [
+        {
+          "id": "c84ef04a",
+          "source": "NYTimes World",
+          "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+          "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+          "published_at": "2026-12-06T23:09:18+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T23:09:18+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "5ffb6600",
+      "title": "Latest Oil Market News and Analysis for Dec. 7",
+      "summary": "Oil rose after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "41e0f474"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "41e0f474",
+          "source": "Bloomberg",
+          "title": "Latest Oil Market News and Analysis for Dec. 7",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+          "published_at": "2026-12-06T23:03:02+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T23:03:02+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "f51f8f0f",
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+      "category": "world",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-saudi-tower-gbtk/06int-saudi-tower-gbtk-mediumSquareAt3X.jpg",
+      "article_ids": [
+        "2d467e37"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "NYTimes World"
+      ],
+      "articles": [
+        {
+          "id": "2d467e37",
+          "source": "NYTimes World",
+          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+          "published_at": "2026-12-06T23:01:32+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T23:01:32+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "59f4aef6",
+      "title": "Nvidia’s Worsening Weakness",
+      "summary": "Nvidia’s Worsening Weakness",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "1a0d7a47"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "1a0d7a47",
+          "source": "The Information",
+          "title": "Nvidia’s Worsening Weakness",
+          "link": "https://www.theinformation.com/newsletters/the-briefing/nvidias-worsening-weakness",
+          "published_at": "2026-12-06T23:01:14+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T23:01:14+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "2165cc0e",
+      "title": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
+      "summary": "Wall Street’s new overnight trading session kicked off on Monday in Asia, giving the region’s investors their first opportunity to buy and sell American shares on major US exchanges during regular bus",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "ed4b72e5"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "ed4b72e5",
+          "source": "Bloomberg",
+          "title": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+          "published_at": "2026-12-06T23:00:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T23:00:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "aa6a86c7",
+      "title": "Stocks Drop as AI Trade Faces Scrutiny, Bonds Fall: Markets Wrap",
+      "summary": "Global equities retreated for a second day as concerns about the artificial intelligence trade intensified amid the deepening scandal at chip bellwether Nvidia Corp. Treasuries edged lower, while Bitc",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "c6883328"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "c6883328",
+          "source": "Bloomberg",
+          "title": "Stocks Drop as AI Trade Faces Scrutiny, Bonds Fall: Markets Wrap",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+          "published_at": "2026-12-06T22:12:43+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T22:12:43+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "077135a2",
+      "title": "GM Has Failed to Persuade Investors It’s a Tech Company. Here’s How to Fix That",
+      "summary": "GM Has Failed to Persuade Investors It’s a Tech Company. Here’s How to Fix That",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "0eefeb44"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "0eefeb44",
+          "source": "The Information",
+          "title": "GM Has Failed to Persuade Investors It’s a Tech Company. Here’s How to Fix That",
+          "link": "https://www.theinformation.com/newsletters/the-electric/gm-failed-persuade-investors-tech-company-fix",
+          "published_at": "2026-12-06T22:00:34+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T22:00:34+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "9370d645",
+      "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+      "summary": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+      "category": "ai",
+      "image": null,
+      "article_ids": [
+        "62de4579"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "62de4579",
+          "source": "The Information",
+          "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+          "link": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work",
+          "published_at": "2026-12-06T21:52:55+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T21:52:55+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "2fbd9c72",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "article_ids": [
+        "f8e458ce"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "f8e458ce",
+          "source": "TechCrunch",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "published_at": "2026-12-06T21:42:49+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "2fbd9c72",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "article_ids": [
+        "f8e458ce"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "f8e458ce",
+          "source": "TechCrunch AI",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "published_at": "2026-12-06T21:42:49+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "a9b1e9c4",
+      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+      "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+      "category": "world",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-gambia-election-pkmj/06int-gambia-election-pkmj-mediumSquareAt3X.jpg",
+      "article_ids": [
+        "c6145372"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "NYTimes World"
+      ],
+      "articles": [
+        {
+          "id": "c6145372",
+          "source": "NYTimes World",
+          "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+          "link": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+          "published_at": "2026-12-06T21:15:58+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T21:15:58+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "d64bdadb",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+      "article_ids": [
+        "e1b25918"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "e1b25918",
+          "source": "TechCrunch",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "published_at": "2026-12-06T21:03:40+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T21:03:40+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "d64bdadb",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+      "article_ids": [
+        "e1b25918"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "e1b25918",
+          "source": "TechCrunch AI",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "published_at": "2026-12-06T21:03:40+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T21:03:40+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "07ce4012",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+      "article_ids": [
+        "44ec6123"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "44ec6123",
+          "source": "TechCrunch",
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "published_at": "2026-12-06T20:29:22+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T20:29:22+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "07ce4012",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+      "article_ids": [
+        "44ec6123"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "44ec6123",
+          "source": "TechCrunch AI",
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "published_at": "2026-12-06T20:29:22+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T20:29:22+00:00",
+      "is_merged": false
+    },
     {
       "id": "9a84e378",
       "title": "Apple could build an App Store for AI agents",
@@ -983,6 +1945,32 @@
         }
       ],
       "published_at": "2026-12-06T19:11:16+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "051932d4",
+      "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+      "summary": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+      "category": "ai",
+      "image": null,
+      "article_ids": [
+        "c5138ad4"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "c5138ad4",
+          "source": "The Information",
+          "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+          "link": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+          "published_at": "2026-12-06T19:00:42+00:00"
+        }
+      ],
+      "published_at": "2026-12-06T19:00:42+00:00",
       "is_merged": false
     },
     {
@@ -1477,994 +2465,6 @@
         }
       ],
       "published_at": "2026-12-06T15:41:01+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "4bd46846",
-      "title": "Advent Calendars Have Become a Holiday Gold Mine",
-      "summary": "Bloomberg’s Felix Salmon joins hosts Christina Ruffini and Lisa Mateo on Bloomberg This Weekend to explore how advent calendars evolved from a German religious tradition into a lucrative holiday busin",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "e547ed0d"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg"
-      ],
-      "articles": [
-        {
-          "id": "e547ed0d",
-          "source": "Bloomberg",
-          "title": "Advent Calendars Have Become a Holiday Gold Mine",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
-          "published_at": "2026-12-06T15:22:50+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T15:22:50+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "1cb6ee4f",
-      "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-      "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "d9af78ad"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "d9af78ad",
-          "source": "NYTimes World",
-          "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-          "published_at": "2026-12-06T15:05:08+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T15:05:08+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "547bad85",
-      "title": "多艘海军舰艇在第十六届中国航展向公众开放 - 新华网",
-      "summary": "多艘海军舰艇在第十六届中国航展向公众开放&nbsp;&nbsp;新华网中国航展现场｜台湾退役少校舰长看到万吨大驱“珠海舰”，激动感叹“与有荣焉”&nbsp;&nbsp;ThePaper.cn中国航展“神秘舰艇”055型万吨驱逐舰公布为珠海舰&nbsp;&nbsp;人民网中国海军055型驱逐舰183舰名称为珠海舰&nbsp;&nbsp;中国青年网海军新闻发言人回应：新型055大驱启用新号段&nbsp",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "b14a85c8"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "b14a85c8",
-          "source": "Google News (中国)",
-          "title": "多艘海军舰艇在第十六届中国航展向公众开放 - 新华网",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1ZYRlBMZXJ1M0pOS0NyeVhLakp1ZjRfT0twQzd2SU9DdU9iUUZxcGZlNVFXazBJbUFDNUFlM3psTGpWU0ZsdlY0MzNlVXVLQWNpZGxRYzJjT3p2dFFNRjdCUl9Sb0ZHbUU5VDc3UDdVWnRmMUNVMTdHR0VXMl9kNFVhNDlQZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-06T15:03:27+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T15:03:27+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "9909298b",
-      "title": "The Secret to Ferrari’s Future",
-      "summary": "While most carmakers keep warning about their profits, Ferrari is headed the other way. It has delivered record earnings and upgraded its financial targets for the year. Bloomberg Opinion columnist To",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "09ac9510"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg"
-      ],
-      "articles": [
-        {
-          "id": "09ac9510",
-          "source": "Bloomberg",
-          "title": "The Secret to Ferrari’s Future",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-06/opinion-the-secret-to-ferrari-s-future-video",
-          "published_at": "2026-12-06T15:02:20+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T15:02:20+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "45ffd1f2",
-      "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-      "summary": "While stock-market volatility has eased after the November upset, some investors are gearing up for a bumpier ride in 2027 and beyond.",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "be5c85d7"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg"
-      ],
-      "articles": [
-        {
-          "id": "be5c85d7",
-          "source": "Bloomberg",
-          "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
-          "published_at": "2026-12-06T15:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T15:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "8c188ebc",
-      "title": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡 - 中国新闻网",
-      "summary": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡&nbsp;&nbsp;中国新闻网哈马斯证实军事负责人萨比赫身亡&nbsp;&nbsp;央视网哈马斯军事负责人死于以军空袭，另有多人死伤&nbsp;&nbsp;凤凰网萨比赫被打死&nbsp;&nbsp;ThePaper.cn以色列看守政府总理内塔尼亚胡、国防部长卡茨发表联合声明&nbsp;&nbsp;Sohu",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "44f63f92"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "44f63f92",
-          "source": "Google News (中国)",
-          "title": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡 - 中国新闻网",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PX2VwVzlqM0tnaGQ5NEFmMWNxWldMVGFYWlpDa3puOVM0Q0VOVEw2VDJVU0JYTmZhNkppT3Y0NklyaFIzZ3Y1aFpRM1A1ZUVkOVUyNTczUWJHa2w0c3c5dWxEUHgwa1Ns?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-06T14:46:22+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T14:46:22+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "08ad55e0",
-      "title": "谨防冒名诈骗 国家数据集团发布风险提示 - 新华网",
-      "summary": "谨防冒名诈骗 国家数据集团发布风险提示&nbsp;&nbsp;新华网国家数据集团：网传公司统一承接业务移交的通知及相关文件、印章等均系伪造&nbsp;&nbsp;ThePaper.cn国家数据集团发声明 不法分子假冒名义开发App已举报&nbsp;&nbsp;www.itsdw.cn国家数据集团：网传国家数据集团统一承接业务移交的通知及相关文件、印章等均系伪造&nbsp;&nbsp;富途牛牛国家数",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "42d70c05"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "42d70c05",
-          "source": "Google News (中国)",
-          "title": "谨防冒名诈骗 国家数据集团发布风险提示 - 新华网",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUU9NS0NoY3VqN3hVM0N6ZC1DcmZJMEV0ZXNFcXFpTEF4cE1UVjFVcWJFYnB6b05EUENZZEFrcUMtamtSQzk3d0VUTnhIektTamJUT1pZZkVmWms3TkRHa2Npd3BEaXFiVlpsa3VDYXBBTklRczFtVms4anM0ZXEzLWtZSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-06T14:39:58+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T14:39:58+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "f1e92d83",
-      "title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
-      "summary": "For decades, finance professors, personal-finance gurus and the likes of Vanguard have preached the same advice to individual investors: put your money in cheap index funds.",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "ba690c18"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg"
-      ],
-      "articles": [
-        {
-          "id": "ba690c18",
-          "source": "Bloomberg",
-          "title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
-          "published_at": "2026-12-06T14:30:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T14:30:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "9e991c0b",
-      "title": "Northrop Grumman CEO Says US Must Prepare for Multiple Conflicts",
-      "summary": "Northrop Grumman Chair, CEO and President Kathy Warden tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that the US must ma",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "e076da6b"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg"
-      ],
-      "articles": [
-        {
-          "id": "e076da6b",
-          "source": "Bloomberg",
-          "title": "Northrop Grumman CEO Says US Must Prepare for Multiple Conflicts",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-06/northrop-ceo-says-us-must-prepare-for-multiple-conflicts-video",
-          "published_at": "2026-12-06T14:29:37+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T14:29:37+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "2ca78a9d",
-      "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-      "summary": "MetLife Investment Management chief market strategist Drew Matus joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain why he expects the Federal Reserve to raise interes",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "0adf335b"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg"
-      ],
-      "articles": [
-        {
-          "id": "0adf335b",
-          "source": "Bloomberg",
-          "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
-          "published_at": "2026-12-06T14:23:08+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T14:23:08+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "aed9dc28",
-      "title": "Navy Chief Says China Is Watching US Iran Operations",
-      "summary": "Acting US Navy Secretary Hung Cao tells Bloomberg’s David Gura at the Reagan National Defense Forum in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec tha",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "ca7dd694"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg"
-      ],
-      "articles": [
-        {
-          "id": "ca7dd694",
-          "source": "Bloomberg",
-          "title": "Navy Chief Says China Is Watching US Iran Operations",
-          "link": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
-          "published_at": "2026-12-06T14:11:56+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T14:11:56+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "539f17c1",
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
-      "article_ids": [
-        "30807988"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "30807988",
-          "source": "BBC World",
-          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T14:08:35+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T14:08:35+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "a4941a4d",
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "7e4cd931"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "7e4cd931",
-          "source": "The Verge",
-          "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-          "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-          "published_at": "2026-12-06T14:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T14:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "4e3ec6ca",
-      "title": "中国文联团结带领广大文艺工作者——扎根生活沃土 谱写时代华章 - 中国新闻网",
-      "summary": "中国文联团结带领广大文艺工作者——扎根生活沃土 谱写时代华章&nbsp;&nbsp;中国新闻网1206头条摘要&nbsp;&nbsp;北京市人民政府门户网站为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象&nbsp;&nbsp;ThePaper.cn扎根生活沃土 谱写时代华章&nbsp;&nbsp;人民日报看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望&nbsp;",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "bc1bc417"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "bc1bc417",
-          "source": "Google News (中国)",
-          "title": "中国文联团结带领广大文艺工作者——扎根生活沃土 谱写时代华章 - 中国新闻网",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HczRNb0diWXZuUmxsQ0NQTGdPVkRmRXdwQUFaOE93NWZ1cm1VNmhhVzlxdVAtYXFPbXlmNXVUcXBLNHJWMTFOYzFHRGptTlRTMk02bnlUNGs3U3NseFd2aW9mSlpwNkhzeGc?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-06T13:20:11+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T13:20:11+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "8bf4aca3",
-      "title": "There are too many yearly app recaps",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. ",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "ce60c867"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "ce60c867",
-          "source": "The Verge",
-          "title": "There are too many yearly app recaps",
-          "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-          "published_at": "2026-12-06T13:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T13:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "a0a23e9d",
-      "title": "纽约万人集会为遇害华人厨师讨公道，纽约市长、马斯克发声 - 观察者网",
-      "summary": "纽约万人集会为遇害华人厨师讨公道，纽约市长、马斯克发声&nbsp;&nbsp;观察者网纽约华人厨师遇袭身亡数千民众游行呼吁保障公共安全--国际&nbsp;&nbsp;人民网华人厨师去世，马斯克、纽约市长发声&nbsp;&nbsp;ThePaper.cn他没能回到家中，只留下260 万美元善款和布鲁克林的愤怒|罗德里格斯|吉米·吴|纽约邮报|梁杰财|谋杀罪_新浪新闻&nbsp;&nbsp;新浪网马斯",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "3afb9def"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "3afb9def",
-          "source": "Google News (中国)",
-          "title": "纽约万人集会为遇害华人厨师讨公道，纽约市长、马斯克发声 - 观察者网",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxSXZoeGM4dUpsWm5nSGRhVGt1bE9CYW1CNjMxS21PS2NqcVp4QTdLbjFCQmZRblNQQmN3NzRaVjdZMVp4OGZhZUwzWmR4bmFWcjJQNndSWkFUTWhna20wQ1pYUTY1YzU1Vk9XaFhxMDZESXM?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-06T12:57:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T12:57:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "c5b84e4a",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
-      "article_ids": [
-        "0be7a365"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "0be7a365",
-          "source": "BBC World",
-          "title": "Hamas military chief killed in overnight Gaza strike",
-          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T12:17:02+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T12:17:02+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "4f3a88b7",
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
-      "article_ids": [
-        "71184f1e"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "71184f1e",
-          "source": "BBC World",
-          "title": "Chicago Med star Marlyne Barrett dies aged 48",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T12:09:52+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T12:09:52+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "b4537f66",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
-      "article_ids": [
-        "58666185"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "58666185",
-          "source": "BBC World",
-          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-          "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T10:51:18+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T10:51:18+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "2b3946ef",
-      "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-      "summary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "c13c6ce3"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "c13c6ce3",
-          "source": "NYTimes World",
-          "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-          "link": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-          "published_at": "2026-12-06T08:05:30+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T08:05:30+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d0595fce",
-      "title": "良法善治｜从张居正“法之必行”看总书记用典考量 - 人民网",
-      "summary": "良法善治｜从张居正“法之必行”看总书记用典考量&nbsp;&nbsp;人民网在Google 新闻上查看更多头条新闻和观点",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "75d974c7"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "75d974c7",
-          "source": "Google News (中国)",
-          "title": "良法善治｜从张居正“法之必行”看总书记用典考量 - 人民网",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wVmN2WTBDTWNuXzBDc1NsVjRkY1ZCU0pNSUpDMlo4dnNtNEltQUlXSjA1SXZJNTZDWjB1OEk2cF9hY2FjQ0xuVi1GUXBWbFJvZm9ETDJTTWtxUjRyMklzc2xZekFMVHBhT19kS0pXRWw2UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-06T07:08:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T07:08:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d83df262",
-      "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
-      "summary": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/08/25/world/00int-india-guns-promo/00int-india-guns-promo-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "e9040864"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "e9040864",
-          "source": "NYTimes World",
-          "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
-          "link": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
-          "published_at": "2026-12-06T05:01:11+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T05:01:11+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "fa392651",
-      "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
-      "summary": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/04/world/04Int-Stockholm-bar-dispatch-top-art/04Int-Stockholm-bar-dispatch-top-art-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "0639c301"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "0639c301",
-          "source": "NYTimes World",
-          "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
-          "link": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
-          "published_at": "2026-12-06T05:01:10+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T05:01:10+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "80e9f779",
-      "title": "国际志愿者日：同心同行 - 新华网",
-      "summary": "国际志愿者日：同心同行&nbsp;&nbsp;新华网各地开展志愿服务活动 弘扬志愿精神&nbsp;&nbsp;光明网中国国际志愿者行动发布统一标识和服饰&nbsp;&nbsp;凤凰网山东来罗定赶场文明集市，解锁不一样的国际志愿者日&nbsp;&nbsp;Sohu志愿同心 世界同行——南通市举办2026年“12·5”国际志愿者日主题活动&nbsp;&nbsp;China Daily",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "4b549afb"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "4b549afb",
-          "source": "Google News (中国)",
-          "title": "国际志愿者日：同心同行 - 新华网",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc3FWa1Z1bHRlNlU0aGh0OHc1OE5uVUJzbEJFYmw3c0xjWDd3VU9kaWhmcWlHcUstX3JMbnpVNlY0X3hxbnJaUnVIb180WE1OcDJTUWQtU3B5NEE5bUoteXZ3TWlLc1NhT1NTWndKN3VVS19OcUNOQ1NTbjcxZnhlYVR3?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-06T01:03:34+00:00"
-        }
-      ],
-      "published_at": "2026-12-06T01:03:34+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "228b0822",
-      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "522477aa"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "522477aa",
-          "source": "NYTimes World",
-          "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-          "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-          "published_at": "2026-12-05T23:31:49+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T23:31:49+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "c5b20783",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "bb6b2ee2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "bb6b2ee2",
-          "source": "The Verge",
-          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-          "published_at": "2026-12-05T22:46:47+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T22:46:47+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "c5b20783",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents",
-      "category": "ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "bb6b2ee2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge AI"
-      ],
-      "articles": [
-        {
-          "id": "bb6b2ee2",
-          "source": "The Verge AI",
-          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-          "published_at": "2026-12-05T22:46:47+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T22:46:47+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "fbd0d2ea",
-      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "e72d5281"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "e72d5281",
-          "source": "NYTimes World",
-          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-          "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published_at": "2026-12-05T22:08:11+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T22:08:11+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "023bdf5b",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then the",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "f25d1fcb"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "f25d1fcb",
-          "source": "The Verge",
-          "title": "Yo, one of the most pointless apps ever, is back",
-          "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-          "published_at": "2026-12-05T20:55:57+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T20:55:57+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "a726b97b",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "e1fa4dc8"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "e1fa4dc8",
-          "source": "The Verge",
-          "title": "Fortnite launches its ‘next era’ with a new way to play",
-          "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-          "published_at": "2026-12-05T20:33:04+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T20:33:04+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "598b3a40",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-      "article_ids": [
-        "00333832"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "00333832",
-          "source": "TechCrunch",
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-          "published_at": "2026-12-05T20:22:40+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T20:22:40+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "598b3a40",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-      "article_ids": [
-        "00333832"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "00333832",
-          "source": "TechCrunch AI",
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-          "published_at": "2026-12-05T20:22:40+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T20:22:40+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "304288d3",
-      "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
-      "summary": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "aa2877ef"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Information"
-      ],
-      "articles": [
-        {
-          "id": "aa2877ef",
-          "source": "The Information",
-          "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
-          "link": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
-          "published_at": "2026-12-05T20:13:34+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T20:13:34+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "51cb9a56",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "e4bb4587"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "e4bb4587",
-          "source": "The Verge",
-          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "published_at": "2026-12-05T19:49:32+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T19:49:32+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "51cb9a56",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our",
-      "category": "ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "e4bb4587"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge AI"
-      ],
-      "articles": [
-        {
-          "id": "e4bb4587",
-          "source": "The Verge AI",
-          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "published_at": "2026-12-05T19:49:32+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T19:49:32+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "6f4c1825",
-      "title": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
-      "summary": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
-      "category": "ai",
-      "image": null,
-      "article_ids": [
-        "1334a543"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Information"
-      ],
-      "articles": [
-        {
-          "id": "1334a543",
-          "source": "The Information",
-          "title": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
-          "link": "https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography",
-          "published_at": "2026-12-05T19:28:57+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T19:28:57+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "3e29243a",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-      "article_ids": [
-        "3a1adfac"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "3a1adfac",
-          "source": "TechCrunch",
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "published_at": "2026-12-05T18:51:03+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T18:51:03+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "3e29243a",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-      "article_ids": [
-        "3a1adfac"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "3a1adfac",
-          "source": "TechCrunch AI",
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "published_at": "2026-12-05T18:51:03+00:00"
-        }
-      ],
-      "published_at": "2026-12-05T18:51:03+00:00",
       "is_merged": false
     }
   ]
