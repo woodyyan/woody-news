@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2026-12-15",
+      "edition": "evening",
+      "file": "2026-12-15-evening.json"
+    },
+    {
       "date": "2026-12-13",
       "edition": "morning",
       "file": "2026-12-13-morning.json"
@@ -1826,5 +1831,5 @@
       "file": "2026-03-26.json"
     }
   ],
-  "latest": "2026-12-13-morning"
+  "latest": "2026-12-15-evening"
 }
