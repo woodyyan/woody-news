@@ -1,10 +1,550 @@
 {
   "date": "2026-12-17",
   "edition": "morning",
-  "updated_at": "2026-12-17T04:38:19.892937+08:00",
+  "updated_at": "2026-12-17T11:59:06.537382+08:00",
   "article_count": 60,
   "cluster_count": 60,
   "articles": [
+    {
+      "id": "09c2b974",
+      "title": "Japan’s 20-Year Bond Sale Sees Weaker Demand on Lower Yields",
+      "title_original": "Japan’s 20-Year Bond Sale Sees Weaker Demand on Lower Yields",
+      "summary": "Japan’s 20-year government bond auction Thursday drew slightly weaker demand than the 12-month average, as a recent decline in yields and caution ahead of the Bank of Japan’s policy decision dampened ",
+      "summary_original": "Japan’s 20-year government bond auction Thursday drew slightly weaker demand than the 12-month average, as a recent decline in yields and caution ahead of the Bank of Japan’s policy decision dampened investor appetite.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-17T03:39:48+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "7501be3c",
+      "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
+      "title_original": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
+      "summary": "Thailand’s stocks are set for a fourth year of foreign outflows as one of Southeast Asia’s biggest comeback stories loses steam.",
+      "summary_original": "Thailand’s stocks are set for a fourth year of foreign outflows as one of Southeast Asia’s biggest comeback stories loses steam.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/thailand-s-stocks-on-brink-of-fourth-year-of-foreign-outflows",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-17T03:16:16+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "f9d03aba",
+      "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
+      "title_original": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
+      "summary": "Copper extended a rebound from a one-year low as a rally in technology stocks revived optimism over the artificial intelligence trade, brightening the demand outlook for the metal used for power infra",
+      "summary_original": "Copper extended a rebound from a one-year low as a rally in technology stocks revived optimism over the artificial intelligence trade, brightening the demand outlook for the metal used for power infrastructure and data centers.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/copper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-17T03:11:25+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "3a4741ec",
+      "title": "Australian Pension Funds on Track for Weakest Returns Since 2022",
+      "title_original": "Australian Pension Funds on Track for Weakest Returns Since 2022",
+      "summary": "Australian pension funds are on course to post the weakest annual returns in four years after equities markets struggled in 2026.",
+      "summary_original": "Australian pension funds are on course to post the weakest annual returns in four years after equities markets struggled in 2026.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/australian-pension-funds-on-track-for-weakest-returns-since-2022",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-17T02:53:27+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "753ed32b",
+      "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
+      "title_original": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
+      "summary": "A gauge of state-run lenders’ shares has fallen more than 6% this week.",
+      "summary_original": "A gauge of state-run lenders’ shares has fallen more than 6% this week.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/drought-risks-hit-india-bank-stocks-as-nifty-s-record-bid-stalls",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-17T02:36:36+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "463103a3",
+      "title": "三部门向甘肃增调1000套救灾板房 - 新浪财经_金融信息服务商",
+      "title_original": null,
+      "summary": "三部门向甘肃增调1000套救灾板房&nbsp;&nbsp;新浪财经_金融信息服务商甘肃会宁：寒冬里的温暖守护&nbsp;&nbsp;中国日报网争分夺秒抢救被困群众 武警官兵奋战在柳家岔村的24小时&nbsp;&nbsp;中国青年网近2万件救灾物资调出 记者直击会宁县物资调运现场&nbsp;&nbsp;光明网石油和化工企业驰援甘肃会宁震区|应急指挥中心|抗震救灾|甘肃省|会宁县|白银市&nbsp;&",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UbEt4SDlkMlc1MVhJblJIZEtaLTRsdV9GTHNrVld6QnV3WmdRbDJKR3FZS2tsUXVaUDZ1YV82cjJ4a3FneDM1WFdISXBoU0pjQ3BxWkVTSl84WVRBc0s4d3k3czdLb1pGS3JFbU1iQWpTdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-17T02:35:32+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "e788de96",
+      "title": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
+      "title_original": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
+      "summary": "Japanese refiner and oil trading company Idemitsu Kosan Co. Ltd. is actively exploring opportunities in US liquefied natural gas, according to people familiar with the matter.",
+      "summary_original": "Japanese refiner and oil trading company Idemitsu Kosan Co. Ltd. is actively exploring opportunities in US liquefied natural gas, according to people familiar with the matter.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/japanese-oil-trader-idemitsu-eyes-lng-opportunities-in-the-us",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-17T02:25:11+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "256e2d02",
+      "title": "安徽芜湖：雪后特巡光伏电站 迎峰度冬有保障 - 中国能源新闻网",
+      "title_original": null,
+      "summary": "安徽芜湖：雪后特巡光伏电站 迎峰度冬有保障&nbsp;&nbsp;中国能源新闻网迎峰度冬勇担当 保供有力暖三秦——国网陕西电力全力保障冬季电力安全可靠供应&nbsp;&nbsp;手机新浪网马鞍山：迎战寒潮风雪 保障用电无忧&nbsp;&nbsp;人民网－安徽频道硬核除冰机器人上线！10分钟啃完500米高压线：还能自己飞到下一段&nbsp;&nbsp;凤凰网各地打好供电服务“组合拳” 迎“寒”而上保",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95Qk5MV0NyRzJfeFI2Y3NyOHVwWF9xdUtvN1Jtdk5UZlZhUEhDTGFYc0EzT3VSS0dXQ3hGZFlncTRtME4zWVNZUnl5TTdxc0NQYVdVQkc4cHZib09mOE5wZ3hzdGs1Zkh2UW1PcXNXaFhsUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-17T01:50:37+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "accc340c",
+      "title": "北京对“习特会”高度评价，但现实情况更为复杂 - 纽约时报中文网",
+      "title_original": null,
+      "summary": "北京对“习特会”高度评价，但现实情况更为复杂&nbsp;&nbsp;纽约时报中文网时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤&nbsp;&nbsp;凤凰网近镜头｜“中美关系历史性、标志性一年”&nbsp;&nbsp;China Daily时政微纪录丨2026年中美元首四次会晤的精彩瞬间(含视频)&nbsp;&nbsp;新浪新闻_手机新浪网特朗普与习近平在迈阿密举行今年第四次会晤&nbsp;",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhY3JiU0M0Z0xCT3prLUxtVUdjN1hVdnlQMjM5aFdlVTBWSDAwaHoyOC1VaFVGVDc5cmduel84dzBJdW81NXA5bzFrQkg2Q185NGJHVlVLcnNMZUM0NlMxVkd2V1kzY0pORU9aQ3hNT1ladw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-17T01:49:26+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "bd12a3fb",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "title_original": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "summary_original": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/Apple-Vision-Pro-M5-and-R1-chips-251015_big.jpg.large_2x.jpg?w=1200",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-17T01:25:21+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "bb86d3d2",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "title_original": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "summary_original": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-17T01:09:22+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "bb86d3d2",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "title_original": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "summary_original": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-17T01:09:22+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "5f8e598a",
+      "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar",
+      "title_original": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar",
+      "summary": "Southeast Asian stocks are set to enter a bear market as a strong dollar and uncertainty over US chip curbs cloud the region’s economic outlook.",
+      "summary_original": "Southeast Asian stocks are set to enter a bear market as a strong dollar and uncertainty over US chip curbs cloud the region’s economic outlook.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/southeast-asia-stocks-set-for-bear-market-on-chip-curbs-dollar",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-17T01:08:40+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "f1d9192f",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "title_original": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "summary_original": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-17T00:59:09+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "0034e485",
+      "title": "火箭为什么要换地方发射 海上发射优势多 - 中华军事",
+      "title_original": null,
+      "summary": "火箭为什么要换地方发射 海上发射优势多&nbsp;&nbsp;中华军事在Google 新闻上查看更多头条新闻和观点",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55aUVtRFJsT3lGQm1KMGJSY3ZVY28xejVucHZKMno5NmRvZkJSSVNsaDJyNlp5a1haT29tbURoT21SYmRyNEp6MWJ3Ym51YjdwSkh1NzFjblVsOTFHQ0ZQbzZ0RUtTMlFCTnZCZFpac0c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-17T00:49:39+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "def7338e",
+      "title": "新一轮雨雪冰冻过程来袭 中东部大部气温持续偏低 - 新华网",
+      "title_original": null,
+      "summary": "新一轮雨雪冰冻过程来袭 中东部大部气温持续偏低&nbsp;&nbsp;新华网南方多地冻雨来袭：如何形成、危害多大？&nbsp;&nbsp;光明网大气环流推来“雪国列车” 冷空气一车一车抵鄂新一轮暴雪在路上，湖北省抢抓24小时晴冷窗口积极应对&nbsp;&nbsp;中华网凌晨风雪里的那抹蓝，为市民扫出平安畅通路&nbsp;&nbsp;凤凰网中央气象台：甘肃、陕西、河南、安徽、湖北、湖南、重庆东部、贵",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xX0NnNE51MzdiVkxJVXlndzJ0NnB5OGZ6WmZoUkIzVDBIb1NwdVVIZ1dQT252QUtrc1pXdzY4emE1dnZGU0xmM3hQUWY3VFBRNFlNeFFFTDhxSGM1VC10RmtCVFNWLTRZNmlWNnpjRm9Cd1pKbTRuOFprcWZfenM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-17T00:45:35+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "78aaa2a7",
+      "title": "习近平主席G20峰会重要讲话引发国际社会强烈共鸣 - 四川在线",
+      "title_original": null,
+      "summary": "习近平主席G20峰会重要讲话引发国际社会强烈共鸣&nbsp;&nbsp;四川在线【Bilingual】习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）_重要语汇&nbsp;&nbsp;北京市人民政府外事办公室海外侨胞关注G20峰会：中国方案为全球经济增长添动力&nbsp;&nbsp;新浪新闻_手机新浪网2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ILU9oU19kdUxvUHNubjI0VXVnaENaLVlpbjBkTmN6Z3Axa0VnTG9IUGhJVXpKX3p2TXpXYzgtVTVwaVNHR0c3cVRGcTlDN1kzaThSbkpnMmgzLXB6ZUd6RA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-17T00:37:10+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "512f6b28",
+      "title": "观测到约-3℃ 超导转变，我国科研团队实现氢基超导新突破 - IT之家",
+      "title_original": null,
+      "summary": "观测到约-3℃ 超导转变，我国科研团队实现氢基超导新突破&nbsp;&nbsp;IT之家《自然》三篇论文验证镧钪氢超导：吉林大学团队升温至14℃仍保持零电阻&nbsp;&nbsp;凤凰网科技超导转变温度纪录实现新突破&nbsp;&nbsp;ThePaper.cn逼近0℃！中国科研团队刷新超导温度世界纪录：距室温超导更进一步&nbsp;&nbsp;驱动之家高压三元La–Sc-H中接近270 K超导起",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yUHRxcDdnaWd5R1NxYlBwOFcxekZUYnNmRjh2Tl96elI5dHRCQ0NKd25PUmQ2ejZMN05sWTZXN05PamdPVm9GNF8tc0w?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-17T00:33:59+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ced3bc70",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "title_original": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
+      "summary_original": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ced3bc70",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "title_original": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
+      "summary_original": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "715c937f",
+      "title": "美官员称对台政策和芯片出口政策未变 台北驳斥北京涉台说法 - 美国之音",
+      "title_original": null,
+      "summary": "美官员称对台政策和芯片出口政策未变 台北驳斥北京涉台说法&nbsp;&nbsp;美国之音特朗普罕见点名赖清德，“台独”遭当头暴击&nbsp;&nbsp;凤凰网火线评论｜中美互动大年收官 特朗普涉台重大表态再创罕例&nbsp;&nbsp;财新外交部回应特朗普称美方对台政策不变&nbsp;&nbsp;中国青年网特朗普表示不支持台湾地区领导人的想法和举动，外交部回应&nbsp;&nbsp;ThePape",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHpCM1lWQkk2OVExS2hIaVBnQnFYZjhlb3JVQ0ZTQTRzYjhfWm9OSzdfS0xPNmFONllYSGw2M29aaXNsWWJ6YWxldmtLTXdBSWxNRkpnZHFRZXEtdV9oRlZZZDdfMkl5RkRHWXV3aFA0OVNKMWplLTZiLXJORXc5S2t3RWFZc1RxSzZWcGdnRmtVNXZscGp2LTNHNkM4NFQ5ektZd1ZZYk03STRESUxQOVVOSkE2R196Z1E3bDlDWDRBQVhZT2fSAcgBQVVfeXFMUGZZbEp5SThBV2FFMGcxQ3Q3dDEtcWhvdW1vUFdlU2xtYks4REFPb253Qy1FQm8wc1RTUmdLRE1nYUVCVThDNGpfYUhodGYyOHhhTEhFM18zYkE5eEZlNG9VWFdtTVZITWhvcHBHTENVLUlNb01oMEVmeVBkMFdIZko1OFBrNVJLUEVYVjJ1NXBMc0NnM05OWlJFRnJQTEFwWTc5alFIbUVodjlTUUZqeXRxWGFLWGh2Mzh3Uk1HTUhJVU1fUVZEVjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-17T00:05:35+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "5749a075",
+      "title": "2026中国新媒体大会综述：潮领变革 媒启新篇 - 潮新闻客户端",
+      "title_original": null,
+      "summary": "2026中国新媒体大会综述：潮领变革 媒启新篇&nbsp;&nbsp;潮新闻客户端“新华语典”亮相2026中国新媒体技术展&nbsp;&nbsp;新华网三个“关键词”看懂2026中国新媒体大会&nbsp;&nbsp;中国网2026中国新媒体大会杭州开幕：四大IP主创共话创作故事与成长心得&nbsp;&nbsp;凤凰网2026中国新媒体大会在浙江杭州开幕&nbsp;&nbsp;光明网",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGlZSEM5ODdnSEdLWmlmSlN3R3g2SEF2bkpHa2VpUW94MWVGTVVzRWxsQzAxYUdRMGZzWFFndi1RVGIta24wNFhOTVR6UnJ4QnZWbG1XSEIxbmRaeWdyME9ubTlwTDdxZlJ1TndqTFBkM3Z1NllfWkx5emprTUVNNExjOFRLMFZ4LWl5ckhyODBCVEJ6dDc5ek9ySWFNdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-16T23:44:16+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "9bb85cee",
+      "title": "Latest Oil Market News and Analysis for Dec. 17",
+      "title_original": "Latest Oil Market News and Analysis for Dec. 17",
+      "summary": "Oil rose for a second day, as mounting hostilities in the Middle East threatened resilient flows out of the region.",
+      "summary_original": "Oil rose for a second day, as mounting hostilities in the Middle East threatened resilient flows out of the region.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-16T23:01:30+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "a2087f0a",
+      "title": "多部门骨干入驻江苏两级12345热线，看诉即办解决群众雪天急难愁盼 - 紫牛新闻",
+      "title_original": null,
+      "summary": "多部门骨干入驻江苏两级12345热线，看诉即办解决群众雪天急难愁盼&nbsp;&nbsp;紫牛新闻南京鼓楼区多方联动筑牢扫雪防冻安全防线&nbsp;&nbsp;新华网江苏频道南京大雪交通未受明显影响，网友：“扫雪办”扳回一局&nbsp;&nbsp;ThePaper.cn南京江北新区综合行政执法总队900余人次除雪保出行&nbsp;&nbsp;人民网－江苏频道暴雪蓝色预警！江苏气象发布低温健康风险提",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mUlM1SWVaRWRfNHBiMm1kdUY5X3N6UnJKRGptVVBfYnNRcWR1cDBPa1lvMUNPLXNQdHc0UTdrVGV5dEFKUUc2TmRrSEFIX1FVaWVKVm1IaHZId1lOcUItZV93MVJWeWV0bjFqT2NOMA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-16T22:51:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "7de5ff1d",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "title_original": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "summary_original": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "image": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-16T22:40:04+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "b4e0fe09",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "title_original": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "summary_original": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-16T22:30:49+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "8a2ff21d",
+      "title": "Asian Stocks Climb on Wave of AI Deals, Bonds Drop: Markets Wrap",
+      "title_original": "Asian Stocks Climb on Wave of AI Deals, Bonds Drop: Markets Wrap",
+      "summary": "Asian stocks rallied as a flurry of technology deals involving artificial intelligence collaboration and chip financing boosted optimism about the sector.",
+      "summary_original": "Asian stocks rallied as a flurry of technology deals involving artificial intelligence collaboration and chip financing boosted optimism about the sector.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-16T22:13:27+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "a607d9f6",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "title_original": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "summary_original": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-16T22:01:11+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "a607d9f6",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "title_original": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "summary_original": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-16T22:01:11+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "3d5313ed",
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "title_original": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "summary_original": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/The-Factory-RLS.jpg?resize=1200,800",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-16T21:51:20+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "8af16e2b",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "title_original": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new",
+      "summary_original": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-16T20:48:54+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "8af16e2b",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "title_original": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new",
+      "summary_original": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-16T20:48:54+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "a6fae3c3",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "title_original": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "summary_original": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Valency-founder-Joshua-Bloom.jpg?resize=1200,916",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-16T20:40:08+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "2f8a3504",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "title_original": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "summary_original": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-16T20:40:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "2f8a3504",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "title_original": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "summary_original": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-16T20:40:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "f0c8861f",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "title_original": "Muse arrives on Meta AI glasses in the US",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "summary_original": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-16T20:38:07+00:00",
+      "edition": "morning"
+    },
     {
       "id": "a60325f2",
       "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
@@ -364,549 +904,945 @@
       "lang": "en",
       "published_at": "2026-12-16T18:10:29+00:00",
       "edition": "morning"
-    },
-    {
-      "id": "30425e32",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "title_original": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "summary_original": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-16T18:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "03785a34",
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "title_original": "Even Apple can’t make ‘health age’ a good idea",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the",
-      "summary_original": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January 8th. Opt in for Optimizer here. Last week, [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-16T18:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "30425e32",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "title_original": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "summary_original": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-16T18:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "28482043",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "title_original": "Florida couple charged after pet raccoon kills baby at nursery",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "summary_original": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-16T17:46:06+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "2e25476a",
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "title_original": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-      "summary_original": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-16T17:45:34+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "20aa6075",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "title_original": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "summary_original": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-16T17:39:53+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "20aa6075",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "title_original": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "summary_original": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-16T17:39:53+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "b8cfdde0",
-      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-      "title_original": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite",
-      "summary_original": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-16T17:26:06+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "54668429",
-      "title": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
-      "title_original": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
-      "summary": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
-      "summary_original": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-16T17:23:37+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "a8235e3a",
-      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-      "title_original": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
-      "summary_original": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/12/fervo-geothermal-site-at-night.jpg?resize=1200,675",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-16T17:17:57+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "a1ab98ed",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "title_original": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "summary_original": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-16T16:54:50+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "225cd936",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "title_original": "OpenAI thinks AI agents need to get simpler",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep",
-      "summary_original": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-16T16:33:19+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "225cd936",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "title_original": "OpenAI thinks AI agents need to get simpler",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep",
-      "summary_original": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "category": "ai",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published_at": "2026-12-16T16:33:19+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e32829e5",
-      "title": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期 - UN News",
-      "title_original": null,
-      "summary": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期&nbsp;&nbsp;UN News卸任联合国秘书长前，古特雷斯这样评价中国&nbsp;&nbsp;凤凰网安理会就下任联合国秘书长遴选举行第11轮意向性投票&nbsp;&nbsp;手机新浪网古特雷斯告别演说：以沉重心情离开联合国&nbsp;&nbsp;中国日报网即将卸任，联合国秘书长古特雷斯用中文等六种语言说“谢谢”&nbsp;&n",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Bb2hHeHJWVEpyUmFrSjBhQ3dqeTZVblZwS1Q4WU1xN25XZVVvQjRkQThIYWd3c091azFSX1RUU2VhWWRsOXN3YS11UDhlOFdXQ3hMNkVUbw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-16T16:21:24+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "fa7f540f",
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "title_original": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "summary": "That can fund a lot of nuclear weapons.",
-      "summary_original": "That can fund a lot of nuclear weapons.",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/north-korea-nuclear-crypto-theft.jpg?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-16T16:03:47+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "63e7626a",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "title_original": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "summary_original": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-16T15:54:58+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "63e7626a",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "title_original": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "summary_original": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-16T15:54:58+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "22c18b56",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "title_original": "Photoshop and Lightroom will let you disable generative AI",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all gener",
-      "summary_original": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "category": "ai",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published_at": "2026-12-16T15:45:27+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "3dde5c41",
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "title_original": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "summary_original": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Echo-Show-16-Device-Hero-1080x1080-1.png?w=1080",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-16T15:43:42+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "48afe332",
-      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "title_original": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-      "summary_original": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-16T15:38:52+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "9733d5e2",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "title_original": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "summary_original": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-16T15:34:04+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "9733d5e2",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "title_original": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "summary_original": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-16T15:34:04+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "54d27756",
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "title_original": "Orange Collective has a new playbook for AI-native venture capital",
-      "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-      "summary_original": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/image-3.png?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-16T15:15:05+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "99ff80e2",
-      "title": "广东加入下雪群聊 粤北迎来首场雪 - 中华网",
-      "title_original": null,
-      "summary": "广东加入下雪群聊 粤北迎来首场雪&nbsp;&nbsp;中华网“湿冷模式”即将上线！广东或将出现雨夹雪&nbsp;&nbsp;ThePaper.cn最低8℃左右！冷空气这次来真的了|中国气象局|贵州省|深圳市|暴雪|气象预警&nbsp;&nbsp;新浪财经_金融信息服务商广东省肇庆市怀集县发布寒冷黄色预警信号&nbsp;&nbsp;天气网据广东气象台，18日夜间（周五）起，新一股冷空气开始影响广东",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oZVVJdWpacng4bDI2LUFzak85Q055UnhPalRJNjFPOGhSemxCTTRMb09NYWhVbThhNkNQaU1fb1RzamwtUjlNZFk0ODVLOUMxZUxDcXhTTFdfcjdZcTN0Qm1vdTh5andCOUIyUFRydV8?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-16T14:54:46+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "2e39087d",
-      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-      "title_original": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-      "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-      "summary_original": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-16T14:54:06+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "805f6332",
-      "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
-      "title_original": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
-      "summary": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
-      "summary_original": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-16T14:44:03+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "222dbd4a",
-      "title": "南京理工大学师生热议习近平总书记对高校思想政治工作的重要指示精神 - 钟声网",
-      "title_original": null,
-      "summary": "南京理工大学师生热议习近平总书记对高校思想政治工作的重要指示精神&nbsp;&nbsp;钟声网习近平对高校思想政治工作作出重要指示&nbsp;&nbsp;凤凰网十年：一所“尖兵”高校的立德树人答卷- 中国日报网&nbsp;&nbsp;China Daily从“一门课”到“一种模式” 奏响“艺术＋思政”融合育人最强音&nbsp;&nbsp;人民网－四川频道丁薛祥出席全国高校思想政治工作会议并讲话&n",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzLUNoUFhzRWdIakgzeUNBS0pHLUw4T2dLT1diQ2pIMG5WdDBla2tuZDN2VDctaHFYazNTVjJLMDFhOFRuZFZKYm9pWWYwTTlYUjQ4OHhLWTR5T21Uc2lCQw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-16T14:32:40+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "8da0b5de",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "title_original": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "summary_original": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-16T14:22:58+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "1fb39f4b",
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "title_original": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "summary_original": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-16T14:21:56+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "0d291fe9",
-      "title": "中国副外长华春莹再度出任外交部新闻发言人 - 联合早报",
-      "title_original": null,
-      "summary": "中国副外长华春莹再度出任外交部新闻发言人&nbsp;&nbsp;联合早报外交部副部长华春莹再度出任外交部新闻发言人&nbsp;&nbsp;新浪新闻中央国家机关和地方2027年新闻发言人名录发布&nbsp;&nbsp;ThePaper.cn新闻发言人名录“上新”，国防部第二位“80后”发言人来了&nbsp;&nbsp;新京报中央多部门集中增设“省部级新闻发言人”，多由副部长担任&nbsp;&nbsp",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ydGpicXFwZXhqSGo3Y21NVTlIYjZTeElKVWtaZXBXaGhJWlhydjMyLU10cHlNbWNhcDdyRnlUekZtYUduc0J3Y2EzeU1WdzZYVy1Da2UtaXU5UnVIQ1lZbk8wSWEwZXJydHU4?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-16T14:21:11+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "a82216f2",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "title_original": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confir",
-      "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
-      "image_validated": true,
-      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "category": "ai",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published_at": "2026-12-16T14:10:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "27d297d2",
-      "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-      "title_original": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-      "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-      "summary_original": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-16T14:04:56+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e6e5333c",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "title_original": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "summary_original": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "3987f4a3",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "title_original": "Bots have taken over the internet. The data confirms it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding ",
-      "summary_original": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
-      "image_validated": true,
-      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "category": "ai",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "d61f475c",
-      "title": "湖北恩施聚力迎战低温雨雪冰冻天气 - 新华网",
-      "title_original": null,
-      "summary": "湖北恩施聚力迎战低温雨雪冰冻天气&nbsp;&nbsp;新华网特大暴雪要来了！多地列车可能晚点停运&nbsp;&nbsp;新浪财经南方多地冻雨来袭：如何形成、危害多大？&nbsp;&nbsp;Sohu暴雪虽冷，湖北却暖暖的！&nbsp;&nbsp;央视网凌晨风雪里的那抹蓝，为市民扫出平安畅通路&nbsp;&nbsp;凤凰网",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lcklFQzRNZFVyNDM2ZE1lZFVHS3N6VzhTUjRLbzNzZVJ4RzBQcEhkOHMyalJ3V1drZlVmcGpwOWRRQVA1dk5HT0wwZlI4eEF0aHRTVWtfVUlfa2RpRkF1ZXVOSEt2dU9xT0xBbW1rZi1lZ0JnQzdYMEpBbGZzWGM?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-16T13:50:36+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "adffc31d",
-      "title": "民航局回应充电宝乘机新规：严堵安全漏洞 将预留合理过渡期 - 中国民航网",
-      "title_original": null,
-      "summary": "民航局回应充电宝乘机新规：严堵安全漏洞 将预留合理过渡期&nbsp;&nbsp;中国民航网就充电宝新规，民航局回应&nbsp;&nbsp;新浪财经充电宝乘机新规征求意见，3C认证的旧充电宝还能上飞机吗？&nbsp;&nbsp;凤凰网3C之外再加“新国标” 充电宝上飞机门槛又要提高了？&nbsp;&nbsp;浙江新闻两三百块的新国标充电宝，暴击打工人的钱包&nbsp;&nbsp;36Kr",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjUnQ0ZTdUSjQ1RXRPMllTZEF4cmtpZFZhQWlHa1dyY2VPWGpTNHJWSEE4eXd6Z0NBcjhqWVdlN0ZaM1RqaXFCSDhkMHdmX2NjWVdXQ3otN3NhWE1oMjJETkNBazBCTjdsYkJfcw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-16T13:50:00+00:00",
-      "edition": "morning"
     }
   ],
   "clusters": [
+    {
+      "id": "f817bed2",
+      "title": "Japan’s 20-Year Bond Sale Sees Weaker Demand on Lower Yields",
+      "summary": "Japan’s 20-year government bond auction Thursday drew slightly weaker demand than the 12-month average, as a recent decline in yields and caution ahead of the Bank of Japan’s policy decision dampened ",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "09c2b974"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "09c2b974",
+          "source": "Bloomberg",
+          "title": "Japan’s 20-Year Bond Sale Sees Weaker Demand on Lower Yields",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average",
+          "published_at": "2026-12-17T03:39:48+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T03:39:48+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "b5101585",
+      "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
+      "summary": "Thailand’s stocks are set for a fourth year of foreign outflows as one of Southeast Asia’s biggest comeback stories loses steam.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "7501be3c"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "7501be3c",
+          "source": "Bloomberg",
+          "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-17/thailand-s-stocks-on-brink-of-fourth-year-of-foreign-outflows",
+          "published_at": "2026-12-17T03:16:16+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T03:16:16+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "65ce7aa0",
+      "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
+      "summary": "Copper extended a rebound from a one-year low as a rally in technology stocks revived optimism over the artificial intelligence trade, brightening the demand outlook for the metal used for power infra",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "f9d03aba"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "f9d03aba",
+          "source": "Bloomberg",
+          "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-17/copper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand",
+          "published_at": "2026-12-17T03:11:25+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T03:11:25+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "6f51b515",
+      "title": "Australian Pension Funds on Track for Weakest Returns Since 2022",
+      "summary": "Australian pension funds are on course to post the weakest annual returns in four years after equities markets struggled in 2026.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "3a4741ec"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "3a4741ec",
+          "source": "Bloomberg",
+          "title": "Australian Pension Funds on Track for Weakest Returns Since 2022",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-17/australian-pension-funds-on-track-for-weakest-returns-since-2022",
+          "published_at": "2026-12-17T02:53:27+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T02:53:27+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "c6b0b1eb",
+      "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
+      "summary": "A gauge of state-run lenders’ shares has fallen more than 6% this week.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "753ed32b"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "753ed32b",
+          "source": "Bloomberg",
+          "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/drought-risks-hit-india-bank-stocks-as-nifty-s-record-bid-stalls",
+          "published_at": "2026-12-17T02:36:36+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T02:36:36+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "e5389010",
+      "title": "三部门向甘肃增调1000套救灾板房 - 新浪财经_金融信息服务商",
+      "summary": "三部门向甘肃增调1000套救灾板房&nbsp;&nbsp;新浪财经_金融信息服务商甘肃会宁：寒冬里的温暖守护&nbsp;&nbsp;中国日报网争分夺秒抢救被困群众 武警官兵奋战在柳家岔村的24小时&nbsp;&nbsp;中国青年网近2万件救灾物资调出 记者直击会宁县物资调运现场&nbsp;&nbsp;光明网石油和化工企业驰援甘肃会宁震区|应急指挥中心|抗震救灾|甘肃省|会宁县|白银市&nbsp;&",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "463103a3"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "463103a3",
+          "source": "Google News (中国)",
+          "title": "三部门向甘肃增调1000套救灾板房 - 新浪财经_金融信息服务商",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UbEt4SDlkMlc1MVhJblJIZEtaLTRsdV9GTHNrVld6QnV3WmdRbDJKR3FZS2tsUXVaUDZ1YV82cjJ4a3FneDM1WFdISXBoU0pjQ3BxWkVTSl84WVRBc0s4d3k3czdLb1pGS3JFbU1iQWpTdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-17T02:35:32+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T02:35:32+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "6442ee85",
+      "title": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
+      "summary": "Japanese refiner and oil trading company Idemitsu Kosan Co. Ltd. is actively exploring opportunities in US liquefied natural gas, according to people familiar with the matter.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "e788de96"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "e788de96",
+          "source": "Bloomberg",
+          "title": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-17/japanese-oil-trader-idemitsu-eyes-lng-opportunities-in-the-us",
+          "published_at": "2026-12-17T02:25:11+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T02:25:11+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "018f48b9",
+      "title": "安徽芜湖：雪后特巡光伏电站 迎峰度冬有保障 - 中国能源新闻网",
+      "summary": "安徽芜湖：雪后特巡光伏电站 迎峰度冬有保障&nbsp;&nbsp;中国能源新闻网迎峰度冬勇担当 保供有力暖三秦——国网陕西电力全力保障冬季电力安全可靠供应&nbsp;&nbsp;手机新浪网马鞍山：迎战寒潮风雪 保障用电无忧&nbsp;&nbsp;人民网－安徽频道硬核除冰机器人上线！10分钟啃完500米高压线：还能自己飞到下一段&nbsp;&nbsp;凤凰网各地打好供电服务“组合拳” 迎“寒”而上保",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "256e2d02"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "256e2d02",
+          "source": "Google News (中国)",
+          "title": "安徽芜湖：雪后特巡光伏电站 迎峰度冬有保障 - 中国能源新闻网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95Qk5MV0NyRzJfeFI2Y3NyOHVwWF9xdUtvN1Jtdk5UZlZhUEhDTGFYc0EzT3VSS0dXQ3hGZFlncTRtME4zWVNZUnl5TTdxc0NQYVdVQkc4cHZib09mOE5wZ3hzdGs1Zkh2UW1PcXNXaFhsUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-17T01:50:37+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T01:50:37+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "553134c0",
+      "title": "北京对“习特会”高度评价，但现实情况更为复杂 - 纽约时报中文网",
+      "summary": "北京对“习特会”高度评价，但现实情况更为复杂&nbsp;&nbsp;纽约时报中文网时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤&nbsp;&nbsp;凤凰网近镜头｜“中美关系历史性、标志性一年”&nbsp;&nbsp;China Daily时政微纪录丨2026年中美元首四次会晤的精彩瞬间(含视频)&nbsp;&nbsp;新浪新闻_手机新浪网特朗普与习近平在迈阿密举行今年第四次会晤&nbsp;",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "accc340c"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "accc340c",
+          "source": "Google News (中国)",
+          "title": "北京对“习特会”高度评价，但现实情况更为复杂 - 纽约时报中文网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhY3JiU0M0Z0xCT3prLUxtVUdjN1hVdnlQMjM5aFdlVTBWSDAwaHoyOC1VaFVGVDc5cmduel84dzBJdW81NXA5bzFrQkg2Q185NGJHVlVLcnNMZUM0NlMxVkd2V1kzY0pORU9aQ3hNT1ladw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-17T01:49:26+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T01:49:26+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "fd13125f",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/Apple-Vision-Pro-M5-and-R1-chips-251015_big.jpg.large_2x.jpg?w=1200",
+      "article_ids": [
+        "bd12a3fb"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "bd12a3fb",
+          "source": "TechCrunch",
+          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+          "published_at": "2026-12-17T01:25:21+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T01:25:21+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "42bcc166",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "article_ids": [
+        "bb86d3d2"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "bb86d3d2",
+          "source": "TechCrunch",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "published_at": "2026-12-17T01:09:22+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T01:09:22+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "42bcc166",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "article_ids": [
+        "bb86d3d2"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "bb86d3d2",
+          "source": "TechCrunch AI",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "published_at": "2026-12-17T01:09:22+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T01:09:22+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "51367d89",
+      "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar",
+      "summary": "Southeast Asian stocks are set to enter a bear market as a strong dollar and uncertainty over US chip curbs cloud the region’s economic outlook.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "5f8e598a"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "5f8e598a",
+          "source": "Bloomberg",
+          "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-17/southeast-asia-stocks-set-for-bear-market-on-chip-curbs-dollar",
+          "published_at": "2026-12-17T01:08:40+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T01:08:40+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "a540dffe",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg",
+      "article_ids": [
+        "f1d9192f"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "f1d9192f",
+          "source": "BBC World",
+          "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+          "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T00:59:09+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T00:59:09+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "55dde15d",
+      "title": "火箭为什么要换地方发射 海上发射优势多 - 中华军事",
+      "summary": "火箭为什么要换地方发射 海上发射优势多&nbsp;&nbsp;中华军事在Google 新闻上查看更多头条新闻和观点",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "0034e485"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "0034e485",
+          "source": "Google News (中国)",
+          "title": "火箭为什么要换地方发射 海上发射优势多 - 中华军事",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55aUVtRFJsT3lGQm1KMGJSY3ZVY28xejVucHZKMno5NmRvZkJSSVNsaDJyNlp5a1haT29tbURoT21SYmRyNEp6MWJ3Ym51YjdwSkh1NzFjblVsOTFHQ0ZQbzZ0RUtTMlFCTnZCZFpac0c?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-17T00:49:39+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T00:49:39+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "64982521",
+      "title": "新一轮雨雪冰冻过程来袭 中东部大部气温持续偏低 - 新华网",
+      "summary": "新一轮雨雪冰冻过程来袭 中东部大部气温持续偏低&nbsp;&nbsp;新华网南方多地冻雨来袭：如何形成、危害多大？&nbsp;&nbsp;光明网大气环流推来“雪国列车” 冷空气一车一车抵鄂新一轮暴雪在路上，湖北省抢抓24小时晴冷窗口积极应对&nbsp;&nbsp;中华网凌晨风雪里的那抹蓝，为市民扫出平安畅通路&nbsp;&nbsp;凤凰网中央气象台：甘肃、陕西、河南、安徽、湖北、湖南、重庆东部、贵",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "def7338e"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "def7338e",
+          "source": "Google News (中国)",
+          "title": "新一轮雨雪冰冻过程来袭 中东部大部气温持续偏低 - 新华网",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xX0NnNE51MzdiVkxJVXlndzJ0NnB5OGZ6WmZoUkIzVDBIb1NwdVVIZ1dQT252QUtrc1pXdzY4emE1dnZGU0xmM3hQUWY3VFBRNFlNeFFFTDhxSGM1VC10RmtCVFNWLTRZNmlWNnpjRm9Cd1pKbTRuOFprcWZfenM?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-17T00:45:35+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T00:45:35+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "f6986335",
+      "title": "习近平主席G20峰会重要讲话引发国际社会强烈共鸣 - 四川在线",
+      "summary": "习近平主席G20峰会重要讲话引发国际社会强烈共鸣&nbsp;&nbsp;四川在线【Bilingual】习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）_重要语汇&nbsp;&nbsp;北京市人民政府外事办公室海外侨胞关注G20峰会：中国方案为全球经济增长添动力&nbsp;&nbsp;新浪新闻_手机新浪网2026年12月16日外交部发言人郭嘉昆主持例行记者会_中华人民",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "78aaa2a7"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "78aaa2a7",
+          "source": "Google News (中国)",
+          "title": "习近平主席G20峰会重要讲话引发国际社会强烈共鸣 - 四川在线",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ILU9oU19kdUxvUHNubjI0VXVnaENaLVlpbjBkTmN6Z3Axa0VnTG9IUGhJVXpKX3p2TXpXYzgtVTVwaVNHR0c3cVRGcTlDN1kzaThSbkpnMmgzLXB6ZUd6RA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-17T00:37:10+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T00:37:10+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "0e5851a0",
+      "title": "观测到约-3℃ 超导转变，我国科研团队实现氢基超导新突破 - IT之家",
+      "summary": "观测到约-3℃ 超导转变，我国科研团队实现氢基超导新突破&nbsp;&nbsp;IT之家《自然》三篇论文验证镧钪氢超导：吉林大学团队升温至14℃仍保持零电阻&nbsp;&nbsp;凤凰网科技超导转变温度纪录实现新突破&nbsp;&nbsp;ThePaper.cn逼近0℃！中国科研团队刷新超导温度世界纪录：距室温超导更进一步&nbsp;&nbsp;驱动之家高压三元La–Sc-H中接近270 K超导起",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "512f6b28"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "512f6b28",
+          "source": "Google News (中国)",
+          "title": "观测到约-3℃ 超导转变，我国科研团队实现氢基超导新突破 - IT之家",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yUHRxcDdnaWd5R1NxYlBwOFcxekZUYnNmRjh2Tl96elI5dHRCQ0NKd25PUmQ2ejZMN05sWTZXN05PamdPVm9GNF8tc0w?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-17T00:33:59+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T00:33:59+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "ecd02e22",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+      "article_ids": [
+        "ced3bc70"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "ced3bc70",
+          "source": "TechCrunch",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "published_at": "2026-12-17T00:21:58+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "ecd02e22",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+      "article_ids": [
+        "ced3bc70"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "ced3bc70",
+          "source": "TechCrunch AI",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "published_at": "2026-12-17T00:21:58+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "9c45f948",
+      "title": "美官员称对台政策和芯片出口政策未变 台北驳斥北京涉台说法 - 美国之音",
+      "summary": "美官员称对台政策和芯片出口政策未变 台北驳斥北京涉台说法&nbsp;&nbsp;美国之音特朗普罕见点名赖清德，“台独”遭当头暴击&nbsp;&nbsp;凤凰网火线评论｜中美互动大年收官 特朗普涉台重大表态再创罕例&nbsp;&nbsp;财新外交部回应特朗普称美方对台政策不变&nbsp;&nbsp;中国青年网特朗普表示不支持台湾地区领导人的想法和举动，外交部回应&nbsp;&nbsp;ThePape",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "715c937f"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "715c937f",
+          "source": "Google News (中国)",
+          "title": "美官员称对台政策和芯片出口政策未变 台北驳斥北京涉台说法 - 美国之音",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHpCM1lWQkk2OVExS2hIaVBnQnFYZjhlb3JVQ0ZTQTRzYjhfWm9OSzdfS0xPNmFONllYSGw2M29aaXNsWWJ6YWxldmtLTXdBSWxNRkpnZHFRZXEtdV9oRlZZZDdfMkl5RkRHWXV3aFA0OVNKMWplLTZiLXJORXc5S2t3RWFZc1RxSzZWcGdnRmtVNXZscGp2LTNHNkM4NFQ5ektZd1ZZYk03STRESUxQOVVOSkE2R196Z1E3bDlDWDRBQVhZT2fSAcgBQVVfeXFMUGZZbEp5SThBV2FFMGcxQ3Q3dDEtcWhvdW1vUFdlU2xtYks4REFPb253Qy1FQm8wc1RTUmdLRE1nYUVCVThDNGpfYUhodGYyOHhhTEhFM18zYkE5eEZlNG9VWFdtTVZITWhvcHBHTENVLUlNb01oMEVmeVBkMFdIZko1OFBrNVJLUEVYVjJ1NXBMc0NnM05OWlJFRnJQTEFwWTc5alFIbUVodjlTUUZqeXRxWGFLWGh2Mzh3Uk1HTUhJVU1fUVZEVjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-17T00:05:35+00:00"
+        }
+      ],
+      "published_at": "2026-12-17T00:05:35+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "e47debe8",
+      "title": "2026中国新媒体大会综述：潮领变革 媒启新篇 - 潮新闻客户端",
+      "summary": "2026中国新媒体大会综述：潮领变革 媒启新篇&nbsp;&nbsp;潮新闻客户端“新华语典”亮相2026中国新媒体技术展&nbsp;&nbsp;新华网三个“关键词”看懂2026中国新媒体大会&nbsp;&nbsp;中国网2026中国新媒体大会杭州开幕：四大IP主创共话创作故事与成长心得&nbsp;&nbsp;凤凰网2026中国新媒体大会在浙江杭州开幕&nbsp;&nbsp;光明网",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "5749a075"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "5749a075",
+          "source": "Google News (中国)",
+          "title": "2026中国新媒体大会综述：潮领变革 媒启新篇 - 潮新闻客户端",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVGlZSEM5ODdnSEdLWmlmSlN3R3g2SEF2bkpHa2VpUW94MWVGTVVzRWxsQzAxYUdRMGZzWFFndi1RVGIta24wNFhOTVR6UnJ4QnZWbG1XSEIxbmRaeWdyME9ubTlwTDdxZlJ1TndqTFBkM3Z1NllfWkx5emprTUVNNExjOFRLMFZ4LWl5ckhyODBCVEJ6dDc5ek9ySWFNdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-16T23:44:16+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T23:44:16+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "94275434",
+      "title": "Latest Oil Market News and Analysis for Dec. 17",
+      "summary": "Oil rose for a second day, as mounting hostilities in the Middle East threatened resilient flows out of the region.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "9bb85cee"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "9bb85cee",
+          "source": "Bloomberg",
+          "title": "Latest Oil Market News and Analysis for Dec. 17",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
+          "published_at": "2026-12-16T23:01:30+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T23:01:30+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "6dfd0700",
+      "title": "多部门骨干入驻江苏两级12345热线，看诉即办解决群众雪天急难愁盼 - 紫牛新闻",
+      "summary": "多部门骨干入驻江苏两级12345热线，看诉即办解决群众雪天急难愁盼&nbsp;&nbsp;紫牛新闻南京鼓楼区多方联动筑牢扫雪防冻安全防线&nbsp;&nbsp;新华网江苏频道南京大雪交通未受明显影响，网友：“扫雪办”扳回一局&nbsp;&nbsp;ThePaper.cn南京江北新区综合行政执法总队900余人次除雪保出行&nbsp;&nbsp;人民网－江苏频道暴雪蓝色预警！江苏气象发布低温健康风险提",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "a2087f0a"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "a2087f0a",
+          "source": "Google News (中国)",
+          "title": "多部门骨干入驻江苏两级12345热线，看诉即办解决群众雪天急难愁盼 - 紫牛新闻",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mUlM1SWVaRWRfNHBiMm1kdUY5X3N6UnJKRGptVVBfYnNRcWR1cDBPa1lvMUNPLXNQdHc0UTdrVGV5dEFKUUc2TmRrSEFIX1FVaWVKVm1IaHZId1lOcUItZV93MVJWeWV0bjFqT2NOMA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-16T22:51:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T22:51:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "fe6f759d",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108",
+      "article_ids": [
+        "7de5ff1d"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "7de5ff1d",
+          "source": "TechCrunch",
+          "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+          "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+          "published_at": "2026-12-16T22:40:04+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T22:40:04+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "e9f3595d",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801",
+      "article_ids": [
+        "b4e0fe09"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "b4e0fe09",
+          "source": "TechCrunch",
+          "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+          "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+          "published_at": "2026-12-16T22:30:49+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T22:30:49+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "4fcd8f20",
+      "title": "Asian Stocks Climb on Wave of AI Deals, Bonds Drop: Markets Wrap",
+      "summary": "Asian stocks rallied as a flurry of technology deals involving artificial intelligence collaboration and chip financing boosted optimism about the sector.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "8a2ff21d"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "8a2ff21d",
+          "source": "Bloomberg",
+          "title": "Asian Stocks Climb on Wave of AI Deals, Bonds Drop: Markets Wrap",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+          "published_at": "2026-12-16T22:13:27+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T22:13:27+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "1333789d",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
+      "article_ids": [
+        "a607d9f6"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "a607d9f6",
+          "source": "TechCrunch",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "published_at": "2026-12-16T22:01:11+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T22:01:11+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "1333789d",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
+      "article_ids": [
+        "a607d9f6"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "a607d9f6",
+          "source": "TechCrunch AI",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "published_at": "2026-12-16T22:01:11+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T22:01:11+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "b9844ce8",
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/The-Factory-RLS.jpg?resize=1200,800",
+      "article_ids": [
+        "3d5313ed"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "3d5313ed",
+          "source": "TechCrunch",
+          "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+          "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+          "published_at": "2026-12-16T21:51:20+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T21:51:20+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "fb9ee148",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
+      "article_ids": [
+        "8af16e2b"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "8af16e2b",
+          "source": "TechCrunch",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "published_at": "2026-12-16T20:48:54+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T20:48:54+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "fb9ee148",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
+      "article_ids": [
+        "8af16e2b"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "8af16e2b",
+          "source": "TechCrunch AI",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "published_at": "2026-12-16T20:48:54+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T20:48:54+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "464c0309",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Valency-founder-Joshua-Bloom.jpg?resize=1200,916",
+      "article_ids": [
+        "a6fae3c3"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "a6fae3c3",
+          "source": "TechCrunch",
+          "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+          "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+          "published_at": "2026-12-16T20:40:08+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T20:40:08+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "9375dee7",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
+      "article_ids": [
+        "2f8a3504"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "2f8a3504",
+          "source": "TechCrunch",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "published_at": "2026-12-16T20:40:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T20:40:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "9375dee7",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
+      "article_ids": [
+        "2f8a3504"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "2f8a3504",
+          "source": "TechCrunch AI",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "published_at": "2026-12-16T20:40:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T20:40:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "be4a727e",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
+      "article_ids": [
+        "f0c8861f"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "f0c8861f",
+          "source": "TechCrunch AI",
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "published_at": "2026-12-16T20:38:07+00:00"
+        }
+      ],
+      "published_at": "2026-12-16T20:38:07+00:00",
+      "is_merged": false
+    },
     {
       "id": "529e5c94",
       "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
@@ -1529,942 +2465,6 @@
         }
       ],
       "published_at": "2026-12-16T18:10:29+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "b420624f",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
-      "article_ids": [
-        "30425e32"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "30425e32",
-          "source": "TechCrunch",
-          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-          "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-          "published_at": "2026-12-16T18:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T18:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "3a672acb",
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "03785a34"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "03785a34",
-          "source": "The Verge",
-          "title": "Even Apple can’t make ‘health age’ a good idea",
-          "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-          "published_at": "2026-12-16T18:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T18:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "b420624f",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
-      "article_ids": [
-        "30425e32"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "30425e32",
-          "source": "TechCrunch AI",
-          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-          "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-          "published_at": "2026-12-16T18:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T18:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "8abc747d",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
-      "article_ids": [
-        "28482043"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "28482043",
-          "source": "BBC World",
-          "title": "Florida couple charged after pet raccoon kills baby at nursery",
-          "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T17:46:06+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T17:46:06+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "f8e43890",
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
-      "article_ids": [
-        "2e25476a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "2e25476a",
-          "source": "BBC World",
-          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-          "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T17:45:34+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T17:45:34+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "6605198a",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
-      "article_ids": [
-        "20aa6075"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "20aa6075",
-          "source": "TechCrunch",
-          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-          "published_at": "2026-12-16T17:39:53+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T17:39:53+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "6605198a",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
-      "article_ids": [
-        "20aa6075"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "20aa6075",
-          "source": "TechCrunch AI",
-          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-          "published_at": "2026-12-16T17:39:53+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T17:39:53+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "3fd65655",
-      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "b8cfdde0"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "b8cfdde0",
-          "source": "The Verge",
-          "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-          "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-          "published_at": "2026-12-16T17:26:06+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T17:26:06+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "9cb04a46",
-      "title": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
-      "summary": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "54668429"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "54668429",
-          "source": "NYTimes World",
-          "title": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
-          "link": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-          "published_at": "2026-12-16T17:23:37+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T17:23:37+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "0ad41516",
-      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/12/fervo-geothermal-site-at-night.jpg?resize=1200,675",
-      "article_ids": [
-        "a8235e3a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "a8235e3a",
-          "source": "TechCrunch",
-          "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-          "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-          "published_at": "2026-12-16T17:17:57+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T17:17:57+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "26d8c003",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-      "article_ids": [
-        "a1ab98ed"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "a1ab98ed",
-          "source": "BBC World",
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T16:54:50+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T16:54:50+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "896d08e5",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "225cd936"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "225cd936",
-          "source": "The Verge",
-          "title": "OpenAI thinks AI agents need to get simpler",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-          "published_at": "2026-12-16T16:33:19+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T16:33:19+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "896d08e5",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep",
-      "category": "ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "225cd936"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge AI"
-      ],
-      "articles": [
-        {
-          "id": "225cd936",
-          "source": "The Verge AI",
-          "title": "OpenAI thinks AI agents need to get simpler",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-          "published_at": "2026-12-16T16:33:19+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T16:33:19+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "509f4354",
-      "title": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期 - UN News",
-      "summary": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期&nbsp;&nbsp;UN News卸任联合国秘书长前，古特雷斯这样评价中国&nbsp;&nbsp;凤凰网安理会就下任联合国秘书长遴选举行第11轮意向性投票&nbsp;&nbsp;手机新浪网古特雷斯告别演说：以沉重心情离开联合国&nbsp;&nbsp;中国日报网即将卸任，联合国秘书长古特雷斯用中文等六种语言说“谢谢”&nbsp;&n",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "e32829e5"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "e32829e5",
-          "source": "Google News (中国)",
-          "title": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期 - UN News",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Bb2hHeHJWVEpyUmFrSjBhQ3dqeTZVblZwS1Q4WU1xN25XZVVvQjRkQThIYWd3c091azFSX1RUU2VhWWRsOXN3YS11UDhlOFdXQ3hMNkVUbw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-16T16:21:24+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T16:21:24+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "8ba4fc6e",
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "summary": "That can fund a lot of nuclear weapons.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/north-korea-nuclear-crypto-theft.jpg?resize=1200,800",
-      "article_ids": [
-        "fa7f540f"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "fa7f540f",
-          "source": "TechCrunch",
-          "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-          "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-          "published_at": "2026-12-16T16:03:47+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T16:03:47+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "1c7af7c6",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-      "article_ids": [
-        "63e7626a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "63e7626a",
-          "source": "TechCrunch",
-          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-          "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-          "published_at": "2026-12-16T15:54:58+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T15:54:58+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "1c7af7c6",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-      "article_ids": [
-        "63e7626a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "63e7626a",
-          "source": "TechCrunch AI",
-          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-          "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-          "published_at": "2026-12-16T15:54:58+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T15:54:58+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "8b78e208",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all gener",
-      "category": "ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "22c18b56"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge AI"
-      ],
-      "articles": [
-        {
-          "id": "22c18b56",
-          "source": "The Verge AI",
-          "title": "Photoshop and Lightroom will let you disable generative AI",
-          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-          "published_at": "2026-12-16T15:45:27+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T15:45:27+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "033c9374",
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Echo-Show-16-Device-Hero-1080x1080-1.png?w=1080",
-      "article_ids": [
-        "3dde5c41"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "3dde5c41",
-          "source": "TechCrunch",
-          "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-          "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-          "published_at": "2026-12-16T15:43:42+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T15:43:42+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "8fe5ef5a",
-      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg",
-      "article_ids": [
-        "48afe332"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "48afe332",
-          "source": "NYTimes World",
-          "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-          "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-          "published_at": "2026-12-16T15:38:52+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T15:38:52+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "c137ceb2",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
-      "article_ids": [
-        "9733d5e2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "9733d5e2",
-          "source": "TechCrunch",
-          "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-          "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-          "published_at": "2026-12-16T15:34:04+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T15:34:04+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "c137ceb2",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
-      "article_ids": [
-        "9733d5e2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "9733d5e2",
-          "source": "TechCrunch AI",
-          "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-          "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-          "published_at": "2026-12-16T15:34:04+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T15:34:04+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "4b365cb5",
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/image-3.png?resize=1200,800",
-      "article_ids": [
-        "54d27756"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "54d27756",
-          "source": "TechCrunch",
-          "title": "Orange Collective has a new playbook for AI-native venture capital",
-          "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-          "published_at": "2026-12-16T15:15:05+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T15:15:05+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "326df701",
-      "title": "广东加入下雪群聊 粤北迎来首场雪 - 中华网",
-      "summary": "广东加入下雪群聊 粤北迎来首场雪&nbsp;&nbsp;中华网“湿冷模式”即将上线！广东或将出现雨夹雪&nbsp;&nbsp;ThePaper.cn最低8℃左右！冷空气这次来真的了|中国气象局|贵州省|深圳市|暴雪|气象预警&nbsp;&nbsp;新浪财经_金融信息服务商广东省肇庆市怀集县发布寒冷黄色预警信号&nbsp;&nbsp;天气网据广东气象台，18日夜间（周五）起，新一股冷空气开始影响广东",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "99ff80e2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "99ff80e2",
-          "source": "Google News (中国)",
-          "title": "广东加入下雪群聊 粤北迎来首场雪 - 中华网",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oZVVJdWpacng4bDI2LUFzak85Q055UnhPalRJNjFPOGhSemxCTTRMb09NYWhVbThhNkNQaU1fb1RzamwtUjlNZFk0ODVLOUMxZUxDcXhTTFdfcjdZcTN0Qm1vdTh5andCOUIyUFRydV8?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-16T14:54:46+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:54:46+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "ccd4b53a",
-      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-      "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "2e39087d"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "2e39087d",
-          "source": "NYTimes World",
-          "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-          "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-          "published_at": "2026-12-16T14:54:06+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:54:06+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "87e1dccf",
-      "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
-      "summary": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "805f6332"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "805f6332",
-          "source": "NYTimes World",
-          "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
-          "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
-          "published_at": "2026-12-16T14:44:03+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:44:03+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "f17c4444",
-      "title": "南京理工大学师生热议习近平总书记对高校思想政治工作的重要指示精神 - 钟声网",
-      "summary": "南京理工大学师生热议习近平总书记对高校思想政治工作的重要指示精神&nbsp;&nbsp;钟声网习近平对高校思想政治工作作出重要指示&nbsp;&nbsp;凤凰网十年：一所“尖兵”高校的立德树人答卷- 中国日报网&nbsp;&nbsp;China Daily从“一门课”到“一种模式” 奏响“艺术＋思政”融合育人最强音&nbsp;&nbsp;人民网－四川频道丁薛祥出席全国高校思想政治工作会议并讲话&n",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "222dbd4a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "222dbd4a",
-          "source": "Google News (中国)",
-          "title": "南京理工大学师生热议习近平总书记对高校思想政治工作的重要指示精神 - 钟声网",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzLUNoUFhzRWdIakgzeUNBS0pHLUw4T2dLT1diQ2pIMG5WdDBla2tuZDN2VDctaHFYazNTVjJLMDFhOFRuZFZKYm9pWWYwTTlYUjQ4OHhLWTR5T21Uc2lCQw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-16T14:32:40+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:32:40+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "3f8a27a6",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-      "article_ids": [
-        "8da0b5de"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "8da0b5de",
-          "source": "BBC World",
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T14:22:58+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:22:58+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "1c9198b9",
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
-      "article_ids": [
-        "1fb39f4b"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "1fb39f4b",
-          "source": "BBC World",
-          "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-          "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T14:21:56+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:21:56+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d2963cc8",
-      "title": "中国副外长华春莹再度出任外交部新闻发言人 - 联合早报",
-      "summary": "中国副外长华春莹再度出任外交部新闻发言人&nbsp;&nbsp;联合早报外交部副部长华春莹再度出任外交部新闻发言人&nbsp;&nbsp;新浪新闻中央国家机关和地方2027年新闻发言人名录发布&nbsp;&nbsp;ThePaper.cn新闻发言人名录“上新”，国防部第二位“80后”发言人来了&nbsp;&nbsp;新京报中央多部门集中增设“省部级新闻发言人”，多由副部长担任&nbsp;&nbsp",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "0d291fe9"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "0d291fe9",
-          "source": "Google News (中国)",
-          "title": "中国副外长华春莹再度出任外交部新闻发言人 - 联合早报",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ydGpicXFwZXhqSGo3Y21NVTlIYjZTeElKVWtaZXBXaGhJWlhydjMyLU10cHlNbWNhcDdyRnlUekZtYUduc0J3Y2EzeU1WdzZYVy1Da2UtaXU5UnVIQ1lZbk8wSWEwZXJydHU4?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-16T14:21:11+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:21:11+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "05748d9c",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confir",
-      "category": "ai",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
-      "article_ids": [
-        "a82216f2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "articles": [
-        {
-          "id": "a82216f2",
-          "source": "MIT Technology Review",
-          "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-          "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-          "published_at": "2026-12-16T14:10:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:10:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "aa796d03",
-      "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-      "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "27d297d2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "27d297d2",
-          "source": "NYTimes World",
-          "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-          "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-          "published_at": "2026-12-16T14:04:56+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:04:56+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "e21d74aa",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
-      "article_ids": [
-        "e6e5333c"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "e6e5333c",
-          "source": "TechCrunch AI",
-          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-          "published_at": "2026-12-16T14:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "cbadd07b",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding ",
-      "category": "ai",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
-      "article_ids": [
-        "3987f4a3"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "articles": [
-        {
-          "id": "3987f4a3",
-          "source": "MIT Technology Review",
-          "title": "Bots have taken over the internet. The data confirms it",
-          "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-          "published_at": "2026-12-16T14:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "1b8f2066",
-      "title": "湖北恩施聚力迎战低温雨雪冰冻天气 - 新华网",
-      "summary": "湖北恩施聚力迎战低温雨雪冰冻天气&nbsp;&nbsp;新华网特大暴雪要来了！多地列车可能晚点停运&nbsp;&nbsp;新浪财经南方多地冻雨来袭：如何形成、危害多大？&nbsp;&nbsp;Sohu暴雪虽冷，湖北却暖暖的！&nbsp;&nbsp;央视网凌晨风雪里的那抹蓝，为市民扫出平安畅通路&nbsp;&nbsp;凤凰网",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "d61f475c"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "d61f475c",
-          "source": "Google News (中国)",
-          "title": "湖北恩施聚力迎战低温雨雪冰冻天气 - 新华网",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lcklFQzRNZFVyNDM2ZE1lZFVHS3N6VzhTUjRLbzNzZVJ4RzBQcEhkOHMyalJ3V1drZlVmcGpwOWRRQVA1dk5HT0wwZlI4eEF0aHRTVWtfVUlfa2RpRkF1ZXVOSEt2dU9xT0xBbW1rZi1lZ0JnQzdYMEpBbGZzWGM?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-16T13:50:36+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T13:50:36+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d659f181",
-      "title": "民航局回应充电宝乘机新规：严堵安全漏洞 将预留合理过渡期 - 中国民航网",
-      "summary": "民航局回应充电宝乘机新规：严堵安全漏洞 将预留合理过渡期&nbsp;&nbsp;中国民航网就充电宝新规，民航局回应&nbsp;&nbsp;新浪财经充电宝乘机新规征求意见，3C认证的旧充电宝还能上飞机吗？&nbsp;&nbsp;凤凰网3C之外再加“新国标” 充电宝上飞机门槛又要提高了？&nbsp;&nbsp;浙江新闻两三百块的新国标充电宝，暴击打工人的钱包&nbsp;&nbsp;36Kr",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "adffc31d"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "adffc31d",
-          "source": "Google News (中国)",
-          "title": "民航局回应充电宝乘机新规：严堵安全漏洞 将预留合理过渡期 - 中国民航网",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjUnQ0ZTdUSjQ1RXRPMllTZEF4cmtpZFZhQWlHa1dyY2VPWGpTNHJWSEE4eXd6Z0NBcjhqWVdlN0ZaM1RqaXFCSDhkMHdmX2NjWVdXQ3otN3NhWE1oMjJETkNBazBCTjdsYkJfcw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-16T13:50:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-16T13:50:00+00:00",
       "is_merged": false
     }
   ]
