@@ -1,10 +1,595 @@
 {
   "date": "2026-12-22",
   "edition": "morning",
-  "updated_at": "2026-12-22T04:38:06.411476+08:00",
+  "updated_at": "2026-12-22T12:56:38.024147+08:00",
   "article_count": 60,
   "cluster_count": 60,
   "articles": [
+    {
+      "id": "60551ec3",
+      "title": "China's Human Patients Drive Global Drug Development",
+      "title_original": "China's Human Patients Drive Global Drug Development",
+      "summary": "Human drug trials are booming in China, giving families hope and exposing them to risks they may not fully understand. Bloomberg's Amber Tong explains how China has become a leading center for clinica",
+      "summary_original": "Human drug trials are booming in China, giving families hope and exposing them to risks they may not fully understand. Bloomberg's Amber Tong explains how China has become a leading center for clinical trials, with 45% of the world’s newly launched trials for innovative drugs last year. (Source: Bloomberg)",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-human-patients-drive-global-drug-development-video",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T04:48:49+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "9e9848dc",
+      "title": "Malaysia Gets New Finance Minister Amid Political Turmoil",
+      "title_original": "Malaysia Gets New Finance Minister Amid Political Turmoil",
+      "summary": "Malaysia appointed a new finance minister on Tuesday, a day after Prime Minister Anwar Ibrahim announced changes in his cabinet following the withdrawal of a key ally from his ruling coalition.",
+      "summary_original": "Malaysia appointed a new finance minister on Tuesday, a day after Prime Minister Anwar Ibrahim announced changes in his cabinet following the withdrawal of a key ally from his ruling coalition.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/malaysia-gets-new-finance-minister-amid-political-turmoil",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T04:40:38+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "862fd609",
+      "title": "Singaporeans Brace for Persistent Living Costs Pressure in 2027",
+      "title_original": "Singaporeans Brace for Persistent Living Costs Pressure in 2027",
+      "summary": "Stubborn living costs dominated Singaporeans’ concerns this year and that’s not expected to ease in 2027, a survey showed.",
+      "summary_original": "Stubborn living costs dominated Singaporeans’ concerns this year and that’s not expected to ease in 2027, a survey showed.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/singaporeans-brace-for-persistent-living-costs-pressure-in-2027",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T04:40:18+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "05aaeea6",
+      "title": "Corn Retreats as Weak US Exports Outweigh Brazil Weather Risks",
+      "title_original": "Corn Retreats as Weak US Exports Outweigh Brazil Weather Risks",
+      "summary": "Corn retreated from a near two-week high as concerns over persistently weak US exports outweighed supply worries fueled by adverse weather in Brazil.",
+      "summary_original": "Corn retreated from a near two-week high as concerns over persistently weak US exports outweighed supply worries fueled by adverse weather in Brazil.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T04:40:03+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "44c5e9ac",
+      "title": "Australia’s PLS Said to Eye More Lithium Sales Via Spot Market",
+      "title_original": "Australia’s PLS Said to Eye More Lithium Sales Via Spot Market",
+      "summary": "Australia’s major lithium producer PLS Group Ltd. plans to offer more of the battery material via the spot market and test new platforms as the industry continues to grapple with price volatility.",
+      "summary_original": "Australia’s major lithium producer PLS Group Ltd. plans to offer more of the battery material via the spot market and test new platforms as the industry continues to grapple with price volatility.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T04:33:58+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "3b57309e",
+      "title": "Copper Steadies Above $12,000 as Supply Concerns Offer Support",
+      "title_original": "Copper Steadies Above $12,000 as Supply Concerns Offer Support",
+      "summary": "Copper edged higher, holding above $12,000 a ton, as worries over supply from Chile to Congo helped support the market.",
+      "summary_original": "Copper edged higher, holding above $12,000 a ton, as worries over supply from Chile to Congo helped support the market.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T03:43:20+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "06bdc4d4",
+      "title": "今明天我国大部短暂升温 新一股寒潮明起影响我国 - 央视网",
+      "title_original": null,
+      "summary": "今明天我国大部短暂升温 新一股寒潮明起影响我国&nbsp;&nbsp;央视网冬至来了，会更冷吗？&nbsp;&nbsp;中国经济网今晨全国多地气温创下半年新低 气温何时回升？&nbsp;&nbsp;光明网中央气象台：今晚至明天新疆、黑龙江等地有小到中雪；云南、海南等地有小雨；辽东半岛、山东半岛等地有4~5级风&nbsp;&nbsp;ThePaper.cn今冬第四场寒潮要来了 还会有大范围雨雪冰冻吗",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92Q203RW03SE16UjVYdVJiSmNobTNzdHRFdzZncnhTX1ZlcUF5dHZib2F6QkczNEZkMzFLVWRnX0V4ZjVFcm5Ndlh4bVh2THZsLUFkSjdiQms3bU5WcldDNkg5NE90azU0THBmUGxfNnBsQS1wM25ROA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T03:11:57+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "eb49dac0",
+      "title": "India Banking Cash Crunch Deepens as Government Spending Slows",
+      "title_original": "India Banking Cash Crunch Deepens as Government Spending Slows",
+      "summary": "The RBI has so far kept overnight borrowing costs in check by injecting cash through short-term operations.",
+      "summary_original": "The RBI has so far kept overnight borrowing costs in check by injecting cash through short-term operations.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/india-banking-cash-crunch-deepens-as-government-spending-slows",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T02:30:53+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "0d881e33",
+      "title": "India Finds Trade Allies in West to Counter China’s Dominance",
+      "title_original": "India Finds Trade Allies in West to Counter China’s Dominance",
+      "summary": "India is increasingly aligning its trade and strategic interests with Western nations as China’s growing economic dominance and tariff wars reshape the world order.",
+      "summary_original": "India is increasingly aligning its trade and strategic interests with Western nations as China’s growing economic dominance and tariff wars reshape the world order.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T02:30:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "674d3789",
+      "title": "一图读懂 | 从中央经济工作会议看2027年“经济转型”怎么干 - 搜狐网",
+      "title_original": null,
+      "summary": "一图读懂 | 从中央经济工作会议看2027年“经济转型”怎么干&nbsp;&nbsp;搜狐网在Google 新闻上查看更多头条新闻和观点",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGRpTXczYWZ1UVU3RVplYzNTeGNYQTBLNXQyRUozN0hHOGh6NXMtQXFxeEl0RDQzNHY4WVk5X0piYjdpLW0xZ3YyZVdjVk9OeHlTNHpwVnZMZDg2NnJFVl94bTEzWHFONlZpbndwd21tcUFvQjd1NFF6SW5hZVJyRFM2OS1OUVVqQUNzRw?oc=5",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T02:22:14+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ed433e02",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "title_original": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "summary_original": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-22T01:35:15+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "52b5012a",
+      "title": "Amazon’s Instinctual AI Shopping Move",
+      "title_original": "Amazon’s Instinctual AI Shopping Move",
+      "summary": "Amazon’s Instinctual AI Shopping Move",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/newsletters/the-briefing/amazons-instinctual-ai-shopping-move",
+      "category": "ai",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-22T01:00:43+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "606a7d2a",
+      "title": "推动生态环境改善与民生福祉提升有机统一- 理论 - 中工网",
+      "title_original": null,
+      "summary": "推动生态环境改善与民生福祉提升有机统一- 理论&nbsp;&nbsp;中工网“以高品质生态环境支撑高质量发展”（总书记的人民情怀）&nbsp;&nbsp;人民日报",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GTDJ2YmJyNXZYVVhDSGxXaHFxWS1hYnJwR1RJSkMxMTM4S0hJRVMxUzY2bFFXX1p5SjdYSFpkbjZGT3NWaGd2VlNJNFpFd1NBWVA2Tnh4bXl1ZHp1Ymw0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T00:52:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "bec89f9b",
+      "title": "习言道｜习近平拓展全球伙伴关系：促共识、谋共赢 - 人民网",
+      "title_original": null,
+      "summary": "习言道｜习近平拓展全球伙伴关系：促共识、谋共赢&nbsp;&nbsp;人民网在Google 新闻上查看更多头条新闻和观点",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zX2xfVHJXaUdRTmt0Q19EV09uM3c3d1ZFNi16RHdCWDRqQ001NVpJMGFJWndlZEw0T2FlZGNGeldkTEZzRENQcEVaUHJmdnBKVjQ1RHdxR3o0Z2lBM2xkUmROVDY3X2NmZzhmbm5tNXR5Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T00:50:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "108b5c79",
+      "title": "外交部介绍世界人工智能合作组织首任秘书长情况 - 求是",
+      "title_original": null,
+      "summary": "外交部介绍世界人工智能合作组织首任秘书长情况&nbsp;&nbsp;求是在Google 新闻上查看更多头条新闻和观点",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IWEsxVnEzVzRoTExNcEFCS3U4U2s0MW5kSWRqZWx1em5NYThiNXJ3WE80SUIyRDA5NV9BQ1JrXzYtWTNkM2ZOOTBtaFpMUG1jbmZJTXVfTjBXM1RpcW1hMUFCOGpNMDZ5XzFydlB2UVFoQjNReUthX0QwSW0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T00:48:36+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "a56159dc",
+      "title": "白岩松评哈尔滨疑似病猪肉事件：查清去向、尽最大努力封存扣留、提升安全感是首要的事 - 搜狐网",
+      "title_original": null,
+      "summary": "白岩松评哈尔滨疑似病猪肉事件：查清去向、尽最大努力封存扣留、提升安全感是首要的事&nbsp;&nbsp;搜狐网哈尔滨病猪事件批捕15人留置5人 涉事企业曾卷入检疫纠纷(含视频)&nbsp;&nbsp;财新人民日报再评宰销濒死猪肉事件：病猪事件追责升级，更要查透责任链&nbsp;&nbsp;ThePaper.cn让“合格证”真合格才放行（民生观）&nbsp;&nbsp;人民日报“猪”连九族，病猪肉风",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDhkWUlzeHpxeTZqM3RZYTJkcHRWNFNkRlg3STNaRm92dGxoLWhUZ0RleFJ1VFRXNU9zYjFDUFEzVllCRlpSNGNQRXdnczhGWE5zQTRtR1VUUEVUTF9tU0lUQlp2Q25nLXJVOV9Yd2dzc25GN20xeGJwRkNmY24xeHU5eVVXbVRqZU9LQw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T00:32:07+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "5d715195",
+      "title": "武切维奇被捕，武契奇召开紧急记者会：这是政治迫害 - 红歌会网",
+      "title_original": null,
+      "summary": "武切维奇被捕，武契奇召开紧急记者会：这是政治迫害&nbsp;&nbsp;红歌会网在Google 新闻上查看更多头条新闻和观点",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NdVIzR1dHV21zMG9GeVliWUNvVEVwTWZ6RjhGdGpEcUFnai1sUjJXWlVoczFncElrUnVmRklUaHJtajd2Z0trLVpwdV9UQ01qZi1iUUFCZGZpMDdfenJ3eHdQLUhFWE80aTRKZG1zUGo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T00:30:06+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "0b1a08fe",
+      "title": "朝鲜宣布加强核战备态势 金正恩重申核武不可谈判 - 8world",
+      "title_original": null,
+      "summary": "朝鲜宣布加强核战备态势 金正恩重申核武不可谈判&nbsp;&nbsp;8world金正恩：朝鲜进入应对最新威胁的战备态势&nbsp;&nbsp;凤凰网朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持&nbsp;&nbsp;新浪财经金正恩提出2027年施政方针，暂未涉及核问题&nbsp;&nbsp;RFI金正恩在年终全体会议伊始强调服从与执法&nbsp;&nbsp;NK News",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdjFVWnNUQ19lTjdERm04dm9uV3ZQOGo5eDR1Vzd0amIzcEl5Qm1weFdMUnZ2bmt3SktROWNXRG1ocW5JZTNlVUtlZ2dhRUpEejBsRW1YeFZ5Y0lRb0Q0R0tfRTg5M2NucGdPUWI2YjhFa3g2VGJKeFBUM0Vvd1YwSFptSXFhNy1kc1JIcWdmMlpaREFKY1RUa0NB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-21T23:57:46+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "8f912b41",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "title_original": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House v",
+      "summary_original": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "category": "tech",
+      "source": "The Verge",
+      "lang": "en",
+      "published_at": "2026-12-21T23:05:26+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "8f912b41",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "title_original": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House v",
+      "summary_original": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "category": "ai",
+      "source": "The Verge AI",
+      "lang": "en",
+      "published_at": "2026-12-21T23:05:26+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "8bf83cfb",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "title_original": "Why Canada is asking citizens to keep cash on hand",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "summary_original": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-21T23:02:47+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "4ceaeb14",
+      "title": "Latest Oil Market News and Analysis for Dec. 22",
+      "title_original": "Latest Oil Market News and Analysis for Dec. 22",
+      "summary": "Oil dipped after a four-day gain, with ship attacks and a meeting between Israel’s new leader and President Donald Trump in focus.",
+      "summary_original": "Oil dipped after a four-day gain, with ship attacks and a meeting between Israel’s new leader and President Donald Trump in focus.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-21T23:02:32+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "0de80880",
+      "title": "西雅图突遭大雪，一夜大乱 - 焦点新闻",
+      "title_original": null,
+      "summary": "西雅图突遭大雪，一夜大乱&nbsp;&nbsp;焦点新闻暴雪席卷美国西雅图：街头车辆打滑被困，机场超500架航班取消，数万户停电&nbsp;&nbsp;搜狐网华州雪灾一度致47万户停电，交通不畅，机场恢复，今晚将迎最冷天气&nbsp;&nbsp;西雅图中文电台 Chinese Radio Seattle舊金山恐迎1998年以來最冷聖誕周 隨後還有風暴來襲&nbsp;&nbsp;世界新聞網圣诞节前的",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aZ21vVXUwXzRDbzYtVVZ4aHhFSXJSdEVNcHk5T0YtNXZWYjN6WmxqM3BwQ0owaEkzYmt4MkN5MXpGSm51WWlaaTFaNUh6ckVqMW5KNm9ZcjFPdlF1SUZaejNB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-21T22:54:28+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "b853fa7e",
+      "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+      "title_original": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+      "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+      "summary_original": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-un-interim-1-lhtv/21int-un-interim-1-lhtv-mediumSquareAt3X.jpg",
+      "image_validated": true,
+      "link": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+      "category": "world",
+      "source": "NYTimes World",
+      "lang": "en",
+      "published_at": "2026-12-21T22:51:03+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "f5982932",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "title_original": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "summary_original": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-21T22:44:35+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "2d0d8b4c",
+      "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+      "title_original": "House Sends AI Export Control Bill to President Trump’s Desk",
+      "summary": "House Sends AI Export Control Bill to President Trump’s Desk",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
+      "category": "ai",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-21T22:40:48+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "4492bfef",
+      "title": "Top Startups Are Hitting $1 Billion Valuations Far Faster Than Before",
+      "title_original": "Top Startups Are Hitting $1 Billion Valuations Far Faster Than Before",
+      "summary": "Top Startups Are Hitting $1 Billion Valuations Far Faster Than Before",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/articles/top-startups-hitting-1-billion-valuations-far-faster",
+      "category": "business",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-21T22:40:25+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "17b252df",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "title_original": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets t",
+      "summary_original": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "category": "tech",
+      "source": "The Verge",
+      "lang": "en",
+      "published_at": "2026-12-21T22:37:01+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "cc24a289",
+      "title": "Asian Chip Stocks Drop as Investors Rotate Out: Markets Wrap",
+      "title_original": "Asian Chip Stocks Drop as Investors Rotate Out: Markets Wrap",
+      "summary": "Asian chip stocks dropped as investors rotated out of semiconductors and into other sectors, echoing a shift seen on Wall Street, where large technology companies were the main beneficiaries. The doll",
+      "summary_original": "Asian chip stocks dropped as investors rotated out of semiconductors and into other sectors, echoing a shift seen on Wall Street, where large technology companies were the main beneficiaries. The dollar edged higher.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-21T22:06:56+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ab84959c",
+      "title": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+      "title_original": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+      "summary": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash",
+      "category": "ai",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-21T22:04:10+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "5224544e",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "title_original": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "summary_original": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-21T21:55:48+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "5224544e",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "title_original": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "summary_original": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-21T21:55:48+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "70d01d6a",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "title_original": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "summary_original": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5360.jpeg?resize=1200,900",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-21T21:46:02+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "de4456de",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "title_original": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V",
+      "summary_original": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "category": "tech",
+      "source": "The Verge",
+      "lang": "en",
+      "published_at": "2026-12-21T21:42:20+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "4ff1408e",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "title_original": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "summary_original": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-21T21:41:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "f6c8b31c",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "title_original": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "summary_original": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "f6c8b31c",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "title_original": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "summary_original": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "b51d5f95",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "title_original": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "summary_original": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-21T21:31:09+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "603f120b",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "title_original": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mi",
+      "summary_original": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "category": "tech",
+      "source": "The Verge",
+      "lang": "en",
+      "published_at": "2026-12-21T20:50:41+00:00",
+      "edition": "morning"
+    },
     {
       "id": "ba43ce12",
       "title": "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
@@ -319,594 +904,1023 @@
       "lang": "en",
       "published_at": "2026-12-21T18:13:37+00:00",
       "edition": "morning"
-    },
-    {
-      "id": "9c5da6ac",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "title_original": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "summary_original": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-21T18:05:35+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "9c5da6ac",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "title_original": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "summary_original": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-21T18:05:35+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "dff56b1f",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "title_original": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "summary_original": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-21T17:59:27+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "f0ac7116",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "title_original": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’",
-      "summary_original": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-21T17:57:29+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "f8b836cc",
-      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-      "title_original": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-      "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-      "summary_original": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-      "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-21T17:47:53+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "31666a4e",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "title_original": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "summary_original": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-21T17:42:29+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "31666a4e",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "title_original": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "summary_original": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-21T17:42:29+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "93bfe9b1",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "title_original": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the ",
-      "summary_original": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-21T17:22:16+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "1afeb26d",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "title_original": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "summary_original": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "1afeb26d",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "title_original": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "summary_original": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "67772d80",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "title_original": "Greenland's PM says plan made in case he was seized by US",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "summary_original": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-21T16:47:35+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "536853e2",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "title_original": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become ",
-      "summary_original": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-21T16:42:11+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "536853e2",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "title_original": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become ",
-      "summary_original": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-21T16:42:11+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "09f5498a",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "title_original": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "summary_original": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-21T15:54:41+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "cd5a5f9a",
-      "title": "记者手记丨日本“安保三文件”落地 历史警钟再次敲响 - 央广网",
-      "title_original": null,
-      "summary": "记者手记丨日本“安保三文件”落地 历史警钟再次敲响&nbsp;&nbsp;央广网“日本正抛弃和平国家理念，滑向军事扩张路线”（国际视点） --国际&nbsp;&nbsp;人民网2026年12月21日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部&nbsp;&nbsp;中华人民共和国外交部外交部谈日本决定大幅提升防卫费：国际社会应高度警惕&nbsp;&nbsp;新华网【世界说】日本军事扩张与",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mc1ltamNKWkRmbDd3SXZwSE11UFR1bU41YmFCUlBMbUJIREZWdDgzNGhBa1dTQmR4SVlwUnBYdTdFZ2w3NkI5N2ZQWUpvc1NqbmNQelhnZFRfMFdwb2tRZk4zZ0V3WTEy?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-21T15:48:13+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "ab80bcd2",
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "title_original": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share",
-      "summary_original": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-21T15:45:26+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "99badb31",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "title_original": "The AirPods Max 2 are still down to their lowest price",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are",
-      "summary_original": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-21T15:42:24+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "c6eb2fab",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "title_original": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising prod",
-      "summary_original": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-21T15:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "c6eb2fab",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "title_original": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising prod",
-      "summary_original": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "category": "ai",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published_at": "2026-12-21T15:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "5d9c7bbe",
-      "title": "广州大降温地铁安检员只穿衬衫 统一着装与保暖之困 - 中华网",
-      "title_original": null,
-      "summary": "广州大降温地铁安检员只穿衬衫 统一着装与保暖之困&nbsp;&nbsp;中华网明天早晨更冷！&nbsp;&nbsp;新浪财经东莞发布全市寒冷橙色预警&nbsp;&nbsp;凤凰网寒潮来袭，广州校园、医院如何守护民生温暖？记者实地走访&nbsp;&nbsp;搜狐网惠州寒冷预警升级！广东最低-6°C！强冷空气来了&nbsp;&nbsp;ThePaper.cn",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xeFNvLVRzcDZGOXhaRFZMbDQxUUxoZTY4S0pqZFRkOXh3bjJyOFItclJkTWNtQmFiQy1vYmhqQVhvRFVxLWdTODA1Z2R2eFQ1N1RhMmZ2OWlaYXdxenpjZ0FRRjZXV3dYa1o5VGtlNXA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-21T14:57:52+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "eab851fc",
-      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "title_original": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&#038;T data breaches in 2024.",
-      "summary_original": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&#038;T data breaches in 2024.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg?resize=1200,799",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-21T14:56:40+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "02ff3450",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "title_original": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "summary_original": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-21T14:53:39+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "242699c1",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "title_original": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "summary_original": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-21T14:52:36+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "242699c1",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "title_original": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "summary_original": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-21T14:52:36+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "460b449d",
-      "title": "习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 - RFI",
-      "title_original": null,
-      "summary": "习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划&nbsp;&nbsp;RFI习近平听取李家超述职报告 李强蔡奇丁薛祥参加会见&nbsp;&nbsp;光明网戴庆成：香港特首年底述职的看点&nbsp;&nbsp;联合早报李家超将于12月20日至22日赴北京述职&nbsp;&nbsp;凤凰网李家超在北京述职：安定局面来之不易，会集中精力拼经济、谋发展、促改革、惠民生&nbsp;&nbsp;搜",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPb1Q0Z0NyalliQnE2WXBnV3FaSTRLNFh0MWYtMlpGVmtnWXZSSm52LW5uWjViVXRROGxyMWNJR0tEQ2RiVXozZWpRUk83MWczdGJBY19QUWV4NVJIcW9YY1RmdGlubmtLZnRLUTBrRVN5cGZSdFFWQVpPbFFveHpBSGwtci10X1hMV3hCT0ZRTEZ5WEI3NDAwUFNBeG5FTklSemxBNUYxR2o4N3dXWUF1VjlkN1V6RGxfVmhOUWxpb1YwS3hXazM3YTlSQnV4Z3RGcnRISXd3blRPYmFRRWpMM2hXMEFhZEo4SGhkNXJoV2k4MkVrWWFoWUV0NC04QzJxODVjRmNaSFNBaWZXMjdxUm9IZDk5TkhFVVNSQkd0cUxMaVJxQzZGX2NUWkEzV2FLZDVTQ0lWQjB5RWpOeVd0NGswOUplWkRycUFZTEg1cGptRE1vM1JpZXY1akdVdU1Sd1lteV9sM3ZqUUk2RHpGQzF1SE04a1cxbEl0RncxamNIZ1AzZ2pwTGdZbW9PNm5tU21reHdfRy1QeUk?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-21T14:37:30+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e3de0364",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "title_original": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "summary_original": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-21T14:34:10+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e3de0364",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "title_original": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "summary_original": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-21T14:34:10+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "b77fb8bc",
-      "title": "湖南省嘉禾县一线防范应对低温雨雪冰冻天气 - 央广网",
-      "title_original": null,
-      "summary": "湖南省嘉禾县一线防范应对低温雨雪冰冻天气&nbsp;&nbsp;央广网6县积雪追平或打破12月极值！湖南首轮雨雪偏早20天&nbsp;&nbsp;凤凰网湘潭市岳塘区：强化地质灾害防范 筑牢安全屏障&nbsp;&nbsp;中国日报网急冻即动，以极限思维应对极限挑战&nbsp;&nbsp;搜狐网26-12-20 18:30 微博认证：中国铁路广州局集团有限公司官方微博&nbsp;&nbsp;手机新浪网",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yd3pQNjA0V1hnV1dLVkNiRUlXaDN5MGkyVThxckMtLWtsZlBNT3J1b1o5ckJxVGwwV01UYm5YMW4xSTJFc2w1NTQ5Q25CTlUtWTdJZ2l4Q0RmNFpDcjlVQlVOcEVTQl83b3E5cWJPYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-21T14:20:13+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "1beab97c",
-      "title": "甘肃会宁地震灾区有序调拨捐赠物资 - 新华网",
-      "title_original": null,
-      "summary": "甘肃会宁地震灾区有序调拨捐赠物资&nbsp;&nbsp;新华网在Google 新闻上查看更多头条新闻和观点",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOekZJeWozT2pWUjlYcDJhN3JCTHdSc1I3eFAycjdfdjlOcW83M2N1WEdpS1BTQjN4el9ZX3ljWnpDVWkzQkp3RnNCQ3Q2clpiaEpCVDVtbU9GRnFXZE1ETHdCY1pBUFpIQ1l6ZkVJWHBvQUZzQjVDZkFiWURWdTRwcElnTzJjZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-21T14:03:16+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "a82655b7",
-      "title": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
-      "title_original": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
-      "summary": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
-      "summary_original": null,
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping",
-      "category": "business",
-      "source": "The Information",
-      "lang": "en",
-      "published_at": "2026-12-21T14:01:44+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "3c4901eb",
-      "title": "Amazon’s Success in Selling Video Subscriptions Offsets Ad Weakness",
-      "title_original": "Amazon’s Success in Selling Video Subscriptions Offsets Ad Weakness",
-      "summary": "Amazon’s Success in Selling Video Subscriptions Offsets Ad Weakness",
-      "summary_original": null,
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.theinformation.com/articles/amazons-success-selling-video-subscriptions-offsets-ad-weakness",
-      "category": "business",
-      "source": "The Information",
-      "lang": "en",
-      "published_at": "2026-12-21T14:00:53+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "95d29348",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "title_original": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer a",
-      "summary_original": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "95d29348",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "title_original": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer a",
-      "summary_original": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "category": "ai",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "d40de961",
-      "title": "以钉钉子精神解决群众急难愁盼——整治群众身边不正之风和腐败问题成效掠影 - 新华网",
-      "title_original": null,
-      "summary": "以钉钉子精神解决群众急难愁盼——整治群众身边不正之风和腐败问题成效掠影&nbsp;&nbsp;新华网以钉钉子精神解决群众急难愁盼&nbsp;&nbsp;人民日报账本清了 渠水通了 小区暖了！看九江三年集中整治新变化&nbsp;&nbsp;凤凰网江西正风反腐在身边 中央纪委国家监委这三年干了这些事&nbsp;&nbsp;央视网集中整治以来，全国查处群众身边不正之风和腐败问题257万起&nbsp;&n",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsOGp5YlNTUGlMaE4wREY5Wk9RTGxhaUxJSlNlclhmVHVTUnE2Zk1uaDJmREFoOXVDaUtNSlNQdUJCMFhXV0lhMjZRenlzMVI3LVBmWW1NdE51bF9VbnRGWWxZOGkyNTB0T3o2SGxBcGoycmltRFY0?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-21T13:58:36+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "8319e266",
-      "title": "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program",
-      "title_original": "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program",
-      "summary": "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program",
-      "summary_original": null,
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.theinformation.com/briefings/openai-expands-access-frontier-research-voyager-program",
-      "category": "ai",
-      "source": "The Information",
-      "lang": "en",
-      "published_at": "2026-12-21T13:45:58+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "64904dd2",
-      "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-      "title_original": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-      "summary": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
-      "summary_original": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-israel-deadline-hqcz/21int-israel-deadline-hqcz-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-21T13:33:52+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "0949a9db",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "title_original": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "summary_original": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-21T13:26:08+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "dc24eb3f",
-      "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
-      "title_original": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
-      "summary": "The sheer amount of global borrowing for AI infrastructure in 2026 dominated the fixed-income markets in unprecedented ways, with some even going so far as to suggest that the binge was crowding out U",
-      "summary_original": "The sheer amount of global borrowing for AI infrastructure in 2026 dominated the fixed-income markets in unprecedented ways, with some even going so far as to suggest that the binge was crowding out US Treasuries, the world’s deepest and most liquid pool of bonds.",
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher",
-      "category": "business",
-      "source": "Bloomberg",
-      "lang": "en",
-      "published_at": "2026-12-21T13:15:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "3fa631cf",
-      "title": "预警连发！来宾多地将出现霜冻 - ThePaper.cn",
-      "title_original": null,
-      "summary": "预警连发！来宾多地将出现霜冻&nbsp;&nbsp;ThePaper.cn在Google 新闻上查看更多头条新闻和观点",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fYk9FdmdIRlo1NFZPa3hwd0NoQ21McTNyY2VGZGhnLVB3MmtQX2lKSGV5M1VPNmhsUzRyOUZmUmlvQUpOQWVtQkVfalpMbGU0ZlB4X3RDWjdiYkJlaXRFbw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-21T13:11:00+00:00",
-      "edition": "morning"
     }
   ],
   "clusters": [
+    {
+      "id": "200c0174",
+      "title": "China's Human Patients Drive Global Drug Development",
+      "summary": "Human drug trials are booming in China, giving families hope and exposing them to risks they may not fully understand. Bloomberg's Amber Tong explains how China has become a leading center for clinica",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "60551ec3"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "60551ec3",
+          "source": "Bloomberg",
+          "title": "China's Human Patients Drive Global Drug Development",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-human-patients-drive-global-drug-development-video",
+          "published_at": "2026-12-22T04:48:49+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T04:48:49+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "3d72d00f",
+      "title": "Malaysia Gets New Finance Minister Amid Political Turmoil",
+      "summary": "Malaysia appointed a new finance minister on Tuesday, a day after Prime Minister Anwar Ibrahim announced changes in his cabinet following the withdrawal of a key ally from his ruling coalition.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "9e9848dc"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "9e9848dc",
+          "source": "Bloomberg",
+          "title": "Malaysia Gets New Finance Minister Amid Political Turmoil",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/malaysia-gets-new-finance-minister-amid-political-turmoil",
+          "published_at": "2026-12-22T04:40:38+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T04:40:38+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "d40c03c0",
+      "title": "Singaporeans Brace for Persistent Living Costs Pressure in 2027",
+      "summary": "Stubborn living costs dominated Singaporeans’ concerns this year and that’s not expected to ease in 2027, a survey showed.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "862fd609"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "862fd609",
+          "source": "Bloomberg",
+          "title": "Singaporeans Brace for Persistent Living Costs Pressure in 2027",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/singaporeans-brace-for-persistent-living-costs-pressure-in-2027",
+          "published_at": "2026-12-22T04:40:18+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T04:40:18+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "d2fc88a1",
+      "title": "Corn Retreats as Weak US Exports Outweigh Brazil Weather Risks",
+      "summary": "Corn retreated from a near two-week high as concerns over persistently weak US exports outweighed supply worries fueled by adverse weather in Brazil.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "05aaeea6"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "05aaeea6",
+          "source": "Bloomberg",
+          "title": "Corn Retreats as Weak US Exports Outweigh Brazil Weather Risks",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
+          "published_at": "2026-12-22T04:40:03+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T04:40:03+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "ee3b9ccf",
+      "title": "Australia’s PLS Said to Eye More Lithium Sales Via Spot Market",
+      "summary": "Australia’s major lithium producer PLS Group Ltd. plans to offer more of the battery material via the spot market and test new platforms as the industry continues to grapple with price volatility.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "44c5e9ac"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "44c5e9ac",
+          "source": "Bloomberg",
+          "title": "Australia’s PLS Said to Eye More Lithium Sales Via Spot Market",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market",
+          "published_at": "2026-12-22T04:33:58+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T04:33:58+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "989e54f7",
+      "title": "Copper Steadies Above $12,000 as Supply Concerns Offer Support",
+      "summary": "Copper edged higher, holding above $12,000 a ton, as worries over supply from Chile to Congo helped support the market.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "3b57309e"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "3b57309e",
+          "source": "Bloomberg",
+          "title": "Copper Steadies Above $12,000 as Supply Concerns Offer Support",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+          "published_at": "2026-12-22T03:43:20+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T03:43:20+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "7b1f7663",
+      "title": "今明天我国大部短暂升温 新一股寒潮明起影响我国 - 央视网",
+      "summary": "今明天我国大部短暂升温 新一股寒潮明起影响我国&nbsp;&nbsp;央视网冬至来了，会更冷吗？&nbsp;&nbsp;中国经济网今晨全国多地气温创下半年新低 气温何时回升？&nbsp;&nbsp;光明网中央气象台：今晚至明天新疆、黑龙江等地有小到中雪；云南、海南等地有小雨；辽东半岛、山东半岛等地有4~5级风&nbsp;&nbsp;ThePaper.cn今冬第四场寒潮要来了 还会有大范围雨雪冰冻吗",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "06bdc4d4"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "06bdc4d4",
+          "source": "Google News (中国)",
+          "title": "今明天我国大部短暂升温 新一股寒潮明起影响我国 - 央视网",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92Q203RW03SE16UjVYdVJiSmNobTNzdHRFdzZncnhTX1ZlcUF5dHZib2F6QkczNEZkMzFLVWRnX0V4ZjVFcm5Ndlh4bVh2THZsLUFkSjdiQms3bU5WcldDNkg5NE90azU0THBmUGxfNnBsQS1wM25ROA?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-22T03:11:57+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T03:11:57+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "34001e59",
+      "title": "India Banking Cash Crunch Deepens as Government Spending Slows",
+      "summary": "The RBI has so far kept overnight borrowing costs in check by injecting cash through short-term operations.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "eb49dac0"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "eb49dac0",
+          "source": "Bloomberg",
+          "title": "India Banking Cash Crunch Deepens as Government Spending Slows",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/india-banking-cash-crunch-deepens-as-government-spending-slows",
+          "published_at": "2026-12-22T02:30:53+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T02:30:53+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "fe5404f7",
+      "title": "India Finds Trade Allies in West to Counter China’s Dominance",
+      "summary": "India is increasingly aligning its trade and strategic interests with Western nations as China’s growing economic dominance and tariff wars reshape the world order.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "0d881e33"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "0d881e33",
+          "source": "Bloomberg",
+          "title": "India Finds Trade Allies in West to Counter China’s Dominance",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance",
+          "published_at": "2026-12-22T02:30:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T02:30:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "00e148bc",
+      "title": "一图读懂 | 从中央经济工作会议看2027年“经济转型”怎么干 - 搜狐网",
+      "summary": "一图读懂 | 从中央经济工作会议看2027年“经济转型”怎么干&nbsp;&nbsp;搜狐网在Google 新闻上查看更多头条新闻和观点",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "674d3789"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "674d3789",
+          "source": "Google News (中国)",
+          "title": "一图读懂 | 从中央经济工作会议看2027年“经济转型”怎么干 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGRpTXczYWZ1UVU3RVplYzNTeGNYQTBLNXQyRUozN0hHOGh6NXMtQXFxeEl0RDQzNHY4WVk5X0piYjdpLW0xZ3YyZVdjVk9OeHlTNHpwVnZMZDg2NnJFVl94bTEzWHFONlZpbndwd21tcUFvQjd1NFF6SW5hZVJyRFM2OS1OUVVqQUNzRw?oc=5",
+          "published_at": "2026-12-22T02:22:14+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T02:22:14+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "2b085a53",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "article_ids": [
+        "ed433e02"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "ed433e02",
+          "source": "BBC World",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T01:35:15+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T01:35:15+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "8f6ed586",
+      "title": "Amazon’s Instinctual AI Shopping Move",
+      "summary": "Amazon’s Instinctual AI Shopping Move",
+      "category": "ai",
+      "image": null,
+      "article_ids": [
+        "52b5012a"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "52b5012a",
+          "source": "The Information",
+          "title": "Amazon’s Instinctual AI Shopping Move",
+          "link": "https://www.theinformation.com/newsletters/the-briefing/amazons-instinctual-ai-shopping-move",
+          "published_at": "2026-12-22T01:00:43+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T01:00:43+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "b9dfa331",
+      "title": "推动生态环境改善与民生福祉提升有机统一- 理论 - 中工网",
+      "summary": "推动生态环境改善与民生福祉提升有机统一- 理论&nbsp;&nbsp;中工网“以高品质生态环境支撑高质量发展”（总书记的人民情怀）&nbsp;&nbsp;人民日报",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "606a7d2a"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "606a7d2a",
+          "source": "Google News (中国)",
+          "title": "推动生态环境改善与民生福祉提升有机统一- 理论 - 中工网",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GTDJ2YmJyNXZYVVhDSGxXaHFxWS1hYnJwR1RJSkMxMTM4S0hJRVMxUzY2bFFXX1p5SjdYSFpkbjZGT3NWaGd2VlNJNFpFd1NBWVA2Tnh4bXl1ZHp1Ymw0?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-22T00:52:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T00:52:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "9331cc88",
+      "title": "习言道｜习近平拓展全球伙伴关系：促共识、谋共赢 - 人民网",
+      "summary": "习言道｜习近平拓展全球伙伴关系：促共识、谋共赢&nbsp;&nbsp;人民网在Google 新闻上查看更多头条新闻和观点",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "bec89f9b"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "bec89f9b",
+          "source": "Google News (中国)",
+          "title": "习言道｜习近平拓展全球伙伴关系：促共识、谋共赢 - 人民网",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zX2xfVHJXaUdRTmt0Q19EV09uM3c3d1ZFNi16RHdCWDRqQ001NVpJMGFJWndlZEw0T2FlZGNGeldkTEZzRENQcEVaUHJmdnBKVjQ1RHdxR3o0Z2lBM2xkUmROVDY3X2NmZzhmbm5tNXR5Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-22T00:50:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T00:50:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "7e1bf0e9",
+      "title": "外交部介绍世界人工智能合作组织首任秘书长情况 - 求是",
+      "summary": "外交部介绍世界人工智能合作组织首任秘书长情况&nbsp;&nbsp;求是在Google 新闻上查看更多头条新闻和观点",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "108b5c79"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "108b5c79",
+          "source": "Google News (中国)",
+          "title": "外交部介绍世界人工智能合作组织首任秘书长情况 - 求是",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IWEsxVnEzVzRoTExNcEFCS3U4U2s0MW5kSWRqZWx1em5NYThiNXJ3WE80SUIyRDA5NV9BQ1JrXzYtWTNkM2ZOOTBtaFpMUG1jbmZJTXVfTjBXM1RpcW1hMUFCOGpNMDZ5XzFydlB2UVFoQjNReUthX0QwSW0?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-22T00:48:36+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T00:48:36+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "3a4e8559",
+      "title": "白岩松评哈尔滨疑似病猪肉事件：查清去向、尽最大努力封存扣留、提升安全感是首要的事 - 搜狐网",
+      "summary": "白岩松评哈尔滨疑似病猪肉事件：查清去向、尽最大努力封存扣留、提升安全感是首要的事&nbsp;&nbsp;搜狐网哈尔滨病猪事件批捕15人留置5人 涉事企业曾卷入检疫纠纷(含视频)&nbsp;&nbsp;财新人民日报再评宰销濒死猪肉事件：病猪事件追责升级，更要查透责任链&nbsp;&nbsp;ThePaper.cn让“合格证”真合格才放行（民生观）&nbsp;&nbsp;人民日报“猪”连九族，病猪肉风",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "a56159dc"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "a56159dc",
+          "source": "Google News (中国)",
+          "title": "白岩松评哈尔滨疑似病猪肉事件：查清去向、尽最大努力封存扣留、提升安全感是首要的事 - 搜狐网",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDhkWUlzeHpxeTZqM3RZYTJkcHRWNFNkRlg3STNaRm92dGxoLWhUZ0RleFJ1VFRXNU9zYjFDUFEzVllCRlpSNGNQRXdnczhGWE5zQTRtR1VUUEVUTF9tU0lUQlp2Q25nLXJVOV9Yd2dzc25GN20xeGJwRkNmY24xeHU5eVVXbVRqZU9LQw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-22T00:32:07+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T00:32:07+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "a791079a",
+      "title": "武切维奇被捕，武契奇召开紧急记者会：这是政治迫害 - 红歌会网",
+      "summary": "武切维奇被捕，武契奇召开紧急记者会：这是政治迫害&nbsp;&nbsp;红歌会网在Google 新闻上查看更多头条新闻和观点",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "5d715195"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "5d715195",
+          "source": "Google News (中国)",
+          "title": "武切维奇被捕，武契奇召开紧急记者会：这是政治迫害 - 红歌会网",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NdVIzR1dHV21zMG9GeVliWUNvVEVwTWZ6RjhGdGpEcUFnai1sUjJXWlVoczFncElrUnVmRklUaHJtajd2Z0trLVpwdV9UQ01qZi1iUUFCZGZpMDdfenJ3eHdQLUhFWE80aTRKZG1zUGo?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-22T00:30:06+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T00:30:06+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "1863c8f9",
+      "title": "朝鲜宣布加强核战备态势 金正恩重申核武不可谈判 - 8world",
+      "summary": "朝鲜宣布加强核战备态势 金正恩重申核武不可谈判&nbsp;&nbsp;8world金正恩：朝鲜进入应对最新威胁的战备态势&nbsp;&nbsp;凤凰网朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持&nbsp;&nbsp;新浪财经金正恩提出2027年施政方针，暂未涉及核问题&nbsp;&nbsp;RFI金正恩在年终全体会议伊始强调服从与执法&nbsp;&nbsp;NK News",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "0b1a08fe"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "0b1a08fe",
+          "source": "Google News (中国)",
+          "title": "朝鲜宣布加强核战备态势 金正恩重申核武不可谈判 - 8world",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdjFVWnNUQ19lTjdERm04dm9uV3ZQOGo5eDR1Vzd0amIzcEl5Qm1weFdMUnZ2bmt3SktROWNXRG1ocW5JZTNlVUtlZ2dhRUpEejBsRW1YeFZ5Y0lRb0Q0R0tfRTg5M2NucGdPUWI2YjhFa3g2VGJKeFBUM0Vvd1YwSFptSXFhNy1kc1JIcWdmMlpaREFKY1RUa0NB?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-21T23:57:46+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T23:57:46+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "46a07acb",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House v",
+      "category": "tech",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "8f912b41"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge"
+      ],
+      "articles": [
+        {
+          "id": "8f912b41",
+          "source": "The Verge",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "published_at": "2026-12-21T23:05:26+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T23:05:26+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "46a07acb",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House v",
+      "category": "ai",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "8f912b41"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge AI"
+      ],
+      "articles": [
+        {
+          "id": "8f912b41",
+          "source": "The Verge AI",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "published_at": "2026-12-21T23:05:26+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T23:05:26+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "f74b1ecb",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+      "article_ids": [
+        "8bf83cfb"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "8bf83cfb",
+          "source": "BBC World",
+          "title": "Why Canada is asking citizens to keep cash on hand",
+          "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T23:02:47+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T23:02:47+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "6bf460a7",
+      "title": "Latest Oil Market News and Analysis for Dec. 22",
+      "summary": "Oil dipped after a four-day gain, with ship attacks and a meeting between Israel’s new leader and President Donald Trump in focus.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "4ceaeb14"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "4ceaeb14",
+          "source": "Bloomberg",
+          "title": "Latest Oil Market News and Analysis for Dec. 22",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+          "published_at": "2026-12-21T23:02:32+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T23:02:32+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "5b537a2c",
+      "title": "西雅图突遭大雪，一夜大乱 - 焦点新闻",
+      "summary": "西雅图突遭大雪，一夜大乱&nbsp;&nbsp;焦点新闻暴雪席卷美国西雅图：街头车辆打滑被困，机场超500架航班取消，数万户停电&nbsp;&nbsp;搜狐网华州雪灾一度致47万户停电，交通不畅，机场恢复，今晚将迎最冷天气&nbsp;&nbsp;西雅图中文电台 Chinese Radio Seattle舊金山恐迎1998年以來最冷聖誕周 隨後還有風暴來襲&nbsp;&nbsp;世界新聞網圣诞节前的",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "0de80880"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "0de80880",
+          "source": "Google News (中国)",
+          "title": "西雅图突遭大雪，一夜大乱 - 焦点新闻",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aZ21vVXUwXzRDbzYtVVZ4aHhFSXJSdEVNcHk5T0YtNXZWYjN6WmxqM3BwQ0owaEkzYmt4MkN5MXpGSm51WWlaaTFaNUh6ckVqMW5KNm9ZcjFPdlF1SUZaejNB?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-21T22:54:28+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T22:54:28+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "84340433",
+      "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+      "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+      "category": "world",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-un-interim-1-lhtv/21int-un-interim-1-lhtv-mediumSquareAt3X.jpg",
+      "article_ids": [
+        "b853fa7e"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "NYTimes World"
+      ],
+      "articles": [
+        {
+          "id": "b853fa7e",
+          "source": "NYTimes World",
+          "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+          "link": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+          "published_at": "2026-12-21T22:51:03+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T22:51:03+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "ef7eb7e2",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "article_ids": [
+        "f5982932"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "f5982932",
+          "source": "BBC World",
+          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T22:44:35+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T22:44:35+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "5a6649c0",
+      "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+      "summary": "House Sends AI Export Control Bill to President Trump’s Desk",
+      "category": "ai",
+      "image": null,
+      "article_ids": [
+        "2d0d8b4c"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "2d0d8b4c",
+          "source": "The Information",
+          "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+          "link": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk",
+          "published_at": "2026-12-21T22:40:48+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T22:40:48+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "f13b652b",
+      "title": "Top Startups Are Hitting $1 Billion Valuations Far Faster Than Before",
+      "summary": "Top Startups Are Hitting $1 Billion Valuations Far Faster Than Before",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "4492bfef"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "4492bfef",
+          "source": "The Information",
+          "title": "Top Startups Are Hitting $1 Billion Valuations Far Faster Than Before",
+          "link": "https://www.theinformation.com/articles/top-startups-hitting-1-billion-valuations-far-faster",
+          "published_at": "2026-12-21T22:40:25+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T22:40:25+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "448529ec",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets t",
+      "category": "tech",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "17b252df"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge"
+      ],
+      "articles": [
+        {
+          "id": "17b252df",
+          "source": "The Verge",
+          "title": "Congress approves warrantless surveillance — but swears change is coming",
+          "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "published_at": "2026-12-21T22:37:01+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T22:37:01+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "a40d63e9",
+      "title": "Asian Chip Stocks Drop as Investors Rotate Out: Markets Wrap",
+      "summary": "Asian chip stocks dropped as investors rotated out of semiconductors and into other sectors, echoing a shift seen on Wall Street, where large technology companies were the main beneficiaries. The doll",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "cc24a289"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "cc24a289",
+          "source": "Bloomberg",
+          "title": "Asian Chip Stocks Drop as Investors Rotate Out: Markets Wrap",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+          "published_at": "2026-12-21T22:06:56+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T22:06:56+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "22dc20f8",
+      "title": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+      "summary": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+      "category": "ai",
+      "image": null,
+      "article_ids": [
+        "ab84959c"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "ab84959c",
+          "source": "The Information",
+          "title": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+          "link": "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash",
+          "published_at": "2026-12-21T22:04:10+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T22:04:10+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "094b76f8",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+      "article_ids": [
+        "5224544e"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "5224544e",
+          "source": "TechCrunch",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "published_at": "2026-12-21T21:55:48+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T21:55:48+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "094b76f8",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+      "article_ids": [
+        "5224544e"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "5224544e",
+          "source": "TechCrunch AI",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "published_at": "2026-12-21T21:55:48+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T21:55:48+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "9952d2c4",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5360.jpeg?resize=1200,900",
+      "article_ids": [
+        "70d01d6a"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "70d01d6a",
+          "source": "TechCrunch",
+          "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+          "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+          "published_at": "2026-12-21T21:46:02+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T21:46:02+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "f7df0470",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V",
+      "category": "tech",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "de4456de"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge"
+      ],
+      "articles": [
+        {
+          "id": "de4456de",
+          "source": "The Verge",
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "published_at": "2026-12-21T21:42:20+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T21:42:20+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "670eac35",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
+      "article_ids": [
+        "4ff1408e"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "4ff1408e",
+          "source": "TechCrunch",
+          "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+          "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+          "published_at": "2026-12-21T21:41:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T21:41:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "ceda1d84",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+      "article_ids": [
+        "f6c8b31c"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "f6c8b31c",
+          "source": "TechCrunch",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "published_at": "2026-12-21T21:35:40+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "ceda1d84",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+      "article_ids": [
+        "f6c8b31c"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "f6c8b31c",
+          "source": "TechCrunch AI",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "published_at": "2026-12-21T21:35:40+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T21:35:40+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "eeac3063",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+      "article_ids": [
+        "b51d5f95"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "b51d5f95",
+          "source": "TechCrunch",
+          "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+          "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+          "published_at": "2026-12-21T21:31:09+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T21:31:09+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "0d488d0f",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mi",
+      "category": "tech",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "603f120b"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge"
+      ],
+      "articles": [
+        {
+          "id": "603f120b",
+          "source": "The Verge",
+          "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+          "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+          "published_at": "2026-12-21T20:50:41+00:00"
+        }
+      ],
+      "published_at": "2026-12-21T20:50:41+00:00",
+      "is_merged": false
+    },
     {
       "id": "3218afdf",
       "title": "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
@@ -1451,1020 +2465,6 @@
         }
       ],
       "published_at": "2026-12-21T18:13:37+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "3adc7bb1",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-      "article_ids": [
-        "9c5da6ac"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "9c5da6ac",
-          "source": "TechCrunch",
-          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "published_at": "2026-12-21T18:05:35+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T18:05:35+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "3adc7bb1",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-      "article_ids": [
-        "9c5da6ac"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "9c5da6ac",
-          "source": "TechCrunch AI",
-          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "published_at": "2026-12-21T18:05:35+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T18:05:35+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d3177745",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
-      "article_ids": [
-        "dff56b1f"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "dff56b1f",
-          "source": "BBC World",
-          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-          "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T17:59:27+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T17:59:27+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "81ae39ab",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "f0ac7116"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "f0ac7116",
-          "source": "The Verge",
-          "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-          "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-          "published_at": "2026-12-21T17:57:29+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T17:57:29+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "51f796b5",
-      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-      "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "f8b836cc"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "f8b836cc",
-          "source": "NYTimes World",
-          "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-          "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-          "published_at": "2026-12-21T17:47:53+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T17:47:53+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "f704902e",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
-      "article_ids": [
-        "31666a4e"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "31666a4e",
-          "source": "TechCrunch",
-          "title": "Proton takes on Google Translate with a privacy-focused translation service",
-          "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-          "published_at": "2026-12-21T17:42:29+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T17:42:29+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "f704902e",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
-      "article_ids": [
-        "31666a4e"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "31666a4e",
-          "source": "TechCrunch AI",
-          "title": "Proton takes on Google Translate with a privacy-focused translation service",
-          "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-          "published_at": "2026-12-21T17:42:29+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T17:42:29+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "2e88bcf7",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the ",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "93bfe9b1"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "93bfe9b1",
-          "source": "The Verge",
-          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-          "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-          "published_at": "2026-12-21T17:22:16+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T17:22:16+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "070b662e",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-      "article_ids": [
-        "1afeb26d"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "1afeb26d",
-          "source": "TechCrunch",
-          "title": "Earendil releases Pi Roam, an open source agentic operating system",
-          "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-          "published_at": "2026-12-21T17:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "070b662e",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-      "article_ids": [
-        "1afeb26d"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "1afeb26d",
-          "source": "TechCrunch AI",
-          "title": "Earendil releases Pi Roam, an open source agentic operating system",
-          "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-          "published_at": "2026-12-21T17:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "487bf152",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
-      "article_ids": [
-        "67772d80"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "67772d80",
-          "source": "BBC World",
-          "title": "Greenland's PM says plan made in case he was seized by US",
-          "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T16:47:35+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T16:47:35+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "5d495e3c",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become ",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-      "article_ids": [
-        "536853e2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "536853e2",
-          "source": "TechCrunch",
-          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-          "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-          "published_at": "2026-12-21T16:42:11+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T16:42:11+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "5d495e3c",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become ",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-      "article_ids": [
-        "536853e2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "536853e2",
-          "source": "TechCrunch AI",
-          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-          "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-          "published_at": "2026-12-21T16:42:11+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T16:42:11+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "936c5d28",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "article_ids": [
-        "09f5498a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "09f5498a",
-          "source": "BBC World",
-          "title": "China vows measures against US laws to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T15:54:41+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T15:54:41+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "ac775b4c",
-      "title": "记者手记丨日本“安保三文件”落地 历史警钟再次敲响 - 央广网",
-      "summary": "记者手记丨日本“安保三文件”落地 历史警钟再次敲响&nbsp;&nbsp;央广网“日本正抛弃和平国家理念，滑向军事扩张路线”（国际视点） --国际&nbsp;&nbsp;人民网2026年12月21日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部&nbsp;&nbsp;中华人民共和国外交部外交部谈日本决定大幅提升防卫费：国际社会应高度警惕&nbsp;&nbsp;新华网【世界说】日本军事扩张与",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "cd5a5f9a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "cd5a5f9a",
-          "source": "Google News (中国)",
-          "title": "记者手记丨日本“安保三文件”落地 历史警钟再次敲响 - 央广网",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mc1ltamNKWkRmbDd3SXZwSE11UFR1bU41YmFCUlBMbUJIREZWdDgzNGhBa1dTQmR4SVlwUnBYdTdFZ2w3NkI5N2ZQWUpvc1NqbmNQelhnZFRfMFdwb2tRZk4zZ0V3WTEy?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-21T15:48:13+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T15:48:13+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "279eb7cd",
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "ab80bcd2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "ab80bcd2",
-          "source": "The Verge",
-          "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-          "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-          "published_at": "2026-12-21T15:45:26+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T15:45:26+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "b445b5ab",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "99badb31"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "99badb31",
-          "source": "The Verge",
-          "title": "The AirPods Max 2 are still down to their lowest price",
-          "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-          "published_at": "2026-12-21T15:42:24+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T15:42:24+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "2f33ba34",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising prod",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "c6eb2fab"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "c6eb2fab",
-          "source": "The Verge",
-          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-          "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-          "published_at": "2026-12-21T15:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T15:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "2f33ba34",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising prod",
-      "category": "ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "c6eb2fab"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge AI"
-      ],
-      "articles": [
-        {
-          "id": "c6eb2fab",
-          "source": "The Verge AI",
-          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-          "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-          "published_at": "2026-12-21T15:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T15:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "75dabd06",
-      "title": "广州大降温地铁安检员只穿衬衫 统一着装与保暖之困 - 中华网",
-      "summary": "广州大降温地铁安检员只穿衬衫 统一着装与保暖之困&nbsp;&nbsp;中华网明天早晨更冷！&nbsp;&nbsp;新浪财经东莞发布全市寒冷橙色预警&nbsp;&nbsp;凤凰网寒潮来袭，广州校园、医院如何守护民生温暖？记者实地走访&nbsp;&nbsp;搜狐网惠州寒冷预警升级！广东最低-6°C！强冷空气来了&nbsp;&nbsp;ThePaper.cn",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "5d9c7bbe"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "5d9c7bbe",
-          "source": "Google News (中国)",
-          "title": "广州大降温地铁安检员只穿衬衫 统一着装与保暖之困 - 中华网",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xeFNvLVRzcDZGOXhaRFZMbDQxUUxoZTY4S0pqZFRkOXh3bjJyOFItclJkTWNtQmFiQy1vYmhqQVhvRFVxLWdTODA1Z2R2eFQ1N1RhMmZ2OWlaYXdxenpjZ0FRRjZXV3dYa1o5VGtlNXA?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-21T14:57:52+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:57:52+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "717c67d9",
-      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-      "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&#038;T data breaches in 2024.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg?resize=1200,799",
-      "article_ids": [
-        "eab851fc"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "eab851fc",
-          "source": "TechCrunch",
-          "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-          "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-          "published_at": "2026-12-21T14:56:40+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:56:40+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "bb11bbdf",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "article_ids": [
-        "02ff3450"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "02ff3450",
-          "source": "BBC World",
-          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T14:53:39+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:53:39+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "47572a49",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
-      "article_ids": [
-        "242699c1"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "242699c1",
-          "source": "TechCrunch",
-          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-          "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-          "published_at": "2026-12-21T14:52:36+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:52:36+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "47572a49",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
-      "article_ids": [
-        "242699c1"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "242699c1",
-          "source": "TechCrunch AI",
-          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-          "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-          "published_at": "2026-12-21T14:52:36+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:52:36+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "db1f23c3",
-      "title": "习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 - RFI",
-      "summary": "习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划&nbsp;&nbsp;RFI习近平听取李家超述职报告 李强蔡奇丁薛祥参加会见&nbsp;&nbsp;光明网戴庆成：香港特首年底述职的看点&nbsp;&nbsp;联合早报李家超将于12月20日至22日赴北京述职&nbsp;&nbsp;凤凰网李家超在北京述职：安定局面来之不易，会集中精力拼经济、谋发展、促改革、惠民生&nbsp;&nbsp;搜",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "460b449d"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "460b449d",
-          "source": "Google News (中国)",
-          "title": "习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划 - RFI",
-          "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPb1Q0Z0NyalliQnE2WXBnV3FaSTRLNFh0MWYtMlpGVmtnWXZSSm52LW5uWjViVXRROGxyMWNJR0tEQ2RiVXozZWpRUk83MWczdGJBY19QUWV4NVJIcW9YY1RmdGlubmtLZnRLUTBrRVN5cGZSdFFWQVpPbFFveHpBSGwtci10X1hMV3hCT0ZRTEZ5WEI3NDAwUFNBeG5FTklSemxBNUYxR2o4N3dXWUF1VjlkN1V6RGxfVmhOUWxpb1YwS3hXazM3YTlSQnV4Z3RGcnRISXd3blRPYmFRRWpMM2hXMEFhZEo4SGhkNXJoV2k4MkVrWWFoWUV0NC04QzJxODVjRmNaSFNBaWZXMjdxUm9IZDk5TkhFVVNSQkd0cUxMaVJxQzZGX2NUWkEzV2FLZDVTQ0lWQjB5RWpOeVd0NGswOUplWkRycUFZTEg1cGptRE1vM1JpZXY1akdVdU1Sd1lteV9sM3ZqUUk2RHpGQzF1SE04a1cxbEl0RncxamNIZ1AzZ2pwTGdZbW9PNm5tU21reHdfRy1QeUk?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-21T14:37:30+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:37:30+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d7c0bb41",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-      "article_ids": [
-        "e3de0364"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "e3de0364",
-          "source": "TechCrunch",
-          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-          "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "published_at": "2026-12-21T14:34:10+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:34:10+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d7c0bb41",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-      "article_ids": [
-        "e3de0364"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "e3de0364",
-          "source": "TechCrunch AI",
-          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-          "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "published_at": "2026-12-21T14:34:10+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:34:10+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d0c8b27e",
-      "title": "湖南省嘉禾县一线防范应对低温雨雪冰冻天气 - 央广网",
-      "summary": "湖南省嘉禾县一线防范应对低温雨雪冰冻天气&nbsp;&nbsp;央广网6县积雪追平或打破12月极值！湖南首轮雨雪偏早20天&nbsp;&nbsp;凤凰网湘潭市岳塘区：强化地质灾害防范 筑牢安全屏障&nbsp;&nbsp;中国日报网急冻即动，以极限思维应对极限挑战&nbsp;&nbsp;搜狐网26-12-20 18:30 微博认证：中国铁路广州局集团有限公司官方微博&nbsp;&nbsp;手机新浪网",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "b77fb8bc"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "b77fb8bc",
-          "source": "Google News (中国)",
-          "title": "湖南省嘉禾县一线防范应对低温雨雪冰冻天气 - 央广网",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yd3pQNjA0V1hnV1dLVkNiRUlXaDN5MGkyVThxckMtLWtsZlBNT3J1b1o5ckJxVGwwV01UYm5YMW4xSTJFc2w1NTQ5Q25CTlUtWTdJZ2l4Q0RmNFpDcjlVQlVOcEVTQl83b3E5cWJPYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-21T14:20:13+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:20:13+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "7fcbb919",
-      "title": "甘肃会宁地震灾区有序调拨捐赠物资 - 新华网",
-      "summary": "甘肃会宁地震灾区有序调拨捐赠物资&nbsp;&nbsp;新华网在Google 新闻上查看更多头条新闻和观点",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "1beab97c"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "1beab97c",
-          "source": "Google News (中国)",
-          "title": "甘肃会宁地震灾区有序调拨捐赠物资 - 新华网",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOekZJeWozT2pWUjlYcDJhN3JCTHdSc1I3eFAycjdfdjlOcW83M2N1WEdpS1BTQjN4el9ZX3ljWnpDVWkzQkp3RnNCQ3Q2clpiaEpCVDVtbU9GRnFXZE1ETHdCY1pBUFpIQ1l6ZkVJWHBvQUZzQjVDZkFiWURWdTRwcElnTzJjZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-21T14:03:16+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:03:16+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "cc658e19",
-      "title": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
-      "summary": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "a82655b7"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Information"
-      ],
-      "articles": [
-        {
-          "id": "a82655b7",
-          "source": "The Information",
-          "title": "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping",
-          "link": "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping",
-          "published_at": "2026-12-21T14:01:44+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:01:44+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "37b3b898",
-      "title": "Amazon’s Success in Selling Video Subscriptions Offsets Ad Weakness",
-      "summary": "Amazon’s Success in Selling Video Subscriptions Offsets Ad Weakness",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "3c4901eb"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Information"
-      ],
-      "articles": [
-        {
-          "id": "3c4901eb",
-          "source": "The Information",
-          "title": "Amazon’s Success in Selling Video Subscriptions Offsets Ad Weakness",
-          "link": "https://www.theinformation.com/articles/amazons-success-selling-video-subscriptions-offsets-ad-weakness",
-          "published_at": "2026-12-21T14:00:53+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:00:53+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "a01a2196",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer a",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "95d29348"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "95d29348",
-          "source": "The Verge",
-          "title": "Instinct is the first AI agent given access to Amazon listings",
-          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-          "published_at": "2026-12-21T14:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "a01a2196",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer a",
-      "category": "ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "95d29348"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge AI"
-      ],
-      "articles": [
-        {
-          "id": "95d29348",
-          "source": "The Verge AI",
-          "title": "Instinct is the first AI agent given access to Amazon listings",
-          "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-          "published_at": "2026-12-21T14:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "f3e919af",
-      "title": "以钉钉子精神解决群众急难愁盼——整治群众身边不正之风和腐败问题成效掠影 - 新华网",
-      "summary": "以钉钉子精神解决群众急难愁盼——整治群众身边不正之风和腐败问题成效掠影&nbsp;&nbsp;新华网以钉钉子精神解决群众急难愁盼&nbsp;&nbsp;人民日报账本清了 渠水通了 小区暖了！看九江三年集中整治新变化&nbsp;&nbsp;凤凰网江西正风反腐在身边 中央纪委国家监委这三年干了这些事&nbsp;&nbsp;央视网集中整治以来，全国查处群众身边不正之风和腐败问题257万起&nbsp;&n",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "d40de961"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "d40de961",
-          "source": "Google News (中国)",
-          "title": "以钉钉子精神解决群众急难愁盼——整治群众身边不正之风和腐败问题成效掠影 - 新华网",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsOGp5YlNTUGlMaE4wREY5Wk9RTGxhaUxJSlNlclhmVHVTUnE2Zk1uaDJmREFoOXVDaUtNSlNQdUJCMFhXV0lhMjZRenlzMVI3LVBmWW1NdE51bF9VbnRGWWxZOGkyNTB0T3o2SGxBcGoycmltRFY0?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-21T13:58:36+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T13:58:36+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "56572ef9",
-      "title": "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program",
-      "summary": "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program",
-      "category": "ai",
-      "image": null,
-      "article_ids": [
-        "8319e266"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Information"
-      ],
-      "articles": [
-        {
-          "id": "8319e266",
-          "source": "The Information",
-          "title": "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program",
-          "link": "https://www.theinformation.com/briefings/openai-expands-access-frontier-research-voyager-program",
-          "published_at": "2026-12-21T13:45:58+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T13:45:58+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "2397e757",
-      "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-      "summary": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-israel-deadline-hqcz/21int-israel-deadline-hqcz-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "64904dd2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "64904dd2",
-          "source": "NYTimes World",
-          "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-          "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
-          "published_at": "2026-12-21T13:33:52+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T13:33:52+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "9dbf1370",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
-      "article_ids": [
-        "0949a9db"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "0949a9db",
-          "source": "BBC World",
-          "title": "Four Seasons singer Frankie Valli dies aged 92",
-          "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T13:26:08+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T13:26:08+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "e3204f96",
-      "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
-      "summary": "The sheer amount of global borrowing for AI infrastructure in 2026 dominated the fixed-income markets in unprecedented ways, with some even going so far as to suggest that the binge was crowding out U",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "dc24eb3f"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg"
-      ],
-      "articles": [
-        {
-          "id": "dc24eb3f",
-          "source": "Bloomberg",
-          "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher",
-          "published_at": "2026-12-21T13:15:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T13:15:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "50e538dc",
-      "title": "预警连发！来宾多地将出现霜冻 - ThePaper.cn",
-      "summary": "预警连发！来宾多地将出现霜冻&nbsp;&nbsp;ThePaper.cn在Google 新闻上查看更多头条新闻和观点",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "3fa631cf"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "3fa631cf",
-          "source": "Google News (中国)",
-          "title": "预警连发！来宾多地将出现霜冻 - ThePaper.cn",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fYk9FdmdIRlo1NFZPa3hwd0NoQ21McTNyY2VGZGhnLVB3MmtQX2lKSGV5M1VPNmhsUzRyOUZmUmlvQUpOQWVtQkVfalpMbGU0ZlB4X3RDWjdiYkJlaXRFbw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-21T13:11:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-21T13:11:00+00:00",
       "is_merged": false
     }
   ]
