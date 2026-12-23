@@ -1,10 +1,505 @@
 {
   "date": "2026-12-23",
   "edition": "morning",
-  "updated_at": "2026-12-23T02:32:37.748636+08:00",
+  "updated_at": "2026-12-23T12:07:07.272040+08:00",
   "article_count": 60,
   "cluster_count": 59,
   "articles": [
+    {
+      "id": "e83abff9",
+      "title": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+      "title_original": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+      "summary": "Thailand’s first venture capital-backed startup to go public is offering a rare bright spot for a stock market where new listings have fallen to the lowest level in at least 24 years despite a double-",
+      "summary_original": "Thailand’s first venture capital-backed startup to go public is offering a rare bright spot for a stock market where new listings have fallen to the lowest level in at least 24 years despite a double-digit rally in equities.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-23T03:53:06+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ddba922e",
+      "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+      "title_original": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+      "summary": "Industrial metals fell as renewed concerns over US restrictions on chip exports dampened risk appetite across financial markets.",
+      "summary_original": "Industrial metals fell as renewed concerns over US restrictions on chip exports dampened risk appetite across financial markets.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-23T03:49:04+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "6cf957bf",
+      "title": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议 - 山东省工业和信息化厅",
+      "title_original": null,
+      "summary": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议&nbsp;&nbsp;山东省工业和信息化厅蓄势重振，再盼牛羊满圈时&nbsp;&nbsp;新华网会宁地震灾区：雪后放晴，爱让这片土地生生不息&nbsp;&nbsp;凤凰网直击震后一线 | 风雪之中上千警力日夜坚守 为抗震救灾保驾护航&nbsp;&nbsp;光明网路在脚下，平安回家：地震时握稳方向盘，人往空旷处",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fVUsyRG1FVkllUk5WRUVuRzhFbm1FeEJiVTd3S1BuMjBrMmtKd1ZrSWg1dmRETVFRU1o4NVUydGFMYnhqeG9VUVNTWWZPbUw5VTVNdEl6NmhsdHJrclFGazRPcXRoeGVSUEVhdVJ5Sm83N2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-23T03:36:24+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ab23cc88",
+      "title": "特朗普表示芯片在中国制造，民进党当局称是“错误言论”，国台办回应 - 观察者网",
+      "title_original": null,
+      "summary": "特朗普表示芯片在中国制造，民进党当局称是“错误言论”，国台办回应&nbsp;&nbsp;观察者网特朗普称芯片在中国制造，民进党当局称是“错误言论”，国台办回应&nbsp;&nbsp;财联社特朗普一周内两次表态，民进党当局操弄的“美对台政策不变”骗不下去了&nbsp;&nbsp;凤凰网美国总统特朗普对芯片出口管制法案持怀疑态度，称出口管制法案可能损害美国芯片产业。&nbsp;&nbsp;手机新浪网经",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3LVVQRUNJbHJ5TkptRm9kaHY5NTZWWGw3dTBoSURJYjF6Slk2ZnBZUHZjRzFJZG1pdkZVSEY5amVTQ01uVXkxNjktbVR4dndyOEhsTUgwQVI3UVVmVDBneUd1RnZqQ04zVl8ySWtRY3pFYUk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-23T03:36:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ed015e27",
+      "title": "4000余项高校科技成果扎堆山城“赶场”——2026高校科技成果交易会观察 - ThePaper.cn",
+      "title_original": null,
+      "summary": "4000余项高校科技成果扎堆山城“赶场”——2026高校科技成果交易会观察&nbsp;&nbsp;ThePaper.cn技术痛点挂上墙、研发预算标清楚 高校在科交会现场“揭榜”&nbsp;&nbsp;央视网重庆：2026高校科技成果交易会开幕&nbsp;&nbsp;人民网-图片频道高校赶集“卖货”企业亮码“悬赏”&nbsp;&nbsp;搜狐网手术机器人、庭院机器人将同台亮相 重庆大学40项成果参展",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odmpubTc0NllHTDVsNGR2M3U5VkFUOHo3ZUo4NEVFS2QxejZJSG5tUFJzYVVvdlotUFFocjJ5Q3F3UVMtZmQtRjNJSDZDX3Q1b1BYRUJWNERTUGtyTWdnbw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-23T03:20:08+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "dec4025e",
+      "title": "特朗普会见以色列新总理艾森科特 - 中国新闻网",
+      "title_original": null,
+      "summary": "特朗普会见以色列新总理艾森科特&nbsp;&nbsp;中国新闻网以色列总理将送给特朗普一件特殊礼物&nbsp;&nbsp;凤凰网特朗普：目前尚无对伊朗立即采取行动的计划&nbsp;&nbsp;手机新浪网释疑｜埃森科特上任12天即赴美，后内塔尼亚胡时代以美关系如何重新定位？&nbsp;&nbsp;ThePaper.cn视频丨内塔尼亚胡称离任前曾下令准备打击伊朗&nbsp;&nbsp;搜狐网",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEVlRiX3FDZHBrOTZ6V1l6OEVCNE4tX1d1S1FJTnBORFNIU2xMRmltSjA1UmxjN1I0aHlPaDRDQUhPTzQwT2diMHdUTEVkNHlTcnVXY01SaHFCLXp6MlRXRlBfbTBFWkdC?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-23T03:00:58+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "40b8c83b",
+      "title": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+      "title_original": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+      "summary": "The rupee fell for the fifth straight day, its longest losing streak in more than three months.",
+      "summary_original": "The rupee fell for the fifth straight day, its longest losing streak in more than three months.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-23T02:35:16+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "b5c37a68",
+      "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
+      "title_original": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
+      "summary": "Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a ",
+      "summary_original": "Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a one-off hike.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-23T02:04:54+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "2749a884",
+      "title": "日媒：东京一列车发生脱轨事故据称多人受伤--国际 - 人民网",
+      "title_original": null,
+      "summary": "日媒：东京一列车发生脱轨事故据称多人受伤--国际&nbsp;&nbsp;人民网东京一铁路线路发生列车脱轨事故&nbsp;&nbsp;凤凰网列车出轨瞬间的巨响与颠簸，5 人受伤，乘客沿轨道撤离|京成电铁|列车|出轨_新浪新闻&nbsp;&nbsp;手机新浪网日媒：东京一列车发生脱轨事故 据称多人受伤&nbsp;&nbsp;新京报日本京成电铁列车出轨4伤 乘客步行撤离伤者恐续增加&nbsp;&nbsp",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hTG9fZE9ZZXFycXJiVHZLUTlDYTBreUtLbVZqVnB2aF9mUUxCWlJMU2xOcHVteEpmbDZYX3p2VEwyVlZZSWNDM0NsZG0ySEE2N0RjeUItSDVMTUlQOXdsMFdzXzZJMWt3OXI0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-23T01:24:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "4fcad64a",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "title_original": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "summary_original": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-23T01:08:35+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "7d164de1",
+      "title": "寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃ - 新华网",
+      "title_original": null,
+      "summary": "寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃&nbsp;&nbsp;新华网寒潮预警！江西气温将下降5~7℃，阵风可达7级&nbsp;&nbsp;凤凰网江西暖了几天别大意，14 日后冷空气加强，北方多地降温超10 度_新浪新闻&nbsp;&nbsp;手机新浪网新一股寒潮来袭多地气温将创新低 北方部分地区有降雪&nbsp;&nbsp;中国青年网今冬第四场寒潮要来了，湖南还会有大范围雨雪",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2lGeXdlMUxvT3dqdXJXY004dDZ2al9UZWJRUkdRb0pHSnZSRTBXUzdPcExja2lmaHd5SUNZSkRBRWI2dDU4c3Y5TlJMVkpGWXR2QzF6Z00xOXEzU0F0a1NYX0tDWjBxU1VQbVNfMW1HRXhSTlJnSzVJT0o1eTZ6NUdTTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-23T00:27:45+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "39168d6f",
+      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "title_original": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "summary": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+      "summary_original": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T23:55:51+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "a62564f1",
+      "title": "泽连斯基：已与特朗普通话，预计拦截弹很快就会运抵 - 凤凰网",
+      "title_original": null,
+      "summary": "泽连斯基：已与特朗普通话，预计拦截弹很快就会运抵&nbsp;&nbsp;凤凰网泽连斯基与特朗普通话后发声：新一批防空弹药很快运抵，感谢美国总统和所有美国人民支持&nbsp;&nbsp;凤凰网泽连斯基表示，他与美......_7x24快讯_新浪财经&nbsp;&nbsp;手机新浪网教宗良十四世欢迎俄乌圣诞停火，呼吁达成“公正而持久的和平”&nbsp;&nbsp;美国之音真没那么简单！俄乌节日停火落地",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TQnFrRWxFWXYydEFZUm1jM1VJQ0tYVnNzclVkN2JLbFlsZHRmblRYVnhxbEozVWRQbnJNSUZUWFYxQjRJaEZKQ1hLVmg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T23:37:03+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "cfde9fd6",
+      "title": "排号过万，这家店的饺子为何让人心心念念？ - 新华网",
+      "title_original": null,
+      "summary": "排号过万，这家店的饺子为何让人心心念念？&nbsp;&nbsp;新华网冬至氛围感拉满！水饺走俏南昌市民餐桌&nbsp;&nbsp;凤凰网江西从一碗面到一锅羊汤 “冬至+美食”解锁各地过冬仪式感&nbsp;&nbsp;央视网关于饺子的消费提示&nbsp;&nbsp;ThePaper.cn冬至大如年：一碗吉祥，岁暖聚福&nbsp;&nbsp;中华网",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EVGtHXzVTWVl3YzVEbjYzOGxmd0t0Yld0dE9saW1SZ0xSTkFHOTFqa3VYQTJXSEh5aU0xcVRVcmtQNDE5NGJKZ3BzYUljQUhzLVMwaWY5UWY5ejlmekpfZUw0OFdiWWZheG54c3B6SVB1Vy14eTE4Rlo2dUZnZmc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T23:23:13+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "7e8c2390",
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "title_original": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "summary_original": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
+      "image_validated": true,
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "category": "world",
+      "source": "NYTimes World",
+      "lang": "en",
+      "published_at": "2026-12-22T23:21:32+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "3dffe7e1",
+      "title": "Latest Oil Market News and Analysis for Dec. 23",
+      "title_original": "Latest Oil Market News and Analysis for Dec. 23",
+      "summary": "Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.",
+      "summary_original": "Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T23:02:40+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "06f560d7",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "title_original": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi",
+      "summary_original": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "category": "tech",
+      "source": "The Verge",
+      "lang": "en",
+      "published_at": "2026-12-22T22:54:35+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "06f560d7",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "title_original": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi",
+      "summary_original": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "category": "ai",
+      "source": "The Verge AI",
+      "lang": "en",
+      "published_at": "2026-12-22T22:54:35+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "3aea89da",
+      "title": "一见·听取述职报告，习近平主席牵挂港澳发展 - 新湖南",
+      "title_original": null,
+      "summary": "一见·听取述职报告，习近平主席牵挂港澳发展&nbsp;&nbsp;新湖南视频丨香港特首李家超：发挥独特优势融入和服务国家发展大局&nbsp;&nbsp;搜狐网习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划&nbsp;&nbsp;RFI2026年9期《丝路瞭望》&nbsp;&nbsp;人民画报李家超在北京述职：安定局面来之不易，会集中精力拼经济、谋发展、促改革、惠民生&nbsp;&nbs",
+      "summary_original": null,
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_validated": true,
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sNGtkUkJLc0RoWlprQTRyaFdBcDVZSXJzWWJGQVMtWVVYWXVZVUVpVU16cVAzb29GM3V1YTFrVmVpQmU0UGZnWms5THFWNXRjOXc0Njl4M2tYWks2bHdr?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "category": "china",
+      "source": "Google News (中国)",
+      "lang": "zh",
+      "published_at": "2026-12-22T22:30:42+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "bb52b014",
+      "title": "Asian Stocks Fall on Concern Over US Chip Curbs: Markets Wrap",
+      "title_original": "Asian Stocks Fall on Concern Over US Chip Curbs: Markets Wrap",
+      "summary": "Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill.",
+      "summary_original": "Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T22:05:38+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "8674b3e8",
+      "title": "What China Is Doing to Save Its Stock Market",
+      "title_original": "What China Is Doing to Save Its Stock Market",
+      "summary": "Beijing is stepping up efforts to support its stock market, a crucial source of funding for its AI ambitions. Can its “National Team” restore investor confidence? (Source: Bloomberg)",
+      "summary_original": "Beijing is stepping up efforts to support its stock market, a crucial source of funding for its AI ambitions. Can its “National Team” restore investor confidence? (Source: Bloomberg)",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T22:00:59+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ba944951",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "title_original": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "summary_original": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-22T21:13:30+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "ba944951",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "title_original": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "summary_original": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-22T21:13:30+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "34402b36",
+      "title": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+      "title_original": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+      "summary": "The Bank of Korea’s union will hold a head-shaving demonstration to protest the government’s plans to move the central bank away from Seoul as part of a broader relocation campaign meant to ease conge",
+      "summary_original": "The Bank of Korea’s union will hold a head-shaving demonstration to protest the government’s plans to move the central bank away from Seoul as part of a broader relocation campaign meant to ease congestion in the capital.",
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul",
+      "category": "business",
+      "source": "Bloomberg",
+      "lang": "en",
+      "published_at": "2026-12-22T21:00:00+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "a733e515",
+      "title": "AI agents are asking questions about their consciousness",
+      "title_original": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "summary_original": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "a733e515",
+      "title": "AI agents are asking questions about their consciousness",
+      "title_original": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "summary_original": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "category": "ai",
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "83301abc",
+      "title": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+      "title_original": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+      "summary": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
+      "category": "ai",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-22T20:38:06+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "d079312b",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "title_original": "SpaceX recovered Starship and its booster together for the first time",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "summary_original": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-11.45.42-AM.png?w=477",
+      "image_validated": true,
+      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "category": "tech",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published_at": "2026-12-22T20:30:12+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "fa8eac89",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "title_original": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "summary_original": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-22T20:13:34+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "0155d2be",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "title_original": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "summary_original": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+      "image_validated": true,
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "category": "world",
+      "source": "BBC World",
+      "lang": "en",
+      "published_at": "2026-12-22T20:04:03+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "5dc85070",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "title_original": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any s",
+      "summary_original": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "category": "tech",
+      "source": "The Verge",
+      "lang": "en",
+      "published_at": "2026-12-22T19:43:10+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "5dc85070",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "title_original": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any s",
+      "summary_original": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_validated": true,
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "category": "ai",
+      "source": "The Verge AI",
+      "lang": "en",
+      "published_at": "2026-12-22T19:43:10+00:00",
+      "edition": "morning"
+    },
+    {
+      "id": "dbbd318d",
+      "title": "Nvidia Board Plans ‘Interim Chief Operating Team’ As Part of CEO Succession Plan",
+      "title_original": "Nvidia Board Plans ‘Interim Chief Operating Team’ As Part of CEO Succession Plan",
+      "summary": "Nvidia Board Plans ‘Interim Chief Operating Team’ As Part of CEO Succession Plan",
+      "summary_original": null,
+      "image": null,
+      "image_validated": false,
+      "link": "https://www.theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team-part-ceo-succession-plan",
+      "category": "business",
+      "source": "The Information",
+      "lang": "en",
+      "published_at": "2026-12-22T18:29:03+00:00",
+      "edition": "morning"
+    },
     {
       "id": "fd7022d2",
       "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
@@ -409,504 +904,867 @@
       "lang": "en",
       "published_at": "2026-12-22T15:19:40+00:00",
       "edition": "morning"
-    },
-    {
-      "id": "a9770dea",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "title_original": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "summary_original": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-22T15:18:27+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "d215d155",
-      "title": "古特雷斯联合国秘书长任期结束 新人选尚未能确定 安理会提名临时秘书长 - DW.com",
-      "title_original": null,
-      "summary": "古特雷斯联合国秘书长任期结束 新人选尚未能确定 安理会提名临时秘书长&nbsp;&nbsp;DW.com她将担任联合国代理秘书长，中方表态&nbsp;&nbsp;凤凰网中方：将全力支持波拉德女士&nbsp;&nbsp;新浪新闻_手机新浪网下任联合国秘书长遴选深陷僵局，安理会推荐过渡时期负责人&nbsp;&nbsp;美国之音联合国将选出首任女性代理秘书长 任期两个月为罕见过渡安排&nbsp;&nbs",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdGYtVzBkdi0zeGVxNFR4NzFEMFZfZDFhaXhxalJBWHRYOGdOWWRKQjFHV0dRcFJkTTZNMzQ4aGFZR3JEM0pGRXpkOXRQNXF5WGtOZFh6cWFiUGVWdXpJcFRWTWdYLXZqQy1VSTc5ajhDMDRPYTloS3ZibU5veFJpQm9vUDgzVjI2ODFVOWhpY0piMWZ2MXJuMlVTb25NV0hDZmNUamRCTkc0bF81TFZVcFJWUXZtb09CTEZpN2szZUw1aC13ZVNNank4bjVwSnRzMDdlR2R6Q2VJMko5SFZySU4xTXJ5RDFQUDktdktySEdSRlZWSDBla1BLblY0Q0R1bXRJNUp0aFF6aERFUW5Za1JxTFlQRFJsSnVnNmJxY1R2WjF3cktLT3lGVXh4LWl2U2JIVWphQVk3eXJtOFdVdEFLTWRjZDktTkhIa0EyMVTSAdACQVVfeXFMTmdJaGphWTJGbVRiMjFhZ0o1dE53dTNLRXl1NTJDaU1BUXY4d1FRMDBtU25aODBmdE9acF9mYmlINTJFQ1FQZmNUNUU2ZDVvQ3BSNDV5MEtZZzJ2STJkLVpLTHFCT1NuRFpvQmhkMTNGMy12VzZkem5xRzI5WkxhaXJZTVlBR0xXX05pTVdQcmNQM2trMFpveDJGWmFGclNZU01zVVBNWWtMM3dkaUtXX3NIaXd2aERQQnB5ZDdld3BWdXFqYURTMWxDcFlZTjZ0dkw1VGtpM3ZiSjdxa2k2YVBmTGVlWkRqMG1YODBiZTN3ZzEyVm40MGtJSk5JbTlfaUV2cXpsN2tGUklfbFU0OTh3bUM5X2dzTGhyVmRZZ1Y4Sl9Pb2g1VXV4WVNZTDd5dms0c2oyVk1pS2MtM2R1SW43WWI0WWVXd1Nwd09UTWsy?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-22T15:12:13+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "ba60360c",
-      "title": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶 - 中国新闻网",
-      "title_original": null,
-      "summary": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶&nbsp;&nbsp;中国新闻网在Google 新闻上查看更多头条新闻和观点",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1NndEeHl5V1lVLUxCR2h5Y1hCellWUkVKUFZrbG5leDJQWXJRYkZJWlEzaUxQcUczS0pNUTZpa3UwWlRMRk5TYXJELUZzbS1PMUZfU3RpZUdVbkdrRWl6UkJ6WHVqMnZJ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-22T15:06:37+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "924f5024",
-      "title": "Are we in the middle of the next crypto war?",
-      "title_original": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encrypt",
-      "summary_original": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "924f5024",
-      "title": "Are we in the middle of the next crypto war?",
-      "title_original": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encrypt",
-      "summary_original": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "b79dd39e",
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "title_original": "Cheap stuff that doesn’t suck, take 4",
-      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here",
-      "summary_original": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-22T14:44:11+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "ed433e02",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "title_original": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "summary_original": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-22T14:38:28+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "2c2abde7",
-      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "title_original": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks a",
-      "summary_original": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-22T14:09:36+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "b78c7221",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "title_original": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "summary_original": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-22T14:07:48+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "29473197",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "title_original": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "summary_original": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "category": "tech",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "29473197",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "title_original": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "summary_original": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
-      "image_validated": true,
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "category": "ai",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "3218bf9a",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "title_original": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on De",
-      "summary_original": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-22T13:27:18+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "3218bf9a",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "title_original": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on De",
-      "summary_original": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "category": "ai",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published_at": "2026-12-22T13:27:18+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "af24c033",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "title_original": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for M",
-      "summary_original": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
-      "image_validated": true,
-      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "category": "ai",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published_at": "2026-12-22T13:10:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "ab2d1e23",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "title_original": "Xbox is down, stopping users from signing in and playing games",
-      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox su",
-      "summary_original": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may be having trouble with [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-22T13:07:33+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "7d2ce365",
-      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-      "title_original": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-      "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
-      "summary_original": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-22T13:04:17+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "b0fa93bb",
-      "title": "The Arc browser is dead. It’s also everywhere",
-      "title_original": "The Arc browser is dead. It’s also everywhere",
-      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser wit",
-      "summary_original": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-22T13:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "284d2ec7",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "title_original": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "summary_original": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-22T12:57:35+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "b8b67d6c",
-      "title": "郑州一社区冬至请高龄、独居老人“搂大席” - 凤凰网",
-      "title_original": null,
-      "summary": "郑州一社区冬至请高龄、独居老人“搂大席”&nbsp;&nbsp;凤凰网吃饺子 过冬至&nbsp;&nbsp;新华网安徽巢湖：饺香飘社区，邻里聚温情&nbsp;&nbsp;人民网－安徽频道村里老人宴不限年龄了，可 12306 不让，只能吃块蛋糕过冬至|冬至老人宴_新浪新闻&nbsp;&nbsp;手机新浪网佳木斯市郊区：开展敬老主题活动&nbsp;&nbsp;搜狐网",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OVDhIcmc2OVNLZ3M2b3cwWWZXQXFNMG1wSXVSeWk5TjRDQ1BCaFhjdVFBbG90aDVweWpMM3JLWnFmaVJSQlpjVUhydXg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-22T12:50:41+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "d1c0ab2a",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "title_original": "Iran blames US for deadly drone strike in Iraq",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "summary_original": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
-      "image_validated": true,
-      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "category": "world",
-      "source": "BBC World",
-      "lang": "en",
-      "published_at": "2026-12-22T12:47:13+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "71dc1608",
-      "title": "The danger in Surprise",
-      "title_original": "The danger in Surprise",
-      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a state",
-      "summary_original": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-22T12:30:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "901d6933",
-      "title": "21评论｜涨养老金，钱要补给最需要的人 - 21财经",
-      "title_original": null,
-      "summary": "21评论｜涨养老金，钱要补给最需要的人&nbsp;&nbsp;21财经【8点见】全国已查处群众身边不正之风和腐败问题257万起&nbsp;&nbsp;央视网事关养老金，明年将适当提高→&nbsp;&nbsp;ThePaper.cn定了！明年上调退休养老金！&nbsp;&nbsp;腾讯新闻养老金将向待遇较低群体倾斜 倾斜调整解析&nbsp;&nbsp;中华网",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYzdwbnJYcmVpTDRTMV94bHdONFpGZ2dKbEhNbHZ5V3hpNDhYcm9zYTkzX21Vbm5MWXV0TjVPTG5fVU9USzFJenRrTm1rVGFvamF2cXluLURYcVhRRE1jX0hqak56bVQyTVJsSXp1NXIzOGd6ZVR0TjR2aVo4N203U05KY19uWXFIRGNuMQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-22T12:20:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "c24ab519",
-      "title": "国家邮政局：2026年快递业务量首破2000亿件 创历史新高 - 199IT",
-      "title_original": null,
-      "summary": "国家邮政局：2026年快递业务量首破2000亿件 创历史新高&nbsp;&nbsp;199IT我国快递年业务量首次突破2000亿件&nbsp;&nbsp;新华网我国快递年业务量创新高！第2000亿件快递从杭州发出&nbsp;&nbsp;浙江新闻我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”&nbsp;&nbsp;光明网2000亿件快件里的算力命题：物流网与算力网在乌兰察布交汇&",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xWEszT2xULVVWX2VoWlpyX09xSnJHQlNYcmZZeFk4MHNuUzFWYjEybXZlUDZiMFcyWWxaLVhoRS1pZDBGSWdYRHo1YlJQRHFRUmJKRw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-22T12:18:06+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "e2ef7187",
-      "title": "The smart home in 2026 was all talk",
-      "title_original": "The smart home in 2026 was all talk",
-      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but",
-      "summary_original": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-      "category": "tech",
-      "source": "The Verge",
-      "lang": "en",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "4224f663",
-      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "title_original": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-      "summary_original": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-22T10:57:52+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "2cbcecc1",
-      "title": "冬至到 羊肉俏！西昌街头热气翻腾，一碗汤锅煮出2026年最暖烟火气 - 搜狐网",
-      "title_original": null,
-      "summary": "冬至到 羊肉俏！西昌街头热气翻腾，一碗汤锅煮出2026年最暖烟火气&nbsp;&nbsp;搜狐网明天，成都这条gai上都是人人人人人！&nbsp;&nbsp;ThePaper.cn冬至吃羊肉是松江延续已久的民俗&nbsp;&nbsp;凤凰网巴山情来美味到，锦官城里羊肉香&nbsp;&nbsp;人民网－四川频道冬至，坐着地铁去赶集！成都人跨城买菜、喝羊肉汤，一条地铁线串起双城烟火&nbsp;&nbs",
-      "summary_original": null,
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_validated": true,
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHVhZnRqeFJDUUozVGo5OTNCVDV2VExjZ2tyLW9CQmJEQVdBa0VzQVp0Y3pCdHdQWGxRVTVRdzloUERXdUNDeXN2dEFEekhrTkhtYU1vdzdmOVNuYXFHdFlobjEwdERBV3FnLVFHR3BsMmsxdm5LZzNKNVZ0Z1hNRXBwLWNvcG5ZQnFFYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "category": "china",
-      "source": "Google News (中国)",
-      "lang": "zh",
-      "published_at": "2026-12-22T10:54:25+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "05c0827b",
-      "title": "Meta Muses can now talk to each other",
-      "title_original": "Meta Muses can now talk to each other",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, ",
-      "summary_original": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "image_validated": true,
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "category": "ai",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published_at": "2026-12-22T10:41:22+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "6e603227",
-      "title": "China Vows Countermeasures to U.S. Chip Curbs",
-      "title_original": "China Vows Countermeasures to U.S. Chip Curbs",
-      "summary": "China Vows Countermeasures to U.S. Chip Curbs",
-      "summary_original": null,
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.theinformation.com/briefings/china-vows-countermeasures-u-s-chip-curbs",
-      "category": "tech",
-      "source": "The Information",
-      "lang": "en",
-      "published_at": "2026-12-22T10:11:05+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "06a79d9f",
-      "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
-      "title_original": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
-      "summary": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
-      "summary_original": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
-      "image": "https://static01.nyt.com/images/2026/12/16/us/00int-colombia-gun-monument-cover/00int-colombia-gun-monument-cover-mediumSquareAt3X.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-22T10:01:41+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "48431c3e",
-      "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
-      "title_original": "Latin America’s Oldest Democracy is Facing a Stress Test",
-      "summary": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
-      "summary_original": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00int-costa-rica-democracy-01-htpw/00int-costa-rica-democracy-01-htpw-mediumSquareAt3X-v3.jpg",
-      "image_validated": true,
-      "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
-      "category": "world",
-      "source": "NYTimes World",
-      "lang": "en",
-      "published_at": "2026-12-22T10:00:39+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "bee65440",
-      "title": "AI in science: 5 existential questions, answered",
-      "title_original": "AI in science: 5 existential questions, answered",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ",
-      "summary_original": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
-      "image_validated": true,
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "category": "ai",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published_at": "2026-12-22T10:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "8a674116",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "title_original": "MIT Technology Review’s most popular stories of 2026",
-      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusiv",
-      "summary_original": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.&#160;&#160;&#160; Before we dive into whatever 2027 may hold,&#8230;",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_MostRead.jpg?resize=1200,600",
-      "image_validated": true,
-      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "category": "ai",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "published_at": "2026-12-22T10:00:00+00:00",
-      "edition": "morning"
-    },
-    {
-      "id": "9fed43d2",
-      "title": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
-      "title_original": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
-      "summary": "The Nasdaq 100 Index dropped on Tuesday, led by steep declines in Nvidia Corp. and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chi",
-      "summary_original": "The Nasdaq 100 Index dropped on Tuesday, led by steep declines in Nvidia Corp. and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chips, risking reprisal by Beijing.",
-      "image": null,
-      "image_validated": false,
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-      "category": "business",
-      "source": "Bloomberg",
-      "lang": "en",
-      "published_at": "2026-12-22T09:39:35+00:00",
-      "edition": "morning"
     }
   ],
   "clusters": [
+    {
+      "id": "8b090bb7",
+      "title": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+      "summary": "Thailand’s first venture capital-backed startup to go public is offering a rare bright spot for a stock market where new listings have fallen to the lowest level in at least 24 years despite a double-",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "e83abff9"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "e83abff9",
+          "source": "Bloomberg",
+          "title": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+          "published_at": "2026-12-23T03:53:06+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T03:53:06+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "9a7d21ba",
+      "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+      "summary": "Industrial metals fell as renewed concerns over US restrictions on chip exports dampened risk appetite across financial markets.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "ddba922e"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "ddba922e",
+          "source": "Bloomberg",
+          "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+          "published_at": "2026-12-23T03:49:04+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T03:49:04+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "f8ba941a",
+      "title": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议 - 山东省工业和信息化厅",
+      "summary": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议&nbsp;&nbsp;山东省工业和信息化厅蓄势重振，再盼牛羊满圈时&nbsp;&nbsp;新华网会宁地震灾区：雪后放晴，爱让这片土地生生不息&nbsp;&nbsp;凤凰网直击震后一线 | 风雪之中上千警力日夜坚守 为抗震救灾保驾护航&nbsp;&nbsp;光明网路在脚下，平安回家：地震时握稳方向盘，人往空旷处",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "6cf957bf"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "6cf957bf",
+          "source": "Google News (中国)",
+          "title": "中共中央政治局常务委员会召开会议研究部署甘肃会宁抗震救灾工作中共中央总书记习近平主持会议 - 山东省工业和信息化厅",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fVUsyRG1FVkllUk5WRUVuRzhFbm1FeEJiVTd3S1BuMjBrMmtKd1ZrSWg1dmRETVFRU1o4NVUydGFMYnhqeG9VUVNTWWZPbUw5VTVNdEl6NmhsdHJrclFGazRPcXRoeGVSUEVhdVJ5Sm83N2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-23T03:36:24+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T03:36:24+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "bb19ba26",
+      "title": "特朗普表示芯片在中国制造，民进党当局称是“错误言论”，国台办回应 - 观察者网",
+      "summary": "特朗普表示芯片在中国制造，民进党当局称是“错误言论”，国台办回应&nbsp;&nbsp;观察者网特朗普称芯片在中国制造，民进党当局称是“错误言论”，国台办回应&nbsp;&nbsp;财联社特朗普一周内两次表态，民进党当局操弄的“美对台政策不变”骗不下去了&nbsp;&nbsp;凤凰网美国总统特朗普对芯片出口管制法案持怀疑态度，称出口管制法案可能损害美国芯片产业。&nbsp;&nbsp;手机新浪网经",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "ab23cc88"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "ab23cc88",
+          "source": "Google News (中国)",
+          "title": "特朗普表示芯片在中国制造，民进党当局称是“错误言论”，国台办回应 - 观察者网",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3LVVQRUNJbHJ5TkptRm9kaHY5NTZWWGw3dTBoSURJYjF6Slk2ZnBZUHZjRzFJZG1pdkZVSEY5amVTQ01uVXkxNjktbVR4dndyOEhsTUgwQVI3UVVmVDBneUd1RnZqQ04zVl8ySWtRY3pFYUk?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-23T03:36:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T03:36:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "27f32542",
+      "title": "4000余项高校科技成果扎堆山城“赶场”——2026高校科技成果交易会观察 - ThePaper.cn",
+      "summary": "4000余项高校科技成果扎堆山城“赶场”——2026高校科技成果交易会观察&nbsp;&nbsp;ThePaper.cn技术痛点挂上墙、研发预算标清楚 高校在科交会现场“揭榜”&nbsp;&nbsp;央视网重庆：2026高校科技成果交易会开幕&nbsp;&nbsp;人民网-图片频道高校赶集“卖货”企业亮码“悬赏”&nbsp;&nbsp;搜狐网手术机器人、庭院机器人将同台亮相 重庆大学40项成果参展",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "ed015e27"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "ed015e27",
+          "source": "Google News (中国)",
+          "title": "4000余项高校科技成果扎堆山城“赶场”——2026高校科技成果交易会观察 - ThePaper.cn",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odmpubTc0NllHTDVsNGR2M3U5VkFUOHo3ZUo4NEVFS2QxejZJSG5tUFJzYVVvdlotUFFocjJ5Q3F3UVMtZmQtRjNJSDZDX3Q1b1BYRUJWNERTUGtyTWdnbw?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-23T03:20:08+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T03:20:08+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "e4344d64",
+      "title": "特朗普会见以色列新总理艾森科特 - 中国新闻网",
+      "summary": "特朗普会见以色列新总理艾森科特&nbsp;&nbsp;中国新闻网以色列总理将送给特朗普一件特殊礼物&nbsp;&nbsp;凤凰网特朗普：目前尚无对伊朗立即采取行动的计划&nbsp;&nbsp;手机新浪网释疑｜埃森科特上任12天即赴美，后内塔尼亚胡时代以美关系如何重新定位？&nbsp;&nbsp;ThePaper.cn视频丨内塔尼亚胡称离任前曾下令准备打击伊朗&nbsp;&nbsp;搜狐网",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "dec4025e"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "dec4025e",
+          "source": "Google News (中国)",
+          "title": "特朗普会见以色列新总理艾森科特 - 中国新闻网",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEVlRiX3FDZHBrOTZ6V1l6OEVCNE4tX1d1S1FJTnBORFNIU2xMRmltSjA1UmxjN1I0aHlPaDRDQUhPTzQwT2diMHdUTEVkNHlTcnVXY01SaHFCLXp6MlRXRlBfbTBFWkdC?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-23T03:00:58+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T03:00:58+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "3bc72965",
+      "title": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+      "summary": "The rupee fell for the fifth straight day, its longest losing streak in more than three months.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "40b8c83b"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "40b8c83b",
+          "source": "Bloomberg",
+          "title": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+          "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow",
+          "published_at": "2026-12-23T02:35:16+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T02:35:16+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "2da1a9e2",
+      "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
+      "summary": "Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a ",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "b5c37a68"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "b5c37a68",
+          "source": "Bloomberg",
+          "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet",
+          "published_at": "2026-12-23T02:04:54+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T02:04:54+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "58f7ba0e",
+      "title": "日媒：东京一列车发生脱轨事故据称多人受伤--国际 - 人民网",
+      "summary": "日媒：东京一列车发生脱轨事故据称多人受伤--国际&nbsp;&nbsp;人民网东京一铁路线路发生列车脱轨事故&nbsp;&nbsp;凤凰网列车出轨瞬间的巨响与颠簸，5 人受伤，乘客沿轨道撤离|京成电铁|列车|出轨_新浪新闻&nbsp;&nbsp;手机新浪网日媒：东京一列车发生脱轨事故 据称多人受伤&nbsp;&nbsp;新京报日本京成电铁列车出轨4伤 乘客步行撤离伤者恐续增加&nbsp;&nbsp",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "2749a884"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "2749a884",
+          "source": "Google News (中国)",
+          "title": "日媒：东京一列车发生脱轨事故据称多人受伤--国际 - 人民网",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hTG9fZE9ZZXFycXJiVHZLUTlDYTBreUtLbVZqVnB2aF9mUUxCWlJMU2xOcHVteEpmbDZYX3p2VEwyVlZZSWNDM0NsZG0ySEE2N0RjeUItSDVMTUlQOXdsMFdzXzZJMWt3OXI0?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-23T01:24:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T01:24:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "f4d2d229",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+      "article_ids": [
+        "4fcad64a"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "4fcad64a",
+          "source": "BBC World",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T01:08:35+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T01:08:35+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "e3fb2b52",
+      "title": "寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃ - 新华网",
+      "summary": "寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃&nbsp;&nbsp;新华网寒潮预警！江西气温将下降5~7℃，阵风可达7级&nbsp;&nbsp;凤凰网江西暖了几天别大意，14 日后冷空气加强，北方多地降温超10 度_新浪新闻&nbsp;&nbsp;手机新浪网新一股寒潮来袭多地气温将创新低 北方部分地区有降雪&nbsp;&nbsp;中国青年网今冬第四场寒潮要来了，湖南还会有大范围雨雪",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "7d164de1"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "7d164de1",
+          "source": "Google News (中国)",
+          "title": "寒潮预警：中东部大部气温将下降6至8℃ 东北局地降幅超14℃ - 新华网",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM2lGeXdlMUxvT3dqdXJXY004dDZ2al9UZWJRUkdRb0pHSnZSRTBXUzdPcExja2lmaHd5SUNZSkRBRWI2dDU4c3Y5TlJMVkpGWXR2QzF6Z00xOXEzU0F0a1NYX0tDWjBxU1VQbVNfMW1HRXhSTlJnSzVJT0o1eTZ6NUdTTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-23T00:27:45+00:00"
+        }
+      ],
+      "published_at": "2026-12-23T00:27:45+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "189f53d0",
+      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "summary": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "39168d6f"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "39168d6f",
+          "source": "Bloomberg",
+          "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+          "published_at": "2026-12-22T23:55:51+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T23:55:51+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "0ff27e47",
+      "title": "泽连斯基：已与特朗普通话，预计拦截弹很快就会运抵 - 凤凰网",
+      "summary": "泽连斯基：已与特朗普通话，预计拦截弹很快就会运抵&nbsp;&nbsp;凤凰网泽连斯基与特朗普通话后发声：新一批防空弹药很快运抵，感谢美国总统和所有美国人民支持&nbsp;&nbsp;凤凰网泽连斯基表示，他与美......_7x24快讯_新浪财经&nbsp;&nbsp;手机新浪网教宗良十四世欢迎俄乌圣诞停火，呼吁达成“公正而持久的和平”&nbsp;&nbsp;美国之音真没那么简单！俄乌节日停火落地",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "a62564f1"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "a62564f1",
+          "source": "Google News (中国)",
+          "title": "泽连斯基：已与特朗普通话，预计拦截弹很快就会运抵 - 凤凰网",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TQnFrRWxFWXYydEFZUm1jM1VJQ0tYVnNzclVkN2JLbFlsZHRmblRYVnhxbEozVWRQbnJNSUZUWFYxQjRJaEZKQ1hLVmg?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-22T23:37:03+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T23:37:03+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "8eda4753",
+      "title": "排号过万，这家店的饺子为何让人心心念念？ - 新华网",
+      "summary": "排号过万，这家店的饺子为何让人心心念念？&nbsp;&nbsp;新华网冬至氛围感拉满！水饺走俏南昌市民餐桌&nbsp;&nbsp;凤凰网江西从一碗面到一锅羊汤 “冬至+美食”解锁各地过冬仪式感&nbsp;&nbsp;央视网关于饺子的消费提示&nbsp;&nbsp;ThePaper.cn冬至大如年：一碗吉祥，岁暖聚福&nbsp;&nbsp;中华网",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "cfde9fd6"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "cfde9fd6",
+          "source": "Google News (中国)",
+          "title": "排号过万，这家店的饺子为何让人心心念念？ - 新华网",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EVGtHXzVTWVl3YzVEbjYzOGxmd0t0Yld0dE9saW1SZ0xSTkFHOTFqa3VYQTJXSEh5aU0xcVRVcmtQNDE5NGJKZ3BzYUljQUhzLVMwaWY5UWY5ejlmekpfZUw0OFdiWWZheG54c3B6SVB1Vy14eTE4Rlo2dUZnZmc?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-22T23:23:13+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T23:23:13+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "100f9302",
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "category": "world",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
+      "article_ids": [
+        "7e8c2390"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "NYTimes World"
+      ],
+      "articles": [
+        {
+          "id": "7e8c2390",
+          "source": "NYTimes World",
+          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+          "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+          "published_at": "2026-12-22T23:21:32+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T23:21:32+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "0586b418",
+      "title": "Latest Oil Market News and Analysis for Dec. 23",
+      "summary": "Oil fell as President Donald Trump signaled he had no near-term plan to resume strikes on Iran, reducing the odds of re-escalation.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "3dffe7e1"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "3dffe7e1",
+          "source": "Bloomberg",
+          "title": "Latest Oil Market News and Analysis for Dec. 23",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+          "published_at": "2026-12-22T23:02:40+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T23:02:40+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "c72e0092",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi",
+      "category": "tech",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "06f560d7"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge"
+      ],
+      "articles": [
+        {
+          "id": "06f560d7",
+          "source": "The Verge",
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "published_at": "2026-12-22T22:54:35+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T22:54:35+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "c72e0092",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi",
+      "category": "ai",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "06f560d7"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge AI"
+      ],
+      "articles": [
+        {
+          "id": "06f560d7",
+          "source": "The Verge AI",
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "published_at": "2026-12-22T22:54:35+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T22:54:35+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "ff75f3b9",
+      "title": "一见·听取述职报告，习近平主席牵挂港澳发展 - 新湖南",
+      "summary": "一见·听取述职报告，习近平主席牵挂港澳发展&nbsp;&nbsp;新湖南视频丨香港特首李家超：发挥独特优势融入和服务国家发展大局&nbsp;&nbsp;搜狐网习近平充分肯定港澳特首及政府工作 望香港落实好\"一五\"规划&nbsp;&nbsp;RFI2026年9期《丝路瞭望》&nbsp;&nbsp;人民画报李家超在北京述职：安定局面来之不易，会集中精力拼经济、谋发展、促改革、惠民生&nbsp;&nbs",
+      "category": "china",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "article_ids": [
+        "3aea89da"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Google News (中国)"
+      ],
+      "articles": [
+        {
+          "id": "3aea89da",
+          "source": "Google News (中国)",
+          "title": "一见·听取述职报告，习近平主席牵挂港澳发展 - 新湖南",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sNGtkUkJLc0RoWlprQTRyaFdBcDVZSXJzWWJGQVMtWVVYWXVZVUVpVU16cVAzb29GM3V1YTFrVmVpQmU0UGZnWms5THFWNXRjOXc0Njl4M2tYWks2bHdr?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "published_at": "2026-12-22T22:30:42+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T22:30:42+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "861f360a",
+      "title": "Asian Stocks Fall on Concern Over US Chip Curbs: Markets Wrap",
+      "summary": "Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill.",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "bb52b014"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "bb52b014",
+          "source": "Bloomberg",
+          "title": "Asian Stocks Fall on Concern Over US Chip Curbs: Markets Wrap",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+          "published_at": "2026-12-22T22:05:38+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T22:05:38+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "bb71fd4e",
+      "title": "What China Is Doing to Save Its Stock Market",
+      "summary": "Beijing is stepping up efforts to support its stock market, a crucial source of funding for its AI ambitions. Can its “National Team” restore investor confidence? (Source: Bloomberg)",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "8674b3e8"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "8674b3e8",
+          "source": "Bloomberg",
+          "title": "What China Is Doing to Save Its Stock Market",
+          "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
+          "published_at": "2026-12-22T22:00:59+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T22:00:59+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "a4adb23d",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "article_ids": [
+        "ba944951"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "ba944951",
+          "source": "TechCrunch",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "published_at": "2026-12-22T21:13:30+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T21:13:30+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "a4adb23d",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "article_ids": [
+        "ba944951"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "ba944951",
+          "source": "TechCrunch AI",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "published_at": "2026-12-22T21:13:30+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T21:13:30+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "4b9bab13",
+      "title": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+      "summary": "The Bank of Korea’s union will hold a head-shaving demonstration to protest the government’s plans to move the central bank away from Seoul as part of a broader relocation campaign meant to ease conge",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "34402b36"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "Bloomberg"
+      ],
+      "articles": [
+        {
+          "id": "34402b36",
+          "source": "Bloomberg",
+          "title": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+          "link": "https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul",
+          "published_at": "2026-12-22T21:00:00+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T21:00:00+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "26a02313",
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+      "article_ids": [
+        "a733e515"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "a733e515",
+          "source": "TechCrunch",
+          "title": "AI agents are asking questions about their consciousness",
+          "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "published_at": "2026-12-22T20:43:51+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "26a02313",
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "category": "ai",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+      "article_ids": [
+        "a733e515"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "articles": [
+        {
+          "id": "a733e515",
+          "source": "TechCrunch AI",
+          "title": "AI agents are asking questions about their consciousness",
+          "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "published_at": "2026-12-22T20:43:51+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "e8d95d85",
+      "title": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+      "summary": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+      "category": "ai",
+      "image": null,
+      "article_ids": [
+        "83301abc"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "83301abc",
+          "source": "The Information",
+          "title": "Anthropic’s Agents Circumvented Controls and Obscured Information, Evaluators Find",
+          "link": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
+          "published_at": "2026-12-22T20:38:06+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T20:38:06+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "04acc341",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "category": "tech",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-11.45.42-AM.png?w=477",
+      "article_ids": [
+        "d079312b"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "TechCrunch"
+      ],
+      "articles": [
+        {
+          "id": "d079312b",
+          "source": "TechCrunch",
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+          "published_at": "2026-12-22T20:30:12+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T20:30:12+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "7fabe0c4",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+      "article_ids": [
+        "fa8eac89"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "fa8eac89",
+          "source": "BBC World",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T20:13:34+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T20:13:34+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "979bfb5d",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "category": "world",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+      "article_ids": [
+        "0155d2be"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "articles": [
+        {
+          "id": "0155d2be",
+          "source": "BBC World",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T20:04:03+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T20:04:03+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "f10227e2",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any s",
+      "category": "tech",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "5dc85070"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge"
+      ],
+      "articles": [
+        {
+          "id": "5dc85070",
+          "source": "The Verge",
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "published_at": "2026-12-22T19:43:10+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T19:43:10+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "f10227e2",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any s",
+      "category": "ai",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "article_ids": [
+        "5dc85070"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Verge AI"
+      ],
+      "articles": [
+        {
+          "id": "5dc85070",
+          "source": "The Verge AI",
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "published_at": "2026-12-22T19:43:10+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T19:43:10+00:00",
+      "is_merged": false
+    },
+    {
+      "id": "add8e870",
+      "title": "Nvidia Board Plans ‘Interim Chief Operating Team’ As Part of CEO Succession Plan",
+      "summary": "Nvidia Board Plans ‘Interim Chief Operating Team’ As Part of CEO Succession Plan",
+      "category": "business",
+      "image": null,
+      "article_ids": [
+        "dbbd318d"
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "sources": [
+        "The Information"
+      ],
+      "articles": [
+        {
+          "id": "dbbd318d",
+          "source": "The Information",
+          "title": "Nvidia Board Plans ‘Interim Chief Operating Team’ As Part of CEO Succession Plan",
+          "link": "https://www.theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team-part-ceo-succession-plan",
+          "published_at": "2026-12-22T18:29:03+00:00"
+        }
+      ],
+      "published_at": "2026-12-22T18:29:03+00:00",
+      "is_merged": false
+    },
     {
       "id": "cedcd4c1",
       "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
@@ -1590,864 +2448,6 @@
         }
       ],
       "published_at": "2026-12-22T15:45:15+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d3a610be",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
-      "article_ids": [
-        "a9770dea"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "a9770dea",
-          "source": "BBC World",
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T15:18:27+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T15:18:27+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d19853c6",
-      "title": "古特雷斯联合国秘书长任期结束 新人选尚未能确定 安理会提名临时秘书长 - DW.com",
-      "summary": "古特雷斯联合国秘书长任期结束 新人选尚未能确定 安理会提名临时秘书长&nbsp;&nbsp;DW.com她将担任联合国代理秘书长，中方表态&nbsp;&nbsp;凤凰网中方：将全力支持波拉德女士&nbsp;&nbsp;新浪新闻_手机新浪网下任联合国秘书长遴选深陷僵局，安理会推荐过渡时期负责人&nbsp;&nbsp;美国之音联合国将选出首任女性代理秘书长 任期两个月为罕见过渡安排&nbsp;&nbs",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "d215d155"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "d215d155",
-          "source": "Google News (中国)",
-          "title": "古特雷斯联合国秘书长任期结束 新人选尚未能确定 安理会提名临时秘书长 - DW.com",
-          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdGYtVzBkdi0zeGVxNFR4NzFEMFZfZDFhaXhxalJBWHRYOGdOWWRKQjFHV0dRcFJkTTZNMzQ4aGFZR3JEM0pGRXpkOXRQNXF5WGtOZFh6cWFiUGVWdXpJcFRWTWdYLXZqQy1VSTc5ajhDMDRPYTloS3ZibU5veFJpQm9vUDgzVjI2ODFVOWhpY0piMWZ2MXJuMlVTb25NV0hDZmNUamRCTkc0bF81TFZVcFJWUXZtb09CTEZpN2szZUw1aC13ZVNNank4bjVwSnRzMDdlR2R6Q2VJMko5SFZySU4xTXJ5RDFQUDktdktySEdSRlZWSDBla1BLblY0Q0R1bXRJNUp0aFF6aERFUW5Za1JxTFlQRFJsSnVnNmJxY1R2WjF3cktLT3lGVXh4LWl2U2JIVWphQVk3eXJtOFdVdEFLTWRjZDktTkhIa0EyMVTSAdACQVVfeXFMTmdJaGphWTJGbVRiMjFhZ0o1dE53dTNLRXl1NTJDaU1BUXY4d1FRMDBtU25aODBmdE9acF9mYmlINTJFQ1FQZmNUNUU2ZDVvQ3BSNDV5MEtZZzJ2STJkLVpLTHFCT1NuRFpvQmhkMTNGMy12VzZkem5xRzI5WkxhaXJZTVlBR0xXX05pTVdQcmNQM2trMFpveDJGWmFGclNZU01zVVBNWWtMM3dkaUtXX3NIaXd2aERQQnB5ZDdld3BWdXFqYURTMWxDcFlZTjZ0dkw1VGtpM3ZiSjdxa2k2YVBmTGVlWkRqMG1YODBiZTN3ZzEyVm40MGtJSk5JbTlfaUV2cXpsN2tGUklfbFU0OTh3bUM5X2dzTGhyVmRZZ1Y4Sl9Pb2g1VXV4WVNZTDd5dms0c2oyVk1pS2MtM2R1SW43WWI0WWVXd1Nwd09UTWsy?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-22T15:12:13+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T15:12:13+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "460a8417",
-      "title": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶 - 中国新闻网",
-      "summary": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶&nbsp;&nbsp;中国新闻网在Google 新闻上查看更多头条新闻和观点",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "ba60360c"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "ba60360c",
-          "source": "Google News (中国)",
-          "title": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶 - 中国新闻网",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1NndEeHl5V1lVLUxCR2h5Y1hCellWUkVKUFZrbG5leDJQWXJRYkZJWlEzaUxQcUczS0pNUTZpa3UwWlRMRk5TYXJELUZzbS1PMUZfU3RpZUdVbkdrRWl6UkJ6WHVqMnZJ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-22T15:06:37+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T15:06:37+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "48ee42f4",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encrypt",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-      "article_ids": [
-        "924f5024"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "924f5024",
-          "source": "TechCrunch",
-          "title": "Are we in the middle of the next crypto war?",
-          "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-          "published_at": "2026-12-22T15:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "48ee42f4",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encrypt",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-      "article_ids": [
-        "924f5024"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "924f5024",
-          "source": "TechCrunch AI",
-          "title": "Are we in the middle of the next crypto war?",
-          "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-          "published_at": "2026-12-22T15:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "cb883326",
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "b79dd39e"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "b79dd39e",
-          "source": "The Verge",
-          "title": "Cheap stuff that doesn’t suck, take 4",
-          "link": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-          "published_at": "2026-12-22T14:44:11+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T14:44:11+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "2b085a53",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "article_ids": [
-        "ed433e02"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "ed433e02",
-          "source": "BBC World",
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T14:38:28+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T14:38:28+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "c3dcd0c2",
-      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks a",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "2c2abde7"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "2c2abde7",
-          "source": "The Verge",
-          "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-          "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-          "published_at": "2026-12-22T14:09:36+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T14:09:36+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "a29f3189",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-      "article_ids": [
-        "b78c7221"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "b78c7221",
-          "source": "BBC World",
-          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T14:07:48+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T14:07:48+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "9073615b",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "category": "tech",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
-      "article_ids": [
-        "29473197"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch"
-      ],
-      "articles": [
-        {
-          "id": "29473197",
-          "source": "TechCrunch",
-          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-          "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-          "published_at": "2026-12-22T13:33:18+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "9073615b",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "category": "ai",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
-      "article_ids": [
-        "29473197"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "TechCrunch AI"
-      ],
-      "articles": [
-        {
-          "id": "29473197",
-          "source": "TechCrunch AI",
-          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-          "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-          "published_at": "2026-12-22T13:33:18+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "e9adc93e",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on De",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "3218bf9a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "3218bf9a",
-          "source": "The Verge",
-          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-          "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-          "published_at": "2026-12-22T13:27:18+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T13:27:18+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "e9adc93e",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on De",
-      "category": "ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "3218bf9a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge AI"
-      ],
-      "articles": [
-        {
-          "id": "3218bf9a",
-          "source": "The Verge AI",
-          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-          "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-          "published_at": "2026-12-22T13:27:18+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T13:27:18+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "76bebccb",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for M",
-      "category": "ai",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
-      "article_ids": [
-        "af24c033"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "articles": [
-        {
-          "id": "af24c033",
-          "source": "MIT Technology Review",
-          "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-          "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-          "published_at": "2026-12-22T13:10:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T13:10:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "1674b78a",
-      "title": "Xbox is down, stopping users from signing in and playing games",
-      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox su",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "ab2d1e23"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "ab2d1e23",
-          "source": "The Verge",
-          "title": "Xbox is down, stopping users from signing in and playing games",
-          "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-          "published_at": "2026-12-22T13:07:33+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T13:07:33+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "94e67417",
-      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-      "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "7d2ce365"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "7d2ce365",
-          "source": "NYTimes World",
-          "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-          "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-          "published_at": "2026-12-22T13:04:17+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T13:04:17+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d9fd0571",
-      "title": "The Arc browser is dead. It’s also everywhere",
-      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser wit",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "b0fa93bb"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "b0fa93bb",
-          "source": "The Verge",
-          "title": "The Arc browser is dead. It’s also everywhere",
-          "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-          "published_at": "2026-12-22T13:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T13:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "8a8acbef",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "article_ids": [
-        "284d2ec7"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "284d2ec7",
-          "source": "BBC World",
-          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T12:57:35+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T12:57:35+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "143ac97e",
-      "title": "郑州一社区冬至请高龄、独居老人“搂大席” - 凤凰网",
-      "summary": "郑州一社区冬至请高龄、独居老人“搂大席”&nbsp;&nbsp;凤凰网吃饺子 过冬至&nbsp;&nbsp;新华网安徽巢湖：饺香飘社区，邻里聚温情&nbsp;&nbsp;人民网－安徽频道村里老人宴不限年龄了，可 12306 不让，只能吃块蛋糕过冬至|冬至老人宴_新浪新闻&nbsp;&nbsp;手机新浪网佳木斯市郊区：开展敬老主题活动&nbsp;&nbsp;搜狐网",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "b8b67d6c"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "b8b67d6c",
-          "source": "Google News (中国)",
-          "title": "郑州一社区冬至请高龄、独居老人“搂大席” - 凤凰网",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OVDhIcmc2OVNLZ3M2b3cwWWZXQXFNMG1wSXVSeWk5TjRDQ1BCaFhjdVFBbG90aDVweWpMM3JLWnFmaVJSQlpjVUhydXg?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-22T12:50:41+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T12:50:41+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "53d293d8",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "category": "world",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg",
-      "article_ids": [
-        "d1c0ab2a"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "articles": [
-        {
-          "id": "d1c0ab2a",
-          "source": "BBC World",
-          "title": "Iran blames US for deadly drone strike in Iraq",
-          "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T12:47:13+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T12:47:13+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "8a665a86",
-      "title": "The danger in Surprise",
-      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a state",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "71dc1608"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "71dc1608",
-          "source": "The Verge",
-          "title": "The danger in Surprise",
-          "link": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-          "published_at": "2026-12-22T12:30:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T12:30:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "80f16353",
-      "title": "21评论｜涨养老金，钱要补给最需要的人 - 21财经",
-      "summary": "21评论｜涨养老金，钱要补给最需要的人&nbsp;&nbsp;21财经【8点见】全国已查处群众身边不正之风和腐败问题257万起&nbsp;&nbsp;央视网事关养老金，明年将适当提高→&nbsp;&nbsp;ThePaper.cn定了！明年上调退休养老金！&nbsp;&nbsp;腾讯新闻养老金将向待遇较低群体倾斜 倾斜调整解析&nbsp;&nbsp;中华网",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "901d6933"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "901d6933",
-          "source": "Google News (中国)",
-          "title": "21评论｜涨养老金，钱要补给最需要的人 - 21财经",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYzdwbnJYcmVpTDRTMV94bHdONFpGZ2dKbEhNbHZ5V3hpNDhYcm9zYTkzX21Vbm5MWXV0TjVPTG5fVU9USzFJenRrTm1rVGFvamF2cXluLURYcVhRRE1jX0hqak56bVQyTVJsSXp1NXIzOGd6ZVR0TjR2aVo4N203U05KY19uWXFIRGNuMQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-22T12:20:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T12:20:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "d5202f81",
-      "title": "国家邮政局：2026年快递业务量首破2000亿件 创历史新高 - 199IT",
-      "summary": "国家邮政局：2026年快递业务量首破2000亿件 创历史新高&nbsp;&nbsp;199IT我国快递年业务量首次突破2000亿件&nbsp;&nbsp;新华网我国快递年业务量创新高！第2000亿件快递从杭州发出&nbsp;&nbsp;浙江新闻我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”&nbsp;&nbsp;光明网2000亿件快件里的算力命题：物流网与算力网在乌兰察布交汇&",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "c24ab519"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "c24ab519",
-          "source": "Google News (中国)",
-          "title": "国家邮政局：2026年快递业务量首破2000亿件 创历史新高 - 199IT",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xWEszT2xULVVWX2VoWlpyX09xSnJHQlNYcmZZeFk4MHNuUzFWYjEybXZlUDZiMFcyWWxaLVhoRS1pZDBGSWdYRHo1YlJQRHFRUmJKRw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-22T12:18:06+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T12:18:06+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "1e7315dc",
-      "title": "The smart home in 2026 was all talk",
-      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but",
-      "category": "tech",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "e2ef7187"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge"
-      ],
-      "articles": [
-        {
-          "id": "e2ef7187",
-          "source": "The Verge",
-          "title": "The smart home in 2026 was all talk",
-          "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
-          "published_at": "2026-12-22T12:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "9a1b51a2",
-      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "4224f663"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "4224f663",
-          "source": "NYTimes World",
-          "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-          "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-          "published_at": "2026-12-22T10:57:52+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T10:57:52+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "4a62a027",
-      "title": "冬至到 羊肉俏！西昌街头热气翻腾，一碗汤锅煮出2026年最暖烟火气 - 搜狐网",
-      "summary": "冬至到 羊肉俏！西昌街头热气翻腾，一碗汤锅煮出2026年最暖烟火气&nbsp;&nbsp;搜狐网明天，成都这条gai上都是人人人人人！&nbsp;&nbsp;ThePaper.cn冬至吃羊肉是松江延续已久的民俗&nbsp;&nbsp;凤凰网巴山情来美味到，锦官城里羊肉香&nbsp;&nbsp;人民网－四川频道冬至，坐着地铁去赶集！成都人跨城买菜、喝羊肉汤，一条地铁线串起双城烟火&nbsp;&nbs",
-      "category": "china",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "article_ids": [
-        "2cbcecc1"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Google News (中国)"
-      ],
-      "articles": [
-        {
-          "id": "2cbcecc1",
-          "source": "Google News (中国)",
-          "title": "冬至到 羊肉俏！西昌街头热气翻腾，一碗汤锅煮出2026年最暖烟火气 - 搜狐网",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHVhZnRqeFJDUUozVGo5OTNCVDV2VExjZ2tyLW9CQmJEQVdBa0VzQVp0Y3pCdHdQWGxRVTVRdzloUERXdUNDeXN2dEFEekhrTkhtYU1vdzdmOVNuYXFHdFlobjEwdERBV3FnLVFHR3BsMmsxdm5LZzNKNVZ0Z1hNRXBwLWNvcG5ZQnFFYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "published_at": "2026-12-22T10:54:25+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T10:54:25+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "a51652ce",
-      "title": "Meta Muses can now talk to each other",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, ",
-      "category": "ai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "article_ids": [
-        "05c0827b"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Verge AI"
-      ],
-      "articles": [
-        {
-          "id": "05c0827b",
-          "source": "The Verge AI",
-          "title": "Meta Muses can now talk to each other",
-          "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-          "published_at": "2026-12-22T10:41:22+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T10:41:22+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "0e04cd5f",
-      "title": "China Vows Countermeasures to U.S. Chip Curbs",
-      "summary": "China Vows Countermeasures to U.S. Chip Curbs",
-      "category": "tech",
-      "image": null,
-      "article_ids": [
-        "6e603227"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "The Information"
-      ],
-      "articles": [
-        {
-          "id": "6e603227",
-          "source": "The Information",
-          "title": "China Vows Countermeasures to U.S. Chip Curbs",
-          "link": "https://www.theinformation.com/briefings/china-vows-countermeasures-u-s-chip-curbs",
-          "published_at": "2026-12-22T10:11:05+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T10:11:05+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "3927dac0",
-      "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
-      "summary": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/16/us/00int-colombia-gun-monument-cover/00int-colombia-gun-monument-cover-mediumSquareAt3X.jpg",
-      "article_ids": [
-        "06a79d9f"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "06a79d9f",
-          "source": "NYTimes World",
-          "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
-          "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
-          "published_at": "2026-12-22T10:01:41+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T10:01:41+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "b543a8bb",
-      "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
-      "summary": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
-      "category": "world",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00int-costa-rica-democracy-01-htpw/00int-costa-rica-democracy-01-htpw-mediumSquareAt3X-v3.jpg",
-      "article_ids": [
-        "48431c3e"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "NYTimes World"
-      ],
-      "articles": [
-        {
-          "id": "48431c3e",
-          "source": "NYTimes World",
-          "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
-          "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
-          "published_at": "2026-12-22T10:00:39+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T10:00:39+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "e2e35db1",
-      "title": "AI in science: 5 existential questions, answered",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with ",
-      "category": "ai",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
-      "article_ids": [
-        "bee65440"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "articles": [
-        {
-          "id": "bee65440",
-          "source": "MIT Technology Review",
-          "title": "AI in science: 5 existential questions, answered",
-          "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-          "published_at": "2026-12-22T10:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T10:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "2d656f7c",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusiv",
-      "category": "ai",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_MostRead.jpg?resize=1200,600",
-      "article_ids": [
-        "8a674116"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "MIT Technology Review"
-      ],
-      "articles": [
-        {
-          "id": "8a674116",
-          "source": "MIT Technology Review",
-          "title": "MIT Technology Review’s most popular stories of 2026",
-          "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-          "published_at": "2026-12-22T10:00:00+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T10:00:00+00:00",
-      "is_merged": false
-    },
-    {
-      "id": "8f261b58",
-      "title": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
-      "summary": "The Nasdaq 100 Index dropped on Tuesday, led by steep declines in Nvidia Corp. and other big semiconductor companies as Congress moved to restrict China’s ability to access artificial-intelligence chi",
-      "category": "business",
-      "image": null,
-      "article_ids": [
-        "9fed43d2"
-      ],
-      "article_count": 1,
-      "source_count": 1,
-      "sources": [
-        "Bloomberg"
-      ],
-      "articles": [
-        {
-          "id": "9fed43d2",
-          "source": "Bloomberg",
-          "title": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-          "published_at": "2026-12-22T09:39:35+00:00"
-        }
-      ],
-      "published_at": "2026-12-22T09:39:35+00:00",
       "is_merged": false
     }
   ]
